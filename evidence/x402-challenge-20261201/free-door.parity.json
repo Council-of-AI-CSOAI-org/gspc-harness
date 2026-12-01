@@ -1,0 +1,24 @@
+{
+  "body_sha256": "b6e208e76c3e277845594739984ef359539d0af874b793aac60fe83643b5bb6a",
+  "capsule_issuer_signature": "NOT_VERIFIED",
+  "delivered_artifact": "NOT_OBSERVED",
+  "header_sha256": "fbe4559a4f445959d2ff4a448b1960e65e4e946c79a184ac976d57311d873763",
+  "human_approval": "NOT_OBTAINED",
+  "independent_verification": "NOT_RUN",
+  "observed_at_utc": "2026-12-01T03:28:45.362579+00:00",
+  "paid_customer_claim": false,
+  "payment_settlement": "NOT_ATTEMPTED",
+  "recipient_acknowledgement": "NOT_OBSERVED",
+  "requirements": [
+    {
+      "amount_atomic": "0",
+      "network": "eip155:8453",
+      "provider_product": "csoai.product.free_door",
+      "scheme": "exact"
+    }
+  ],
+  "resource": "https://councilof.ai/api/free-door",
+  "semantic_note": "header is intentionally compact; response body includes extended product metadata",
+  "status": "PASS_CHALLENGE_PARITY",
+  "x402_version": 2
+}

@@ -1,0 +1,38 @@
+name: x402 challenge parity (read-only)
+on:
+  pull_request:
+    paths:
+      - "tools/x402_challenge_gate.py"
+      - "tests/test_x402_challenge_gate.py"
+      - "evidence/x402-challenge-20261201/**"
+      - "docs/X402_GATE_01_CHALLENGE_PARITY_REPORT.md"
+      - ".github/workflows/x402-challenge-parity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  observed-402-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Replay the exact archived 402 source bytes and corruptions
+        run: python -m unittest discover -s tests -p 'test_x402_challenge_gate.py' -v
+      - name: Reconcile the two 402 challenges without requesting payment
+        run: |
+          python tools/x402_challenge_gate.py evidence/x402-challenge-20261201 proof > /tmp/proof-parity.json
+          python tools/x402_challenge_gate.py evidence/x402-challenge-20261201 free-door > /tmp/free-parity.json
+          python - <<'PY'
+          import json
+          p=json.load(open('/tmp/proof-parity.json'))
+          f=json.load(open('/tmp/free-parity.json'))
+          assert p['status'] == f['status'] == 'PASS_CHALLENGE_PARITY'
+          assert p['requirements'][0]['amount_atomic'] == '20000'
+          assert f['requirements'][0]['amount_atomic'] == '0'
+          assert p['payment_settlement'] == f['payment_settlement'] == 'NOT_ATTEMPTED'
+          assert not p['paid_customer_claim'] and not f['paid_customer_claim']
+          print('x402_BODY_HEADER_PARITY_OK; NO_SETTLEMENT_OR_PAID_ADOPTION')
+          PY

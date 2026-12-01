@@ -1,0 +1,24 @@
+{
+  "body_sha256": "4a742517f4ca01e626d2346e027237564a06e574d6eb3bfe32f70df850eab527",
+  "capsule_issuer_signature": "NOT_VERIFIED",
+  "delivered_artifact": "NOT_OBSERVED",
+  "header_sha256": "c1f770c981180cca82fae729ac5a70b31dc568d0dbc39efe26868ab09f3bae8a",
+  "human_approval": "NOT_OBTAINED",
+  "independent_verification": "NOT_RUN",
+  "observed_at_utc": "2026-12-01T03:28:45.295545+00:00",
+  "paid_customer_claim": false,
+  "payment_settlement": "NOT_ATTEMPTED",
+  "recipient_acknowledgement": "NOT_OBSERVED",
+  "requirements": [
+    {
+      "amount_atomic": "20000",
+      "network": "eip155:8453",
+      "provider_product": "csoai.product.issuance",
+      "scheme": "exact"
+    }
+  ],
+  "resource": "https://councilof.ai/api/proof?bundle=1",
+  "semantic_note": "header is intentionally compact; response body includes extended product metadata",
+  "status": "PASS_CHALLENGE_PARITY",
+  "x402_version": 2
+}
