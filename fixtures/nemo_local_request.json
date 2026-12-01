@@ -1,0 +1,1 @@
+{"model":"synthetic-model-for-local-only","guardrails":{"config_id":"synthetic-policy","rail_types":["input"]},"messages":[{"role":"user","content":"Synthetic harmless request for an offline fixture"}]}

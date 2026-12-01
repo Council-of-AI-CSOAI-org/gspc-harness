@@ -1,0 +1,27 @@
+name: Guardrail evidence candidate conformance
+on:
+  pull_request:
+    paths:
+      - "tools/guardrail_evidence.py"
+      - "tools/guardrail_http_local.py"
+      - "tests/test_guardrail_evidence.py"
+      - "tests/test_guardrail_http_local.py"
+      - "docs/COUNCIL_SEPARATION_RAILS.md"
+      - ".github/workflows/guardrail-evidence-conformance.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conformance:
+    name: Synthetic offline conformance (not a model evaluation)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile read-only adapters
+        run: python -m py_compile tools/guardrail_evidence.py tools/guardrail_http_local.py
+      - name: Run synthetic fixtures and negative controls
+        run: python -m unittest discover -s tests -p 'test_guardrail_*.py' -v
