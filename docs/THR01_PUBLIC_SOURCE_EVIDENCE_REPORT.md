@@ -115,3 +115,8 @@ The experiment is exploratory, not preregistered. We selected the source pair af
 | P2 | External replication/publication | third party performs identical source recheck with independent tooling and logs discrepancy/null results | independent assessor |
 
 **Only the initial source measurement and deterministic controls have been executed here.** Do not claim this finished S1–S3 or all GSPC axes. Protect previous experiments and use the existing research-to-product pipeline for next acceptance gates.
+
+
+## Cross-host reproduction addendum, 1 December 2026
+
+A second machine independently retrieved all five source endpoints and repeated the source measurements. M2 at 03:08:47Z (Python 3.11.15) and M4 at 03:10:12Z (Python 3.11.14) each passed 34/34 controls and had byte-identical SHA-256 for each input. CISA, capsule and x402 counts were identical. Different per-run observation timestamps yield different candidate digests. This shows cross-host reproducibility of the same software, not independent implementations or an external verifier. See THR01_TWO_HOST_READBACK.md.
