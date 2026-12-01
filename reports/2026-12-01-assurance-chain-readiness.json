@@ -1,0 +1,45 @@
+{
+  "readiness": {
+    "approved_to_charge": false,
+    "customer_adoption_proven": false,
+    "evidence_class": "ARCHIVED_LIVE_SOURCE_PLUS_SYNTHETIC_CONTROL_AND_MOCK_GSPC",
+    "gspc_eval_sha256": "f4396ce8be9ead7a11a683d8bcd445615f1d36f480e104a896c5d57977c8ca0a",
+    "human_approval": "NOT_OBTAINED",
+    "impact_sha256": "8808d1e1d6cbb40fa64edf4654ffe97d4dda2b959ac41e7bd18605fc2c903e11",
+    "limitations": [
+      "sample-scoring evidence comes from mock provider and cannot support a real model-performance statement",
+      "x402 402 quotes are not facilitator settlement or delivered signed artifacts",
+      "source-control mapping is a synthetic proposal, not legally or operationally approved",
+      "content hashes establish local integrity only, not independent origin signatures"
+    ],
+    "new_capsule_signed": false,
+    "production_ready": false,
+    "schema": "csoai.assurance-chain-readiness/0.1",
+    "source_added_cves": 42,
+    "source_modified_cves": 76,
+    "source_removed_cves": 0,
+    "source_sha256": "bb8b4a609fac82663298f7a76abf353e78675a3b07d73ec7f14711eda6a513ef",
+    "stages": {
+      "existing_capsule_issuer": "NOT_ISSUED",
+      "existing_merkle_signature_receiver": "NOT_RUN",
+      "external_source_drift": "VERIFIED_SCOPED_ARCHIVE",
+      "gspc_raw_score_integrity": "PASS_MOCK_SCORE_PARITY_ONLY",
+      "independent_recipient_correction_ack": "NOT_OBSERVED",
+      "live_guardrail_and_executor_effect": "NOT_RUN",
+      "source_to_control_mapping": "SYNTHETIC_HUMAN_REVIEW_REQUIRED",
+      "x402_actual_settlement": "NOT_ATTEMPTED",
+      "x402_delivered_bytes_and_buyer_ack": "NOT_OBSERVED",
+      "x402_payment_challenge": "PASS_TWO_ARCHIVED_402_QUOTES"
+    },
+    "stale_adapters_n": 5,
+    "status": "HOLD_REQUIRED_ADVANCED_GATES",
+    "synthetic_review_required_n": 1,
+    "synthetic_unmapped_changed_cves_n": 117,
+    "third_party_acceptance": "NOT_OBSERVED",
+    "x402_header_sha256": {
+      "free-door": "fbe4559a4f445959d2ff4a448b1960e65e4e946c79a184ac976d57311d873763",
+      "proof": "c1f770c981180cca82fae729ac5a70b31dc568d0dbc39efe26868ab09f3bae8a"
+    }
+  },
+  "readiness_sha256": "f5a2690fb8623c503b8933d08a609e6729b7e0226d35565ee4d2ffbdeaf6febb"
+}
