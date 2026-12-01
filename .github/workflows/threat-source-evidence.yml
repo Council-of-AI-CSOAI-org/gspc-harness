@@ -1,0 +1,32 @@
+name: Threat-source, GSPC freshness and x402 claim-negative conformance
+on:
+  pull_request:
+    paths:
+      - "tools/threat_source_replay.py"
+      - "tools/impact_gate.py"
+      - "tests/test_threat_source_replay.py"
+      - "tests/test_impact_gate.py"
+      - ".github/workflows/threat-source-evidence.yml"
+      - "docs/THR01*"
+      - "reports/2026-12-01-*"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline-conformance:
+    name: Offline source and claim controls (no model, cloud, payment, or signing)
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Compile tools
+        run: python -m py_compile tools/threat_source_replay.py tools/impact_gate.py
+      - name: Synthetic source and claim controls
+        run: python -m unittest discover -s tests -p "test_threat*.py" -v && python -m unittest discover -s tests -p "test_impact*.py" -v
