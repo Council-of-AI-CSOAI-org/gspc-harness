@@ -1,0 +1,46 @@
+name: Independent corrections attestation verification
+on:
+  pull_request:
+    paths:
+      - "tools/verify_public_corrections.py"
+      - "tests/test_corrections_independent_signature.py"
+      - "evidence/corrections-attestation-20261201/**"
+      - "docs/CORRECT_01_INDEPENDENT_SIGNATURE_AND_APPEND_ONLY_BOUNDARY.md"
+      - ".github/workflows/corrections-independent-attestation.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay-public-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "${{ matrix.python-version }}"
+      - name: Install only verified Ed25519 dependency
+        run: python -m pip install cryptography==46.0.7
+      - name: Run real source and adversarial negative controls
+        run: python -m unittest discover -s tests -p 'test_corrections_independent_signature.py' -v
+      - name: Reproduce signed corrections body and DID verification without network calls
+        run: |
+          python tools/verify_public_corrections.py evidence/corrections-attestation-20261201 --output /tmp/correct01.json > /tmp/correct01.stdout.json
+          cmp /tmp/correct01.json evidence/corrections-attestation-20261201/verified_receipt.json
+          python - <<'PY'
+          import json
+          d=json.load(open('/tmp/correct01.json'))
+          assert d['correction_count']==97
+          assert d['status']=='PASS_INDEPENDENT_BODY_AND_DID_SIGNATURE'
+          assert d['signed_canonical_body_bytes']==259333
+          assert d['signed_canonical_body_sha256']=='5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574'
+          assert d['signature_verified_with_independently_retrieved_did'] is True
+          assert d['latency_metadata_signed'] is False
+          assert d['append_only_storage']=='NOT_CLAIMED_BY_SOURCE'
+          assert d['new_root_ceremony']=='NOT_RUN'
+          print('CORRECT01_INDEPENDENT_SIGNATURE_OK; NO_APPEND_ONLY_OR_HUMAN_CLAIM')
+          PY

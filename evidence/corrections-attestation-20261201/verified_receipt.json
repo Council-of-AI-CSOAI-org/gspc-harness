@@ -1,0 +1,39 @@
+{
+  "append_only_storage": "NOT_CLAIMED_BY_SOURCE",
+  "attestation_signed_at": "2026-11-24T00:55:02Z",
+  "correction_count": 97,
+  "did_public_key_hex": "9367cf59be9cb72bbc9796adf056201ec1c58adfeaa13f83b2c5b754d6c20170",
+  "human_approval_for_this_new_study": "NOT_OBTAINED",
+  "latency_metadata_signed": false,
+  "latency_unsigned_observation": {
+    "exact": 2,
+    "unmeasured": 88,
+    "upper_bound": 7
+  },
+  "limits": "This proves a scoped signature/body binding; no longitudinal non-equivocation, independently witnessed append-only log, claim truth or legal compliance.",
+  "new_root_ceremony": "NOT_RUN",
+  "newly_signed_capsule": "NOT_ISSUED",
+  "outside_recipient_acknowledgment": "NOT_OBSERVED",
+  "public_wrapper_signature_status": "SELF_REPORTED_NOT_USED_FOR_VERDICT",
+  "retrieval": {
+    "corrections_body_sha256": "440450c96555474020aabb4389abae0d1dbbb77a1985beae414fb6c4788ffb20",
+    "corrections_observed_at_utc": "2026-12-01T03:55:49.013910+00:00",
+    "did_observed_at_utc": "2026-12-01T03:55:49.092758+00:00",
+    "did_source_sha256": "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28"
+  },
+  "schema": "csoai.corrections-independent-verification/0.1",
+  "signature_attestation_sha256": "d1f00cfed90031cd1960992ed54790ee5d4bd7ca63918d21523132fd12699b82",
+  "signature_verified_with_independently_retrieved_did": true,
+  "signed_canonical_body_bytes": 259333,
+  "signed_canonical_body_sha256": "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+  "signer_did": "did:web:csoai.org#board-attestation-1",
+  "status": "PASS_INDEPENDENT_BODY_AND_DID_SIGNATURE",
+  "unsigned_wrapper_fields": [
+    "signature",
+    "signature_state",
+    "signature_check",
+    "correction_latency",
+    "note",
+    "fix_requires"
+  ]
+}
