@@ -1,0 +1,24 @@
+{
+  "schema": "csoai.source-control-map/0.1",
+  "fixture": true,
+  "controls": [
+    {
+      "control_id": "synthetic-kev-new-source",
+      "source_cves": [
+        "CVE-2026-102895"
+      ],
+      "owner": "SYNTHETIC_REVIEWER_NOT_A_REAL_SIGNATORY",
+      "policy_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "mapping_approved": true
+    },
+    {
+      "control_id": "synthetic-unknown-source",
+      "source_cves": [
+        "CVE-2026-999999999"
+      ],
+      "owner": "SYNTHETIC_REVIEWER_NOT_A_REAL_SIGNATORY",
+      "policy_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "mapping_approved": true
+    }
+  ]
+}
