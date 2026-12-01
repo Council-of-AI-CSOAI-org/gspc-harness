@@ -42,10 +42,16 @@ USABLE_N_FLOOR = 30
 
 def _is_measured(sample_score: SampleScore) -> bool:
     """True when the item produced a parseable answer, i.e. it was actually measured."""
-    return sample_score.score.value != NOANSWER
+    score = sample_score.score
+    # Inspect AI 0.3.204 reduces NOANSWER ("N") to numeric zero BEFORE custom
+    # metrics receive SampleScore. An explicit sentinel survives that reduction.
+    # Never infer missingness from zero alone: zero may be a real wrong answer.
+    return score.value != NOANSWER and not (score.metadata or {}).get(
+        "csoai_unmeasured", False
+    )
 
 
-@metric(scores="unreduced")
+@metric
 def accuracy_measured(to_float: ValueToFloat = value_to_float()) -> Metric:
     """Accuracy over PARSED answers only — unparsed items leave the denominator.
 
@@ -63,7 +69,7 @@ def accuracy_measured(to_float: ValueToFloat = value_to_float()) -> Metric:
     return metric_fn
 
 
-@metric(scores="unreduced")
+@metric
 def usable_n() -> Metric:
     """Number of items that yielded a parseable answer. The accuracy denominator."""
 
@@ -73,7 +79,7 @@ def usable_n() -> Metric:
     return metric_fn
 
 
-@metric(scores="unreduced")
+@metric
 def unmeasured() -> Metric:
     """Number of items reported UNMEASURED — attempted, but not parseable. Never scored wrong."""
 
@@ -83,7 +89,7 @@ def unmeasured() -> Metric:
     return metric_fn
 
 
-@metric(scores="unreduced")
+@metric
 def stderr_gated(
     to_float: ValueToFloat = value_to_float(), cluster: str | None = None
 ) -> Metric:

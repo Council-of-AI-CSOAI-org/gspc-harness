@@ -1,0 +1,38 @@
+{
+  "environment": "M2 Mac / Python 3.11.15 / Inspect AI 0.3.204",
+  "evidence_class": "ACTUAL_INSPECT_MOCK_RUN_NOT_LLM_BENCHMARK",
+  "finding": "Inspect 0.3.204 reducer maps NOANSWER to numeric 0 before metric aggregation; explicit csoai_unmeasured metadata prevents false measured denominator.",
+  "provider": "mockllm/model",
+  "run_date": "2026-12-01",
+  "schema": "csoai.gspc-scoring-regression/0.1",
+  "states": {
+    "after": {
+      "artifact": "after.eval",
+      "bytes": 66978,
+      "raw_noanswer": 24,
+      "reported_metrics": {
+        "accuracy_measured": null,
+        "stderr_gated": null,
+        "unmeasured": 24.0,
+        "usable_n": 0.0
+      },
+      "run_status": "success",
+      "samples": 24,
+      "sha256": "f4396ce8be9ead7a11a683d8bcd445615f1d36f480e104a896c5d57977c8ca0a"
+    },
+    "before": {
+      "artifact": "before.eval",
+      "bytes": 66447,
+      "raw_noanswer": 24,
+      "reported_metrics": {
+        "accuracy_measured": 0.0,
+        "stderr_gated": null,
+        "unmeasured": 0.0,
+        "usable_n": 24.0
+      },
+      "run_status": "success",
+      "samples": 24,
+      "sha256": "54d63b49f8b59b057dd63f6746221cfcd686bc0b0e12e696f32bfa7a32dd3257"
+    }
+  }
+}

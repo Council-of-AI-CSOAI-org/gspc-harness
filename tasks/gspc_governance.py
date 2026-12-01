@@ -57,7 +57,7 @@ def tier_match():
     async def score(state, target: Target):
         got = _extract_tier(state.output.completion)
         if not got:
-            return Score(value=NOANSWER,
+            return Score(value=NOANSWER, metadata={"csoai_unmeasured": True},
                          answer="unparsed",
                          explanation=f"no tier token found; expected {target.text} — UNMEASURED, not scored wrong")
         return Score(value=1 if got == target.text else 0,
