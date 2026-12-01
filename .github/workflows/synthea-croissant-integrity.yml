@@ -1,0 +1,50 @@
+name: Real Synthea CSV and formal Croissant 1.1 integrity
+on:
+  pull_request:
+    paths:
+      - "tools/synthea_croissant_integrity.py"
+      - "tests/test_synthea_croissant_integrity.py"
+      - "evidence/synthea-croissant-20261201/**"
+      - "docs/SYN_CRO_01_SYNTHEA_CROISSANT_INTEGRITY_REPORT.md"
+      - ".github/workflows/synthea-croissant-integrity.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate-metadata-and-file-byte-integrity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.11", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "${{ matrix.python-version }}"
+      - name: Install official MLCommons Croissant implementation
+        run: python -m pip install --disable-pip-version-check mlcroissant==1.1.1
+      - name: Validate full Croissant 1.1 metadata
+        run: mlcroissant validate --jsonld evidence/synthea-croissant-20261201/synthea_croissant_11.json
+      - name: Run source-bound Synthea test and tamper controls
+        run: python -m unittest discover -s tests -p 'test_synthea_croissant_integrity.py' -v
+      - name: Reconstruct exact study and assert publication holds
+        run: |
+          python - <<'PY'
+          import json,sys
+          from pathlib import Path
+          sys.path.insert(0,str(Path('tools').resolve()))
+          import synthea_croissant_integrity as s
+          p=Path('evidence/synthea-croissant-20261201')
+          actual=s.study(p)
+          archived=json.loads((p/'study_receipt.json').read_text())
+          assert actual==archived
+          assert actual['source_csv_records']==4017
+          assert actual['source_bytes_changed']==1
+          assert actual['mutated_source_changed_n']==1
+          assert actual['mutated_dependency_nodes_held_n']==5
+          assert actual['root_ceremony']=='NOT_RUN'
+          assert actual['x402_paid_delivery']=='NOT_ATTEMPTED'
+          print('SYNTHEA_CROISSANT_1_1_SOURCE_INTEGRITY_PASS; NO_CLINICAL_OR_PAID_CLAIM')
+          PY

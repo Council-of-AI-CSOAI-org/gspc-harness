@@ -1,0 +1,16 @@
+{
+  "clinical_approval": "NOT_OBTAINED",
+  "downloaded_zip_bytes": 8986435,
+  "downloaded_zip_sha256": "2d96d9ea4dc099f433e648d6403a8651b5c5362c8d706ac8aeffb98ed33b5426",
+  "formal_croissant_validator": "mlcroissant 1.1.1 validated baseline metadata with no warning",
+  "observation": "Official synthetic patient simulation fixture; not clinical truth, not an independent population sample",
+  "outside_acceptance": "NOT_OBSERVED",
+  "schema": "csoai.synthea-source-acquisition/0.1",
+  "selected_member": "conditions.csv",
+  "selected_member_bytes": 579074,
+  "selected_member_sha256": "81afeb959d83666fab9509b3d14af7f11671c6929630d8e2d97d66e4d2c0517c",
+  "source": "Synthea official 100-patient CSV latest sample",
+  "source_url": "https://synthetichealth.github.io/synthea-sample-data/downloads/latest/synthea_sample_data_csv_latest.zip",
+  "stored_member_gzip_bytes": 79763,
+  "stored_member_gzip_sha256": "07e76e36fd58e7776c59dfe93d5c515c6a54c6311f3dc84130793c0328e7d764"
+}

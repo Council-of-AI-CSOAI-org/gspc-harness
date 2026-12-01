@@ -1,0 +1,43 @@
+{
+  "change_type": "SINGLE_CELL_CODE_ONE_BYTE",
+  "changed_csv_bytes": 579074,
+  "changed_csv_sha256": "2841e544c9cd681fc1cfcd755bbbc9f7d1973eddedf181522d3bcf755408625e",
+  "changed_record_count": 1,
+  "clean_source_changed_n": 0,
+  "clinical_validity": "NOT_MEASURED",
+  "croissant_descriptor_sha256": "e634684ddeb588762800eaa5018ff5546303c90988a41fea1ba04155ea119abc",
+  "croissant_source_parity": "PASS_DESCRIPTOR_MANIFEST_SUBSET_PARITY",
+  "date": "2026-12-01",
+  "full_croissant_record_loading": "NOT_TESTED",
+  "human_approval": "NOT_OBTAINED",
+  "limitations": [
+    "Official pre-generated Synthea source is synthetic, not clinical ground truth",
+    "Source ZIP origin is URL and locally recorded hash, not independently signed upstream attestation",
+    "Croissant metadata validation and file hash integrity are distinct tests",
+    "A one-record corruption is a controlled fixture, not observed data poisoning in production",
+    "Hashing cannot detect false data that was already present in the pinned original source"
+  ],
+  "mutated_dependency_nodes": [
+    "capsule:synthea",
+    "claim:synthea-source-clean",
+    "gspc:source-provenance",
+    "training:synthetic-feature",
+    "x402:synthea-evidence"
+  ],
+  "mutated_dependency_nodes_held_n": 5,
+  "mutated_source_changed_n": 1,
+  "mutated_status": "HOLD_AFFECTED_CLAIMS",
+  "official_mlcroissant_1_1_1_validation": "SEPARATE_CI_TEST",
+  "original_csv_bytes": 579074,
+  "original_csv_sha256": "81afeb959d83666fab9509b3d14af7f11671c6929630d8e2d97d66e4d2c0517c",
+  "outside_operator_acceptance": "NOT_OBSERVED",
+  "real_model_retraining": "NOT_ATTEMPTED",
+  "root_ceremony": "NOT_RUN",
+  "schema": "csoai.synthea-croissant-source-drift/0.1",
+  "source_bytes_changed": 1,
+  "source_csv_records": 4017,
+  "source_type": "REAL_PUBLIC_SYNTHEA_GENERATED_SYNTHETIC_CONDITIONS_CSV",
+  "source_zip_sha256_recorded_not_embedded": "2d96d9ea4dc099f433e648d6403a8651b5c5362c8d706ac8aeffb98ed33b5426",
+  "unmodified_monitor_status": "MONITOR_NO_NEW_CHANGE",
+  "x402_paid_delivery": "NOT_ATTEMPTED"
+}
