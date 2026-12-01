@@ -1,0 +1,365 @@
+{
+  "axis_count": 34,
+  "http_status": 200,
+  "observed_at_utc": "2026-12-01T03:48:32.784642+00:00",
+  "published_measured_on": {
+    "date": "behavioural axes 2026-08-12 \u00b7 jail 2026-08-18 \u00b7 financial-fact axes: see each axis facts_as_of / measurement_time",
+    "endpoint": "A100 \u00b7 local Ollama (board v2) \u00b7 3090 pod (jail)",
+    "grading": "deterministic grading on 15,580 per-item rows (0 transport errors) \u2014 reproducible from csoai-static-deploy2 bb15589c with agents-repo/agents/board_v2.py",
+    "living_stamp": {
+      "alg": "Ed25519",
+      "gold_run": "2026-08-18T03:22:16Z",
+      "preimage": {
+        "axes": [
+          {
+            "accuracy": 0.5865,
+            "axis": "governance",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 237,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.9444,
+            "axis": "safety",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 36,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.7188,
+            "axis": "provenance",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 32,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.6061,
+            "axis": "continuity",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 33,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.7143,
+            "axis": "conformance",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 35,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.8438,
+            "axis": "openness",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 32,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "machinery-conformity",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 33,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.405,
+            "axis": "care",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 199,
+            "separation": "TIE",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "cross-reality",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 32,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "detector-interop",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 33,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "art5-safeguard",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 36,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.4444,
+            "axis": "swarm",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 37,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "affect",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 41,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": 0.5915,
+            "axis": "jail",
+            "family": "gspc",
+            "kind": "model-comparison",
+            "n": 71,
+            "separation": "UNTESTED",
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "effect-binding",
+            "family": "gspc",
+            "kind": "deterministic-facts",
+            "n": 261,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "provenance-controls",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 6,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "reserve-attestation",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 16,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "regulatory-framework",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 16,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "distribution-integrity",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 16,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "custody-disclosure",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 16,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "ai-adoption-components",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 2,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "labour-components",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 2,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "humanoid-labour-index",
+            "family": "financial",
+            "kind": "deterministic-facts",
+            "n": 8,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "lab-practice",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 37,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "company-practice",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 40,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "measurer-integrity",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 40,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "harness-fidelity",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 36,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "interop-conformance",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 34,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "humanoid-deployment",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 35,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "regulator-transparency",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 41,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "interpretability-reproducibility",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 33,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "claim-maintenance",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 174,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "serving-fidelity",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 38,
+            "separation": null,
+            "status": "MEASURED"
+          },
+          {
+            "accuracy": null,
+            "axis": "watchdog-ingest",
+            "family": "subject",
+            "kind": "measured-subject",
+            "n": 106,
+            "separation": null,
+            "status": "MEASURED"
+          }
+        ],
+        "gold_run": "2026-08-18T03:22:16Z",
+        "schema": "csoai.gspc-living/0.2",
+        "source": "boards-v2 + gold-run-3090; axis roster of this deploy (not a live re-fetch)"
+      },
+      "public_key_x": "k2fPWb6ctyu8l5at8FYgHsHFit_qoT-DssW3VNbCAXA",
+      "schema": "csoai.gspc-living/0.2",
+      "sig_input": "Ed25519 over the RAW UTF-8 BYTES (not a digest) of canonical JSON of the `preimage` object only ({schema, gold_run, source, axes}). Canonical JSON: object keys sorted by code point, recursively; no whitespace (separators ',' and ':'); non-ASCII emitted LITERALLY as UTF-8 (ensure_ascii=False); numbers by ECMAScript Number::toString (integral float renders 0, not 0.0). Envelope fields (signature, public_key_x, sig_input, signer, signed, signer_anchored, alg, verification_state, verifiable, superseded, tracked_as, verify) are NOT in the preimage.",
+      "sig_input_ensure_ascii": false,
+      "sig_input_is_digest": false,
+      "signature": "01e456a3300199112dc843371515541b7741b85750a2137d1e7470b13db670f6363753af9cacb634090265706716dd4501df3fbb05838b4cfb5a9c73dbf47700",
+      "signed": true,
+      "signer": "did:web:csoai.org#board-attestation-1",
+      "signer_anchored": true,
+      "source": "boards-v2 + gold-run-3090; axis roster of this deploy (not a live re-fetch)",
+      "superseded": {
+        "reproduction_attempts": 58184,
+        "reproduction_verified": 0,
+        "sig_input": "sha256(canonical board minus signature fields, sort_keys) \u2014 AS PUBLISHED WHEN SIGNED, AND NOT REPRODUCIBLE. This string is not a sufficient preimage rule: it does not say which fields count as signature fields, whether the signature is over the digest bytes, the digest hex or the raw canonical bytes, or how non-ASCII is encoded.",
+        "signature": "bd199fd34a80b6352be727160c2fef34e6f66ca412baeba5b03dbe097a100afd89b037f5806c2924bc54cc27f75c09aa52762e016481ffafe1fab026e3c62f06",
+        "signed": true,
+        "signer": "8f9a00a28cfc76e36029fe805f3e421958f4d7d42c4f114865918a1001313912",
+        "signer_anchored": false,
+        "source": "board_living.json (csoai.gspc-living/0.1, boards-v2 + gold-run-3090)",
+        "supersedes_note": "site_attestation on this payload signs this whole body, including this block. That attestation covers the INTEGRITY of these bytes as served \u2014 it does not substantiate the living stamp, and must not be read as doing so.",
+        "tracked_as": "/api/corrections C-2026-0826-08",
+        "unverifiable_note": "DO NOT TREAT THIS AS A VALID ATTESTATION. This stamp was signed, but no published bytes reproduce it: 58,184 readings were attempted on 2026-08-26 across both published signatures, all five published keys, nine candidate payloads, raw/digest/hex message forms, both ensure_ascii settings and every drop-set of up to three fields. None verified. Two different signatures are published for this one stamp (53aa09fa\u2026 in /signed/board_living.json, bd199fd3\u2026 here), the signer is not among the verification methods in /.well-known/did.json, and board_living.json's own note says its axes were re-snapshotted from the live board six days after the signature date \u2014 so the signed bytes are not the published bytes. Nothing here is claimed to be invalid; it is claimed to be UNCHECKABLE, which for a relying party is the same thing. The two attestations on this site that DO verify are the signed card index (/signed/card_index.json, corpus 3 in council-os/CARD-CORPORA.md; whole-store check at /api/state \u2192 card_chain.bodies_verified_valid) under #card-attestation-1, and site_attestation on this payload under #board-attestation-1; check those instead. The older 150-card figure was a checked subset of that same chain, not a separate corpus.",
+        "updated": "2026-08-18T03:22:16Z",
+        "verifiable": false,
+        "verification_state": "UNVERIFIABLE"
+      },
+      "tracked_as": "/api/corrections C-2026-0826-08",
+      "verifiable": true,
+      "verification_state": "SIGNED",
+      "verify": "fetch https://csoai.org/.well-known/did.json \u2192 #board-attestation-1 \u2192 Ed25519-verify `signature` over the raw UTF-8 bytes of canonical(`preimage`), ensure_ascii=False"
+    },
+    "model": "Behavioural (model-comparison) axis with published per-item rows: 13 of 14 (csoai/gspc-peritem-rows-2026-08-12). The rows hold a 19-model fleet: 6 base models, compared (deepseek-r1:8b, gemma3:12b, llama3.2:3b, mistral:7b, qwen2.5:0.5b-instruct, qwen2.5:3b), and 13 of our own models \u2014 prompt overlays on stock base models (system prompts, not trained weights; C-2026-0930-11) \u2014 excluded before comparison and never counted in a comparison; no other model is in the rows. Counted from the rows, not typed. swarm: the published rows are a retired bank; the served row states its own fleet on the axis. Not in the rows \u2014 jail: 7-model fleet, stated on the axis; never conflated with the rows fleet. Financial/domain axis (8): not a model comparison \u2014 measured as deterministic facts (issuer-account reads + public series), with no fleet, no leader and no accuracy.",
+    "note": "GSPC (Governance \u00b7 Safety \u00b7 Provenance \u00b7 Continuity) board. Slot counts live in totals (public_count, measured_axes, quotable_axes) and are derived, never typed. The measured canonical axes used the same fleet, same rows, same grader. Per-axis numbers show the top observed row \u2014 a separated leader only where separation reads SEPARATED \u2014 its Wilson interval where n is honestly independent, and whether the top row is statistically separated (McNemar p<0.05), a TIE or UNTESTED. fleet_mean and mean_harm show the fleet, not the top row. Separation test and per-axis canonical counts: agents-repo/arena-real-runs/SEPARATION_TEST_2026-08-13.md and GSPC_AXIS_REGISTRY.json v2. Jail carries its per-model rows verbatim from the signed living board; its separation is UNTESTED since 2026-09-29 (C-2026-0929-02; a row-level TIE before) \u2014 neither is a separated leader. slot15 and human-vs-ai are measured in-lane only \u2014 see measured_in_lane, not the board.",
+    "peritem_sha256": "0d8dacfbe7384a5d2f6a83e7455482ab75f935366bbb6e18da61cfdac8890dec"
+  },
+  "schema": "csoai.public-gspc-axis-retrieval/0.1",
+  "source_bytes": 175806,
+  "source_sha256": "040c40e342a04e3b63fd684b73061395e294d24cd6416a17d463db226aa963fb",
+  "source_url": "https://councilof.ai/api/gspc",
+  "verification_scope": "SOURCE_METADATA_ONLY_NOT_ALL_34_REMEASURED"
+}

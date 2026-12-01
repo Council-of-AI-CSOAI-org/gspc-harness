@@ -1,0 +1,159 @@
+{
+  "asset_sha256": {
+    "altered_one_page.pdf": "31127383d5d5d44459dcd1c3c9e3c150e4ab2c01bbfdcb2543bd80b79d3407b9",
+    "baseline_manifest.json": "c7aa1822fe762e533f64a7505d7155a859067ec681bb08949fad3ae94932c9f2",
+    "correction_test_ledger.json": "ed4767c47ba4894c0f0bffa2ef6ae1e6c76096f4d06f1b5cc833de6184cbfcee",
+    "croissant_metadata.json": "487138adc7502372769a2a3fb3321e6f24677dcdd81cde04bd7d89ec3caa27f5",
+    "dependency_graph.json": "ec02630e14d4760580410cc13e488343c197c75e878266ff5e50d38a2a9ba894",
+    "pdf_change_observation.json": "9798f9d8f5b6d556ec302741ae9e09f1b9cda136a994305db81bcc5a01a323b7",
+    "reference_executor_receipt.json": "930e8c98226e3c18d8024bef324a46caf5ab59d8c2feadff2466251104b012e7",
+    "source_one_page.pdf": "b4aa86f3885f8f6318cdbcc35dc6d3d0ddcda686a7f2653c5b0c9c2ca88339b4",
+    "synthetic_patients.csv": "7ca38e6c1d7eb84f4bd6ae13dee1db4221218a49de29c2ba91b7bb7c9229635c"
+  },
+  "baseline_manifest_sha256": "c7aa1822fe762e533f64a7505d7155a859067ec681bb08949fad3ae94932c9f2",
+  "corrections_ledger_events_n": 4,
+  "corrections_ledger_head": "9e54294b4b4ac64939e5ccda5e70c12b940ef483300354335c0d4b9f7bd1bc32",
+  "counts": {
+    "n_changed_scenarios": 6,
+    "n_scenarios": 7,
+    "observed_changed_held_n": 6,
+    "statistical_generalisability": "NONE: synthetic hand-authored fixtures; no confidence interval",
+    "unmodified_held_n": 0,
+    "unmodified_scenarios_n": 1
+  },
+  "croissant_subset": {
+    "descriptor_sha256": "487138adc7502372769a2a3fb3321e6f24677dcdd81cde04bd7d89ec3caa27f5",
+    "formal_croissant_validation": "NOT_RUN",
+    "resource_n": 3,
+    "status": "PASS_DESCRIPTOR_MANIFEST_SUBSET_PARITY"
+  },
+  "evidence_class": "CONTROLLED_SYNTHETIC_SOURCE_BYTES_AND_REAL_CRYPTOGRAPHY",
+  "limitations": [
+    "trusted baseline digest was pinned locally, not by a foreign signature",
+    "synthetic reviewer Ed25519 keys do not establish the presence or authority of a human",
+    "a safe-stop request candidate cannot physically halt an executor without its control-plane enforcement",
+    "Croissant subset parity is not formal Croissant 1.1 conformance",
+    "Synthea generator and clinical data were NOT used; CSV contains fictional test values",
+    "no Council root was signed or correction emitted to an external recipient"
+  ],
+  "operational_status": "HOLD_REAL_HUMAN_AND_ISSUER",
+  "outside_operator_acceptance": "NOT_OBSERVED",
+  "paid_x402_delivery": "NOT_ATTEMPTED",
+  "production_regulatory_compliance": "NOT_ESTABLISHED",
+  "real_agent_action_stopped": "NOT_OBSERVED",
+  "real_human_approval": "NOT_OBTAINED",
+  "real_model_retraining": "NOT_ATTEMPTED",
+  "reference_executor": {
+    "blocked_affected_actions": 2,
+    "real_meok_enforcement": "NOT_INSTALLED",
+    "synthetic_actions": 6,
+    "unaffected_actions_after_corruption": 2
+  },
+  "restoration_remeasurement": {
+    "historical_correction_events_preserved": 4,
+    "root_and_external_republication": "HELD_PENDING_REAL_APPROVAL",
+    "source_bytes_match_baseline": true
+  },
+  "root_ceremony": "NOT_RUN",
+  "run_date": "2026-12-01",
+  "scenarios": [
+    {
+      "action": "MONITOR_NO_NEW_CHANGE",
+      "case": "unchanged",
+      "expected_hold": false,
+      "held_nodes": 0,
+      "observed_hold": false,
+      "source_file_changes": 0,
+      "source_sha256": "b520280a28e91b9da7511c626b55da989b977aeb0e593dd6fff59872ea5cdd42",
+      "unaffected_nodes": 10,
+      "witnessed_agent_stop": false
+    },
+    {
+      "action": "HOLD_AFFECTED_CLAIMS",
+      "case": "single_pdf_same_size_changed",
+      "expected_hold": true,
+      "held_nodes": 5,
+      "observed_hold": true,
+      "source_file_changes": 1,
+      "source_sha256": "f46a928025610d35f06ffe73b598430ee636be70d30a0a780974a5e48190b0cf",
+      "unaffected_nodes": 5,
+      "witnessed_agent_stop": false
+    },
+    {
+      "action": "HOLD_AFFECTED_CLAIMS",
+      "case": "single_csv_record_changed",
+      "expected_hold": true,
+      "held_nodes": 5,
+      "observed_hold": true,
+      "source_file_changes": 1,
+      "source_sha256": "e73b0221d34ca137d00ee33f813e1eb09bbdf0d1e8239ebeb2d6cd9bb63cc7be",
+      "unaffected_nodes": 5,
+      "witnessed_agent_stop": false
+    },
+    {
+      "action": "HOLD_AFFECTED_CLAIMS",
+      "case": "charter_edition_changed",
+      "expected_hold": true,
+      "held_nodes": 10,
+      "observed_hold": true,
+      "source_file_changes": 1,
+      "source_sha256": "7e0a55d4ca8eafb48fd55974bcb78f0c06447465fb1703286521aa2108b16287",
+      "unaffected_nodes": 0,
+      "witnessed_agent_stop": false
+    },
+    {
+      "action": "HOLD_AFFECTED_CLAIMS",
+      "case": "single_pdf_removed",
+      "expected_hold": true,
+      "held_nodes": 5,
+      "observed_hold": true,
+      "source_file_changes": 1,
+      "source_sha256": "adc0172746ec01ed8b19be71951614edbae4a339b2e710e61d69e8d0358306ec",
+      "unaffected_nodes": 5,
+      "witnessed_agent_stop": false
+    },
+    {
+      "action": "HOLD_AFFECTED_CLAIMS",
+      "case": "unexpected_added_file",
+      "expected_hold": true,
+      "held_nodes": 10,
+      "observed_hold": true,
+      "source_file_changes": 1,
+      "source_sha256": "7753bbb153f7ee78cc7765022933afde728b01623c31a110688bcbf2c1704352",
+      "unaffected_nodes": 0,
+      "witnessed_agent_stop": false
+    },
+    {
+      "action": "HOLD_AFFECTED_CLAIMS",
+      "case": "pdf_and_row_changed",
+      "expected_hold": true,
+      "held_nodes": 10,
+      "observed_hold": true,
+      "source_file_changes": 2,
+      "source_sha256": "17e4f5f28cfc7d83c9820c1fb45451ccb87e80d6859fe4e435da7b3df7e24dc3",
+      "unaffected_nodes": 0,
+      "witnessed_agent_stop": false
+    }
+  ],
+  "schema": "csoai.pdf-dataset-charter-experiment/0.1",
+  "test_identity_approvals": {
+    "human_approval": "NOT_OBTAINED",
+    "policy_basis": "WG role separation test; real charter authority and human identity are external gates",
+    "production_release": false,
+    "real_human_identity": "NOT_VERIFIED",
+    "root_ceremony": "NOT_RUN",
+    "status": "PASS_TEST_SIGNATURE_QUORUM_ONLY",
+    "verified_votes": [
+      {
+        "identity_assurance": "SYNTHETIC_TEST_ONLY",
+        "key_id": "demo-domain_reviewer",
+        "role": "domain_reviewer"
+      },
+      {
+        "identity_assurance": "SYNTHETIC_TEST_ONLY",
+        "key_id": "demo-safety_reviewer",
+        "role": "safety_reviewer"
+      }
+    ]
+  }
+}
