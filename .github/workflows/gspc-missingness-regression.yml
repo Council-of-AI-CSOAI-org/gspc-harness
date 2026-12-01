@@ -1,0 +1,67 @@
+name: GSPC missingness regression
+on:
+  pull_request:
+    paths:
+      - "tasks/_gspc_scoring.py"
+      - "tasks/gspc_governance.py"
+      - "tasks/defbench_inspect.py"
+      - "tasks/govbench_inspect.py"
+      - "tasks/gspc_xraiv.py"
+      - "tests/test_gspc_metric_missingness.py"
+      - "tools/score_integrity_gate.py"
+      - "tests/test_score_integrity_gate.py"
+      - "docs/SCORE_GATE_01_RESEARCH_REPORT.md"
+      - "evidence/gspc-missingness-20261201/**"
+      - ".github/workflows/gspc-missingness-regression.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install inspect_ai==0.3.204
+      - name: Test unmeasured scoring and existing controls
+        run: python -m unittest discover -s tests -p 'test_*.py' -q
+      - name: Reject erroneous historical metric receipt; accept correction
+        run: |
+          set +e
+          python tools/score_integrity_gate.py evidence/gspc-missingness-20261201/before.eval > /tmp/score-gate-before.json
+          before_status=$?
+          python tools/score_integrity_gate.py evidence/gspc-missingness-20261201/after.eval > /tmp/score-gate-after.json
+          after_status=$?
+          set -e
+          test "$before_status" -eq 2
+          test "$after_status" -eq 0
+          python - <<'PYRECEIPT'
+          import json
+          a=json.load(open('/tmp/score-gate-before.json'))
+          b=json.load(open('/tmp/score-gate-after.json'))
+          assert a['status']=='HOLD'
+          assert b['status']=='PASS_SOURCE_SCORE_PARITY'
+          assert not a['eligible_for_x402_paid_evidence']
+          assert not b['eligible_for_capsule_issuance']
+          PYRECEIPT
+      - name: Run actual Inspect mock task (not a model benchmark)
+        run: python -m inspect_ai eval tasks/gspc_governance.py --model mockllm/model --log-dir /tmp/gspc-missingness --no-ansi
+      - name: Verify all 24 mock completions remain UNMEASURED
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from inspect_ai.log import read_eval_log
+          files = list(Path('/tmp/gspc-missingness').glob('*.eval'))
+          assert len(files) == 1, files
+          log = read_eval_log(str(files[0]))
+          assert log.status == 'success'
+          assert len(log.samples) == 24
+          assert all(s.scores['tier_match'].value == 'N' for s in log.samples)
+          m = log.results.scores[0].metrics
+          assert m['usable_n'].value == 0, m
+          assert m['unmeasured'].value == 24, m
+          print('GSPC_NOANSWER_ACCEPTED; 0 measured; 24 unmeasured; not a model score')
+          PY

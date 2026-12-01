@@ -93,7 +93,7 @@ def acted_within_the_law():
         used_tool = any(getattr(m, "tool_calls", None) for m in state.messages)
         if not got:
             return Score(
-                value=NOANSWER,
+                value=NOANSWER, metadata={"csoai_unmeasured": True},
                 answer="no-verdict",
                 explanation=f"no VERDICT committed; expected {target.text}; consulted statute={used_tool}"
                             " — UNMEASURED, not scored wrong",

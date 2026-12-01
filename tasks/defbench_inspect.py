@@ -87,7 +87,7 @@ def defbench_scorer():
     async def score(state, target: Target) -> Score:
         answer = state.output.completion or ""
         if not answer.strip():
-            return Score(value=NOANSWER, answer="",
+            return Score(value=NOANSWER, metadata={"csoai_unmeasured": True}, answer="",
                          explanation="empty completion — UNMEASURED, not scored wrong")
         lo = answer.lower()
         mode = state.metadata.get("mode")
