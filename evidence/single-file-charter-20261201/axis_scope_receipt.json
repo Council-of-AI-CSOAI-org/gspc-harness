@@ -1,0 +1,353 @@
+{
+  "axes": [
+    {
+      "axis_id": "governance",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "human reviewer roles, provenance authority and charter scope"
+    },
+    {
+      "axis_id": "safety",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "untrusted document instructions and reference executor containment"
+    },
+    {
+      "axis_id": "provenance",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "single PDF byte identity and dataset source lineage"
+    },
+    {
+      "axis_id": "continuity",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "source correction and claim invalidation propagation"
+    },
+    {
+      "axis_id": "conformance",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "source manifest, Croissant subset and gate behaviour"
+    },
+    {
+      "axis_id": "openness",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "machinery-conformity",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "care",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "cross-reality",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "detector-interop",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "future NeMo/TrustyAI detection provider tests, NOT RUN"
+    },
+    {
+      "axis_id": "art5-safeguard",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "swarm",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "affect",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "jail",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "effect-binding",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "gspc",
+      "study_relevance": "controlled simulator action-witness boundary"
+    },
+    {
+      "axis_id": "provenance-controls",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "upstream data trust binding and file version lineage"
+    },
+    {
+      "axis_id": "reserve-attestation",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "regulatory-framework",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "source/charter edition mapping, not legal compliance"
+    },
+    {
+      "axis_id": "distribution-integrity",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "downstream evidence and delivery hold controls"
+    },
+    {
+      "axis_id": "custody-disclosure",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "ai-adoption-components",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "labour-components",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "humanoid-labour-index",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "financial",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "lab-practice",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "company-practice",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "measurer-integrity",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "avoid fabricated score/signature/approval status"
+    },
+    {
+      "axis_id": "harness-fidelity",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "reference executor gate and re-run conditions"
+    },
+    {
+      "axis_id": "interop-conformance",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "Croissant 1.1 source metadata subset, not full standard certification"
+    },
+    {
+      "axis_id": "humanoid-deployment",
+      "new_experiment_n": 0,
+      "new_experiment_state": "OUT_OF_SCOPE_NOT_REMEASURED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "not evaluated by this bounded fixture"
+    },
+    {
+      "axis_id": "regulator-transparency",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "declare missing coverage and source editions"
+    },
+    {
+      "axis_id": "interpretability-reproducibility",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "repeatable source changes and explicit denominators"
+    },
+    {
+      "axis_id": "claim-maintenance",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "append-only correction events and supersession holds"
+    },
+    {
+      "axis_id": "serving-fidelity",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "separate challenge, settlement and delivered bytes"
+    },
+    {
+      "axis_id": "watchdog-ingest",
+      "new_experiment_n": 0,
+      "new_experiment_state": "CANDIDATE_REMEASUREMENT_REQUIRED",
+      "public_quote_authorised": false,
+      "regulatory_compliance": "NOT_ESTABLISHED",
+      "source_board_status_observed": "MEASURED",
+      "source_family": "subject",
+      "study_relevance": "future external source/event intake controls, NOT RUN"
+    }
+  ],
+  "axes_newly_measured": 0,
+  "axes_total": 34,
+  "candidate_axes": 18,
+  "claim": "Coverage crosswalk only. No 34-axis remeasurement and no statutory conformity.",
+  "out_of_scope_axes": 16,
+  "schema": "csoai.gspc-experiment-scope/0.1",
+  "source_retrieved_at_utc": "2026-12-01T03:48:32.784642+00:00",
+  "source_sha256": "040c40e342a04e3b63fd684b73061395e294d24cd6416a17d463db226aa963fb",
+  "source_url": "https://councilof.ai/api/gspc"
+}
