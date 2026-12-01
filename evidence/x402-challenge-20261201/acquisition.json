@@ -1,0 +1,44 @@
+{
+  "evidence_class": "REAL_READ_ONLY_HTTP_CHALLENGE_NOT_SETTLEMENT",
+  "observations": [
+    {
+      "accepts_n": 1,
+      "body_bytes": 5414,
+      "body_sha256": "4a742517f4ca01e626d2346e027237564a06e574d6eb3bfe32f70df850eab527",
+      "content_type": "application/json; charset=utf-8",
+      "header_bytes": 2365,
+      "header_sha256": "c1f770c981180cca82fae729ac5a70b31dc568d0dbc39efe26868ab09f3bae8a",
+      "network": "eip155:8453",
+      "observed_at_utc": "2026-12-01T03:28:45.295545+00:00",
+      "payment_required_header_present": true,
+      "payment_settlement": "NOT_ATTEMPTED",
+      "quoted_amount_atomic": "20000",
+      "recipient_acknowledgement": "NOT_OBSERVED",
+      "request_url": "https://councilof.ai/api/proof",
+      "resource": "proof",
+      "signed_payment": "NOT_ATTEMPTED",
+      "status": 402,
+      "version": 2
+    },
+    {
+      "accepts_n": 1,
+      "body_bytes": 5279,
+      "body_sha256": "b6e208e76c3e277845594739984ef359539d0af874b793aac60fe83643b5bb6a",
+      "content_type": "application/json; charset=utf-8",
+      "header_bytes": 2757,
+      "header_sha256": "fbe4559a4f445959d2ff4a448b1960e65e4e946c79a184ac976d57311d873763",
+      "network": "eip155:8453",
+      "observed_at_utc": "2026-12-01T03:28:45.362579+00:00",
+      "payment_required_header_present": true,
+      "payment_settlement": "NOT_ATTEMPTED",
+      "quoted_amount_atomic": "0",
+      "recipient_acknowledgement": "NOT_OBSERVED",
+      "request_url": "https://councilof.ai/api/free-door",
+      "resource": "free-door",
+      "signed_payment": "NOT_ATTEMPTED",
+      "status": 402,
+      "version": 2
+    }
+  ],
+  "schema": "csoai.x402-challenge-acquisition/0.1"
+}
