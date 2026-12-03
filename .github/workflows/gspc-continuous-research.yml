@@ -18,7 +18,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --test deployment/gspc-continuous/edge/reconcile.test.mjs
+      - run: node --test deployment/gspc-continuous/edge/*.test.mjs
       - name: Verify archived Oracle receipt chain
         run: |
           node --input-type=module - <<'JS'
@@ -51,6 +51,11 @@ jobs:
           python3 -m unittest -v test_render.py
           python3 render.py > /tmp/openshift-manifest.json
           cmp manifest.json /tmp/openshift-manifest.json
+  live-ubi-receiver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
       - name: Actual receiver execution in rootless Red Hat Node UBI
         run: |
           set -euo pipefail
@@ -65,10 +70,12 @@ jobs:
           d=json.loads(rows[0].read_text());assert hashlib.sha256(d["body"].encode()).hexdigest()==d["body_sha256"]
           x=json.loads(d["body"]);assert x["execution_authority"] is False and x["new_model_measurements"]==0
           print("LIVE UBI RECEIPT",d["body_sha256"],x["state"],x["integrity"],x["interoperability"])
-          assert all(v is True for v in x["integrity"].values()) and x["interoperability"]=="MATCH"
           Path("/tmp/ubi-live-receipt.json").write_text(rows[0].read_text())
+          if x["state"]=="SOURCE_UNOBSERVABLE":print("UNOBSERVED SOURCES",[(k,v.get("reason")) for k,v in x["sources"].items() if v.get("state")!="OBSERVED"])
+          assert all(v is True for v in x["integrity"].values()) and x["interoperability"]=="MATCH"
           PY
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: gspc-continuous-ubi-receipt
           path: /tmp/ubi-live-receipt.json

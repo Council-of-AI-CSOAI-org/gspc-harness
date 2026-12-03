@@ -1,0 +1,36 @@
+{
+  "schema": "csoai.console-browser-smoke/0.1",
+  "url": "https://gspc-continuous-research-20261203.nicholastempleman.workers.dev",
+  "observed_at": "2026-12-03T04:30:59.975733+00:00",
+  "outcomes": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "axis_cards": 34,
+      "held_axis_filter": 12,
+      "review_candidates": 25,
+      "receipt_sha256": "89c528ff526abf48b583e9d9d4ffc9215bd50289695bdf26c9f551c15fdd2498",
+      "watchdog_detail": true,
+      "no_horizontal_page_overflow": true,
+      "page_errors": [],
+      "external_requests": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "axis_cards": 34,
+      "held_axis_filter": 12,
+      "review_candidates": 25,
+      "receipt_sha256": "89c528ff526abf48b583e9d9d4ffc9215bd50289695bdf26c9f551c15fdd2498",
+      "watchdog_detail": true,
+      "no_horizontal_page_overflow": true,
+      "page_errors": [],
+      "external_requests": []
+    }
+  ],
+  "scope": "FIRST_PARTY_READ_ONLY_BROWSER_TEST_NOT_EXTERNAL_ACCEPTANCE"
+}
