@@ -1,0 +1,32 @@
+name: GSPC Continuous research checks
+on:
+  pull_request:
+    branches: [main, research/sovos-merkle-growth-20261203]
+    paths:
+      - 'deployment/gspc-continuous/**'
+      - '.github/workflows/gspc-continuous-research.yml'
+  push:
+    branches: [research/gspc-continuous-80-20-20261203]
+permissions:
+  contents: read
+jobs:
+  receiver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test deployment/gspc-continuous/edge/reconcile.test.mjs
+      - name: Verify archived Oracle receipt chain
+        run: |
+          node --input-type=module - <<'JS'
+          import {readFileSync} from 'node:fs';
+          import {verifyStoredRow} from './deployment/gspc-continuous/edge/reconcile.mjs';
+          const dir='deployment/gspc-continuous/evidence/';
+          const a=JSON.parse(readFileSync(dir+'oracle-first-receipt.json'));
+          const b=JSON.parse(readFileSync(dir+'oracle-first-scheduled-receipt.json'));
+          if(!verifyStoredRow(a)||!verifyStoredRow(b)||b.predecessor_sha256!==a.body_sha256||b.slot!==a.slot+1||b.trigger_kind!=='SCHEDULED')throw Error('receipt chain invalid');
+          console.log('Oracle scheduled chain verified');
+          JS
