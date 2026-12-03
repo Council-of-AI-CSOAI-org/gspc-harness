@@ -18,7 +18,7 @@ const safeInt=v=>Number.isSafeInteger(v)&&v>=0;
 export async function getBytes(url,fetcher=fetch){
  const c=new AbortController(),timer=setTimeout(()=>c.abort(),12000);
  try{
-  const r=await fetcher(url,{redirect:'error',signal:c.signal,headers:{accept:'*/*','Cache-Control':'no-cache','User-Agent':'CSOAI-GSPC-continuous/0.1'}});
+  const r=await fetcher(url,{redirect:'manual',signal:c.signal,headers:{accept:'*/*','Cache-Control':'no-cache','User-Agent':'CSOAI-GSPC-continuous/0.1'}});
   if(r.status!==200)throw Error('HTTP_'+r.status);
   if(!r.body)throw Error('EMPTY_BODY');
   const reader=r.body.getReader();let count=0;const chunks=[];
