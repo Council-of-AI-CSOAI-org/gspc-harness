@@ -1,0 +1,57 @@
+name: SOVOS cross-runtime research
+on:
+  pull_request:
+    branches: [research/rooted-runtime-20261203, main]
+    paths:
+      - 'deployment/sovos-cross-runtime/**'
+      - '.github/workflows/sovos-cross-runtime.yml'
+permissions:
+  contents: read
+jobs:
+  ansible-readonly-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Ansible Core
+        run: python3 -m pip install 'ansible-core==2.19.4'
+      - name: Verify public research endpoints
+        run: ansible-playbook -i localhost, deployment/sovos-cross-runtime/ansible/verify.yml
+      - name: Verify local reference bytes
+        run: |
+          python3 tools/rooted_capsule.py --receipt evidence/corrections-attestation-20261201/verified_receipt.json --output /tmp/host.json
+          cmp /tmp/host.json reports/2026-12-03-rooted-evidence.json
+          sha256sum /tmp/host.json
+  rootless-pattern-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build exact Hugging Face adapter on rootless Podman
+        run: |
+          set -eu
+          stage=$(mktemp -d)
+          cp tools/rooted_capsule.py tools/document_lineage_gate.py "$stage/"
+          cp evidence/corrections-attestation-20261201/verified_receipt.json "$stage/receipt.json"
+          cp deployment/sovos-cross-runtime/huggingface/{Dockerfile,app.py,variation.py} "$stage/"
+          test "$(podman info --format '{{.Host.Security.Rootless}}')" = true
+          podman build -t sovos-pattern:ci "$stage"
+          cat > /tmp/pattern-check.py <<'PY'
+          import hashlib,json
+          from variation import variation
+          for i in range(8):
+              v=variation(i)
+              b=(json.dumps(v,sort_keys=True,indent=2)+'\n').encode()
+              print(i,hashlib.sha256(b).hexdigest(),v['held_capsules'],v['unaffected_capsules'])
+          PY
+          PYTHONPATH=tools:deployment/sovos-cross-runtime/huggingface python3 /tmp/pattern-check.py >/tmp/host-patterns.txt
+          podman run --rm -i --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user 10001:0 --entrypoint python3 sovos-pattern:ci - </tmp/pattern-check.py >/tmp/container-patterns.txt
+          cmp /tmp/host-patterns.txt /tmp/container-patterns.txt
+          cat /tmp/container-patterns.txt
+          python3 - <<'PY'
+          import json
+          m=json.load(open('deployment/sovos-cross-runtime/ansible/variant_manifest.json'))
+          expected=[f"{r['mask']} {r['sha256']} {r['held_capsules']} {r['unaffected_capsules']}" for r in m]
+          assert open('/tmp/container-patterns.txt').read().splitlines()==expected
+          print('Eight patterns match the live endpoint manifest')
+          PY
