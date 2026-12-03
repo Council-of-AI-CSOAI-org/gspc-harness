@@ -1,0 +1,33 @@
+name: Rooted runtime research
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'tools/rooted_capsule.py'
+      - 'tests/test_rooted_capsule.py'
+      - 'deployment/rooted-capsule/**'
+      - 'devfile.yaml'
+      - '.github/workflows/rooted-runtime.yml'
+permissions:
+  contents: read
+jobs:
+  rootless-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Host fixture and test-key ceremony
+        run: |
+          python3 -m unittest discover -s tests -p test_rooted_capsule.py -v
+          python3 deployment/rooted-capsule/ceremony_test.py
+          python3 tools/rooted_capsule.py --receipt evidence/corrections-attestation-20261201/verified_receipt.json --output /tmp/host.json
+          python3 deployment/rooted-capsule/render_job.py >/tmp/job.json
+          python3 -m json.tool /tmp/job.json >/dev/null
+      - name: Rootless UBI parity (no deployment)
+        run: |
+          command -v podman
+          test "$(podman info --format '{{.Host.Security.Rootless}}')" = true
+          podman build -f deployment/rooted-capsule/Containerfile -t rooted-evidence:ci .
+          podman run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user 10001:0 rooted-evidence:ci > /tmp/container.json
+          cmp /tmp/host.json /tmp/container.json
+          sha256sum /tmp/host.json /tmp/container.json

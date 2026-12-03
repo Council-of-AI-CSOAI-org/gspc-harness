@@ -1,0 +1,1 @@
+{"controls": {"authority_mutation_rejected": true, "held_mutation_rejected": true, "previous_sha256_mutation_rejected": true, "root_mutation_rejected": true, "valid": true, "wrong_key_rejected": true}, "production_ceremony": "NOT_RUN", "scope": "EPHEMERAL_TEST_KEY_ONLY"}
