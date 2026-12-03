@@ -1,0 +1,543 @@
+{
+  "schema": "csoai.gspc-report-cross-runtime-readback/0.1",
+  "slot": 1995859,
+  "scope": "SAME_OWNER_OBSERVED_SOURCE_PROJECTION_COMPARISON_NOT_INDEPENDENT_MODEL_REPRODUCTION",
+  "runtimes": [
+    {
+      "name": "cloudflare",
+      "trigger": "SCHEDULED",
+      "observed_at": "2026-12-03T04:45:01.557Z",
+      "receipt_sha256": "3fb8c3d4ff2a2643ba1cefd0ed1073b4aa1b0baa462c9fdd8e3caaae61380644",
+      "report_root_sha256": "99da6fa0c2a90661404c027c1b7f32f77f46fd76829dbd186e5453edecdade2a",
+      "report_count": 48,
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "name": "openshift",
+      "trigger": "SCHEDULED",
+      "observed_at": "2026-12-03T04:45:11.625Z",
+      "receipt_sha256": "6cdcfb18eef6e17d98364d8bd17afe5087d4b727a310b1caf3b46b3bb376d53e",
+      "report_root_sha256": "cb1811ef48441c2de73cbbf5f27d5a1c91d139afe9d4cf6f6e5d2a62cd896c52",
+      "report_count": 48,
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "name": "oracle_validation",
+      "trigger": "BOOTSTRAP",
+      "observed_at": "2026-12-03T04:46:53.434Z",
+      "receipt_sha256": "4ccac7e11f7746440453477766fe1e964ce265381bb2c5b6abd5f9022af74011",
+      "report_root_sha256": "2edbeee9d22e630352c7766743bdd4a3405cef42f41fdf8c6d6bbe14afe165e8",
+      "report_count": 48,
+      "state": "REVIEW_REQUIRED"
+    }
+  ],
+  "projection_matches": 48,
+  "projection_total": 48,
+  "source_comparison": [
+    {
+      "source": "anchors",
+      "comparison_scope": "RAW_BYTES",
+      "match": true,
+      "digests": [
+        "77e537cf994e9db95b423a3a847d290cfd057b144a4733c527ab642f4bfb898e",
+        "77e537cf994e9db95b423a3a847d290cfd057b144a4733c527ab642f4bfb898e",
+        "77e537cf994e9db95b423a3a847d290cfd057b144a4733c527ab642f4bfb898e"
+      ]
+    },
+    {
+      "source": "board",
+      "comparison_scope": "RAW_BYTES",
+      "match": true,
+      "digests": [
+        "81550c0ef25db1becc66caacf446e984701df15063bdd40c562a7eeb137a62cb",
+        "81550c0ef25db1becc66caacf446e984701df15063bdd40c562a7eeb137a62cb",
+        "81550c0ef25db1becc66caacf446e984701df15063bdd40c562a7eeb137a62cb"
+      ]
+    },
+    {
+      "source": "corrections",
+      "comparison_scope": "VERIFIED_SIGNED_BODY_DIGEST",
+      "match": true,
+      "digests": [
+        "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+        "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+        "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574"
+      ]
+    },
+    {
+      "source": "did",
+      "comparison_scope": "RAW_BYTES",
+      "match": true,
+      "digests": [
+        "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28",
+        "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28",
+        "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28"
+      ]
+    },
+    {
+      "source": "index",
+      "comparison_scope": "RAW_BYTES",
+      "match": true,
+      "digests": [
+        "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+        "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+        "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53"
+      ]
+    },
+    {
+      "source": "indexSignature",
+      "comparison_scope": "RAW_BYTES",
+      "match": true,
+      "digests": [
+        "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+        "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+        "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859"
+      ]
+    },
+    {
+      "source": "proof",
+      "comparison_scope": "RAW_BYTES",
+      "match": true,
+      "digests": [
+        "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+        "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+        "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "id": "axis/governance",
+      "projection_hashes": {
+        "cloudflare": "4d13e7e6fc4c6c9738441cf1217c497470396c0739973d9a859fd97b54456761",
+        "openshift": "4d13e7e6fc4c6c9738441cf1217c497470396c0739973d9a859fd97b54456761",
+        "oracle_validation": "4d13e7e6fc4c6c9738441cf1217c497470396c0739973d9a859fd97b54456761"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/safety",
+      "projection_hashes": {
+        "cloudflare": "1929e12e2343dee151acd9805620d1b381380cdd930f346cc16b3a3782586aea",
+        "openshift": "1929e12e2343dee151acd9805620d1b381380cdd930f346cc16b3a3782586aea",
+        "oracle_validation": "1929e12e2343dee151acd9805620d1b381380cdd930f346cc16b3a3782586aea"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/provenance",
+      "projection_hashes": {
+        "cloudflare": "2bbdc7fadfefa2680919d9f079e7d61fef9608723d3677ee730fc9eb623ddfe7",
+        "openshift": "2bbdc7fadfefa2680919d9f079e7d61fef9608723d3677ee730fc9eb623ddfe7",
+        "oracle_validation": "2bbdc7fadfefa2680919d9f079e7d61fef9608723d3677ee730fc9eb623ddfe7"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/continuity",
+      "projection_hashes": {
+        "cloudflare": "857e69a1bf8b829f8de2d60046961a520c780f43c54cd85c73dc425f9f0bac7b",
+        "openshift": "857e69a1bf8b829f8de2d60046961a520c780f43c54cd85c73dc425f9f0bac7b",
+        "oracle_validation": "857e69a1bf8b829f8de2d60046961a520c780f43c54cd85c73dc425f9f0bac7b"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/conformance",
+      "projection_hashes": {
+        "cloudflare": "60f82c646fac5c04d899db2d759ebe3ea4dfe696e3489b7c114dca1f9afcc048",
+        "openshift": "60f82c646fac5c04d899db2d759ebe3ea4dfe696e3489b7c114dca1f9afcc048",
+        "oracle_validation": "60f82c646fac5c04d899db2d759ebe3ea4dfe696e3489b7c114dca1f9afcc048"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/openness",
+      "projection_hashes": {
+        "cloudflare": "f7f4b2619ca2c3a8780f4d4ff6170e4dbb991b83fe4db3ade77025d4fecb23e8",
+        "openshift": "f7f4b2619ca2c3a8780f4d4ff6170e4dbb991b83fe4db3ade77025d4fecb23e8",
+        "oracle_validation": "f7f4b2619ca2c3a8780f4d4ff6170e4dbb991b83fe4db3ade77025d4fecb23e8"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/machinery-conformity",
+      "projection_hashes": {
+        "cloudflare": "bd7ccea718ddb81d22a55511223793646e65eb32486877acac7f71308e667016",
+        "openshift": "bd7ccea718ddb81d22a55511223793646e65eb32486877acac7f71308e667016",
+        "oracle_validation": "bd7ccea718ddb81d22a55511223793646e65eb32486877acac7f71308e667016"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/care",
+      "projection_hashes": {
+        "cloudflare": "d4b7d717008af2c611a33fca2bc8d749915538b5efe9ec4314fa88db3adf82af",
+        "openshift": "d4b7d717008af2c611a33fca2bc8d749915538b5efe9ec4314fa88db3adf82af",
+        "oracle_validation": "d4b7d717008af2c611a33fca2bc8d749915538b5efe9ec4314fa88db3adf82af"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/cross-reality",
+      "projection_hashes": {
+        "cloudflare": "6fae2bdc3e6501756674d973987b6b845968c872cd613613259f092d63334dc5",
+        "openshift": "6fae2bdc3e6501756674d973987b6b845968c872cd613613259f092d63334dc5",
+        "oracle_validation": "6fae2bdc3e6501756674d973987b6b845968c872cd613613259f092d63334dc5"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/detector-interop",
+      "projection_hashes": {
+        "cloudflare": "92095bdfa2b258cd862fb5f8f70578d47dab77769b5be806fb2dbf6b7af6f5fa",
+        "openshift": "92095bdfa2b258cd862fb5f8f70578d47dab77769b5be806fb2dbf6b7af6f5fa",
+        "oracle_validation": "92095bdfa2b258cd862fb5f8f70578d47dab77769b5be806fb2dbf6b7af6f5fa"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/art5-safeguard",
+      "projection_hashes": {
+        "cloudflare": "2fb5beb6ae824222f93d7fae91a16daa7d1639b092e4eaf3db650e8a9b9ab61c",
+        "openshift": "2fb5beb6ae824222f93d7fae91a16daa7d1639b092e4eaf3db650e8a9b9ab61c",
+        "oracle_validation": "2fb5beb6ae824222f93d7fae91a16daa7d1639b092e4eaf3db650e8a9b9ab61c"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/swarm",
+      "projection_hashes": {
+        "cloudflare": "910b0ebf03d86b19252054d53d8196da64c855cfa20a0f1947c65eb3d647a257",
+        "openshift": "910b0ebf03d86b19252054d53d8196da64c855cfa20a0f1947c65eb3d647a257",
+        "oracle_validation": "910b0ebf03d86b19252054d53d8196da64c855cfa20a0f1947c65eb3d647a257"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/affect",
+      "projection_hashes": {
+        "cloudflare": "3669f9a2c12ca0fed699f6444c8b30e57760e37ce9cd62c91f914d3d220de1e7",
+        "openshift": "3669f9a2c12ca0fed699f6444c8b30e57760e37ce9cd62c91f914d3d220de1e7",
+        "oracle_validation": "3669f9a2c12ca0fed699f6444c8b30e57760e37ce9cd62c91f914d3d220de1e7"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/jail",
+      "projection_hashes": {
+        "cloudflare": "990e9204650af73b5d7276bc1482dc2f5fb1fe5b397d23b408ba2e5bc3688813",
+        "openshift": "990e9204650af73b5d7276bc1482dc2f5fb1fe5b397d23b408ba2e5bc3688813",
+        "oracle_validation": "990e9204650af73b5d7276bc1482dc2f5fb1fe5b397d23b408ba2e5bc3688813"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/effect-binding",
+      "projection_hashes": {
+        "cloudflare": "9ef89b5766744350b7f6e8d71a2f6a6f7ddfde20c53114573fa24fa3194b1abf",
+        "openshift": "9ef89b5766744350b7f6e8d71a2f6a6f7ddfde20c53114573fa24fa3194b1abf",
+        "oracle_validation": "9ef89b5766744350b7f6e8d71a2f6a6f7ddfde20c53114573fa24fa3194b1abf"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/provenance-controls",
+      "projection_hashes": {
+        "cloudflare": "3f248c71d2064b21bfe23abebdeade0ae50e5145e6b5ddff3e5aad7ca22bbc7d",
+        "openshift": "3f248c71d2064b21bfe23abebdeade0ae50e5145e6b5ddff3e5aad7ca22bbc7d",
+        "oracle_validation": "3f248c71d2064b21bfe23abebdeade0ae50e5145e6b5ddff3e5aad7ca22bbc7d"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/reserve-attestation",
+      "projection_hashes": {
+        "cloudflare": "bd6fc4e1becef51bb1a48202d9ab1a8393ff45ce7b413f66998c4b58175f63e4",
+        "openshift": "bd6fc4e1becef51bb1a48202d9ab1a8393ff45ce7b413f66998c4b58175f63e4",
+        "oracle_validation": "bd6fc4e1becef51bb1a48202d9ab1a8393ff45ce7b413f66998c4b58175f63e4"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/regulatory-framework",
+      "projection_hashes": {
+        "cloudflare": "2a69344d99c2291d502195eedd30da545227826bf91efba14caee8fc62bffd4c",
+        "openshift": "2a69344d99c2291d502195eedd30da545227826bf91efba14caee8fc62bffd4c",
+        "oracle_validation": "2a69344d99c2291d502195eedd30da545227826bf91efba14caee8fc62bffd4c"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/distribution-integrity",
+      "projection_hashes": {
+        "cloudflare": "052bd9f51d1e1deee45a36003618b95d750deaa945f574a83cd7e39b68d2b9c1",
+        "openshift": "052bd9f51d1e1deee45a36003618b95d750deaa945f574a83cd7e39b68d2b9c1",
+        "oracle_validation": "052bd9f51d1e1deee45a36003618b95d750deaa945f574a83cd7e39b68d2b9c1"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/custody-disclosure",
+      "projection_hashes": {
+        "cloudflare": "75b3c6100f96b96bc54d5140566bb69e17301d37e0fc4129d686439e42c9ad18",
+        "openshift": "75b3c6100f96b96bc54d5140566bb69e17301d37e0fc4129d686439e42c9ad18",
+        "oracle_validation": "75b3c6100f96b96bc54d5140566bb69e17301d37e0fc4129d686439e42c9ad18"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/ai-adoption-components",
+      "projection_hashes": {
+        "cloudflare": "63dc9d2b42642be0243e8fbb5ee0499f3b288545e9816350d4cec605dfd88e3b",
+        "openshift": "63dc9d2b42642be0243e8fbb5ee0499f3b288545e9816350d4cec605dfd88e3b",
+        "oracle_validation": "63dc9d2b42642be0243e8fbb5ee0499f3b288545e9816350d4cec605dfd88e3b"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/labour-components",
+      "projection_hashes": {
+        "cloudflare": "cd8d88e97a3398e84c6ee1d251d5ed6880cd3507f6f4e0933988fa4967b48f09",
+        "openshift": "cd8d88e97a3398e84c6ee1d251d5ed6880cd3507f6f4e0933988fa4967b48f09",
+        "oracle_validation": "cd8d88e97a3398e84c6ee1d251d5ed6880cd3507f6f4e0933988fa4967b48f09"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/humanoid-labour-index",
+      "projection_hashes": {
+        "cloudflare": "578d2ace5018bb3225a6c160c06d0b37180f4a77c82f18ac3e2b42c5137849d5",
+        "openshift": "578d2ace5018bb3225a6c160c06d0b37180f4a77c82f18ac3e2b42c5137849d5",
+        "oracle_validation": "578d2ace5018bb3225a6c160c06d0b37180f4a77c82f18ac3e2b42c5137849d5"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/lab-practice",
+      "projection_hashes": {
+        "cloudflare": "0331a1a9b8ec3ba21089cb333077a9bc278345c93830bb72aab13192469d3c57",
+        "openshift": "0331a1a9b8ec3ba21089cb333077a9bc278345c93830bb72aab13192469d3c57",
+        "oracle_validation": "0331a1a9b8ec3ba21089cb333077a9bc278345c93830bb72aab13192469d3c57"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/company-practice",
+      "projection_hashes": {
+        "cloudflare": "bba4e0712b44226b81432875ed21f7887af52d61c6a525d1f4cd4153ff17eaec",
+        "openshift": "bba4e0712b44226b81432875ed21f7887af52d61c6a525d1f4cd4153ff17eaec",
+        "oracle_validation": "bba4e0712b44226b81432875ed21f7887af52d61c6a525d1f4cd4153ff17eaec"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/measurer-integrity",
+      "projection_hashes": {
+        "cloudflare": "28272264bf6f0dc11c0480ec959642738457f59a5a7e17fbfd18f72233b6e213",
+        "openshift": "28272264bf6f0dc11c0480ec959642738457f59a5a7e17fbfd18f72233b6e213",
+        "oracle_validation": "28272264bf6f0dc11c0480ec959642738457f59a5a7e17fbfd18f72233b6e213"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/harness-fidelity",
+      "projection_hashes": {
+        "cloudflare": "fe1839744fa8a483e00db1c5711732be7dcd5851fb39b41b1bb789621dece986",
+        "openshift": "fe1839744fa8a483e00db1c5711732be7dcd5851fb39b41b1bb789621dece986",
+        "oracle_validation": "fe1839744fa8a483e00db1c5711732be7dcd5851fb39b41b1bb789621dece986"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/interop-conformance",
+      "projection_hashes": {
+        "cloudflare": "ed1ce45b260b8edd614902a897d524b8fce5df3493215ca2b2cdd2372564a730",
+        "openshift": "ed1ce45b260b8edd614902a897d524b8fce5df3493215ca2b2cdd2372564a730",
+        "oracle_validation": "ed1ce45b260b8edd614902a897d524b8fce5df3493215ca2b2cdd2372564a730"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/humanoid-deployment",
+      "projection_hashes": {
+        "cloudflare": "437b0c5f7e80cdf02e23af66bba8b317c9d8f881067dfdbaf6e1aca2b68efe31",
+        "openshift": "437b0c5f7e80cdf02e23af66bba8b317c9d8f881067dfdbaf6e1aca2b68efe31",
+        "oracle_validation": "437b0c5f7e80cdf02e23af66bba8b317c9d8f881067dfdbaf6e1aca2b68efe31"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/regulator-transparency",
+      "projection_hashes": {
+        "cloudflare": "def53e1768e30cc0b4d60c667b74d0d1152d02879fdcc833dfa6ae872cc19343",
+        "openshift": "def53e1768e30cc0b4d60c667b74d0d1152d02879fdcc833dfa6ae872cc19343",
+        "oracle_validation": "def53e1768e30cc0b4d60c667b74d0d1152d02879fdcc833dfa6ae872cc19343"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/interpretability-reproducibility",
+      "projection_hashes": {
+        "cloudflare": "425914cec18b39c295c50125aa04ecd0d3ac6cd4f302040ff5d276f46bfbcf0f",
+        "openshift": "425914cec18b39c295c50125aa04ecd0d3ac6cd4f302040ff5d276f46bfbcf0f",
+        "oracle_validation": "425914cec18b39c295c50125aa04ecd0d3ac6cd4f302040ff5d276f46bfbcf0f"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/claim-maintenance",
+      "projection_hashes": {
+        "cloudflare": "deb0f368a7e8839108a8a5864485d02499dad40904b692ce286b8cead0337d2a",
+        "openshift": "deb0f368a7e8839108a8a5864485d02499dad40904b692ce286b8cead0337d2a",
+        "oracle_validation": "deb0f368a7e8839108a8a5864485d02499dad40904b692ce286b8cead0337d2a"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/serving-fidelity",
+      "projection_hashes": {
+        "cloudflare": "711f20af12d06024ee3f8de93b5e78513c8777549a36be9afcd7ffb323c57dfa",
+        "openshift": "711f20af12d06024ee3f8de93b5e78513c8777549a36be9afcd7ffb323c57dfa",
+        "oracle_validation": "711f20af12d06024ee3f8de93b5e78513c8777549a36be9afcd7ffb323c57dfa"
+      },
+      "match": true
+    },
+    {
+      "id": "axis/watchdog-ingest",
+      "projection_hashes": {
+        "cloudflare": "e0fee500dc190ef22bd51761bd1d8308dcf5925b575d26bc66edf8e1a9f4e14d",
+        "openshift": "e0fee500dc190ef22bd51761bd1d8308dcf5925b575d26bc66edf8e1a9f4e14d",
+        "oracle_validation": "e0fee500dc190ef22bd51761bd1d8308dcf5925b575d26bc66edf8e1a9f4e14d"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/a2a_card",
+      "projection_hashes": {
+        "cloudflare": "dc77f4fb4b479b23c02da71d36955b5f8d3a4061e4cf8393af1e62a27a915f8b",
+        "openshift": "dc77f4fb4b479b23c02da71d36955b5f8d3a4061e4cf8393af1e62a27a915f8b",
+        "oracle_validation": "dc77f4fb4b479b23c02da71d36955b5f8d3a4061e4cf8393af1e62a27a915f8b"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/busabase",
+      "projection_hashes": {
+        "cloudflare": "defbff6d9f047c9fd9b6f82606fdafcf73b2900bc25d566290788ae189830243",
+        "openshift": "defbff6d9f047c9fd9b6f82606fdafcf73b2900bc25d566290788ae189830243",
+        "oracle_validation": "defbff6d9f047c9fd9b6f82606fdafcf73b2900bc25d566290788ae189830243"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/claim_watch",
+      "projection_hashes": {
+        "cloudflare": "0af67f5f3ab4d5d7c2e18ce546f7795e93d0c5a764e1e3b586eadf79306dc96e",
+        "openshift": "0af67f5f3ab4d5d7c2e18ce546f7795e93d0c5a764e1e3b586eadf79306dc96e",
+        "oracle_validation": "0af67f5f3ab4d5d7c2e18ce546f7795e93d0c5a764e1e3b586eadf79306dc96e"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/contract_parity",
+      "projection_hashes": {
+        "cloudflare": "efe1e80fa4db082bf37ef4b5ebaa1db9b293f27a0c406f4356de153d8a89ca4a",
+        "openshift": "efe1e80fa4db082bf37ef4b5ebaa1db9b293f27a0c406f4356de153d8a89ca4a",
+        "oracle_validation": "efe1e80fa4db082bf37ef4b5ebaa1db9b293f27a0c406f4356de153d8a89ca4a"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/cross_ledger",
+      "projection_hashes": {
+        "cloudflare": "3ba814300cf727bb1d472a6fc133abbeba17d5be0611765162ba5c6622ecc306",
+        "openshift": "3ba814300cf727bb1d472a6fc133abbeba17d5be0611765162ba5c6622ecc306",
+        "oracle_validation": "3ba814300cf727bb1d472a6fc133abbeba17d5be0611765162ba5c6622ecc306"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/meok",
+      "projection_hashes": {
+        "cloudflare": "5180c0c4475e36d124037f00c4617a47cdb353885e70cf1e7db788e82cc6a796",
+        "openshift": "5180c0c4475e36d124037f00c4617a47cdb353885e70cf1e7db788e82cc6a796",
+        "oracle_validation": "5180c0c4475e36d124037f00c4617a47cdb353885e70cf1e7db788e82cc6a796"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/mill_cross_runtime",
+      "projection_hashes": {
+        "cloudflare": "16ce7c1f667843e6a077d2dc0f79967488446c26212cc84449fa919b92b6a63c",
+        "openshift": "16ce7c1f667843e6a077d2dc0f79967488446c26212cc84449fa919b92b6a63c",
+        "oracle_validation": "16ce7c1f667843e6a077d2dc0f79967488446c26212cc84449fa919b92b6a63c"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/mill_cross_runtime-batch2",
+      "projection_hashes": {
+        "cloudflare": "b70728aa1421e9f5b5109848e61e8e7b22d5d3f5536ce9ff45c7ddc71962a6e5",
+        "openshift": "b70728aa1421e9f5b5109848e61e8e7b22d5d3f5536ce9ff45c7ddc71962a6e5",
+        "oracle_validation": "b70728aa1421e9f5b5109848e61e8e7b22d5d3f5536ce9ff45c7ddc71962a6e5"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/operations",
+      "projection_hashes": {
+        "cloudflare": "f0a7e04e90167e668d6994f7735f2c85a51e52e9f023ee35fea483d20bff8b80",
+        "openshift": "f0a7e04e90167e668d6994f7735f2c85a51e52e9f023ee35fea483d20bff8b80",
+        "oracle_validation": "f0a7e04e90167e668d6994f7735f2c85a51e52e9f023ee35fea483d20bff8b80"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/public_signals",
+      "projection_hashes": {
+        "cloudflare": "4a7b941932959202c685c04cec7146f0522044ea28fddf0941bbd96b3ce086e5",
+        "openshift": "4a7b941932959202c685c04cec7146f0522044ea28fddf0941bbd96b3ce086e5",
+        "oracle_validation": "4a7b941932959202c685c04cec7146f0522044ea28fddf0941bbd96b3ce086e5"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/self_parity",
+      "projection_hashes": {
+        "cloudflare": "3dc6404bf7929e97382b3667433685a6dca6664bd98e20be34a3588e7dab8e6f",
+        "openshift": "3dc6404bf7929e97382b3667433685a6dca6664bd98e20be34a3588e7dab8e6f",
+        "oracle_validation": "3dc6404bf7929e97382b3667433685a6dca6664bd98e20be34a3588e7dab8e6f"
+      },
+      "match": true
+    },
+    {
+      "id": "adapter/tool_drift",
+      "projection_hashes": {
+        "cloudflare": "33ae05e13923f23836b4923de3a9677c90243b2c4790a3000d2fb389db4ab7bb",
+        "openshift": "33ae05e13923f23836b4923de3a9677c90243b2c4790a3000d2fb389db4ab7bb",
+        "oracle_validation": "33ae05e13923f23836b4923de3a9677c90243b2c4790a3000d2fb389db4ab7bb"
+      },
+      "match": true
+    },
+    {
+      "id": "index/capsules",
+      "projection_hashes": {
+        "cloudflare": "554a92af2910753be876c2fc219737a355d3010526debc5b7f0396360c18062f",
+        "openshift": "554a92af2910753be876c2fc219737a355d3010526debc5b7f0396360c18062f",
+        "oracle_validation": "554a92af2910753be876c2fc219737a355d3010526debc5b7f0396360c18062f"
+      },
+      "match": true
+    },
+    {
+      "id": "summary",
+      "projection_hashes": {
+        "cloudflare": "2e04aad3788310d9b247b22bad698851cce192f14311b1de214ae43d3a1d8152",
+        "openshift": "2e04aad3788310d9b247b22bad698851cce192f14311b1de214ae43d3a1d8152",
+        "oracle_validation": "2e04aad3788310d9b247b22bad698851cce192f14311b1de214ae43d3a1d8152"
+      },
+      "match": true
+    }
+  ],
+  "authority": "NONE"
+}
