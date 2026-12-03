@@ -56,9 +56,9 @@ jobs:
           set -euo pipefail
           IMAGE=registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524
           R="$(mktemp -d)"
-          chmod 777 "$R"
+          podman unshare chown 10001:0 "$R"
           podman run --rm --read-only --cap-drop ALL --security-opt no-new-privileges --user 10001:0 --memory 512m --cpus 1 -e HOME=/tmp -e GSPC_RECEIPT_MIN_FREE_MIB=64 --tmpfs /tmp:rw,size=32m -v "$PWD/deployment/gspc-continuous:/app:ro" -v "$R:/receipts:rw" --entrypoint node "$IMAGE" /app/run-once.mjs /receipts BOOTSTRAP
-          python3 - "$R" <<'PY'
+          podman unshare python3 - "$R" <<'PY'
           import hashlib,json,sys
           from pathlib import Path
           rows=list(Path(sys.argv[1]).glob("*.json"));assert len(rows)==1
