@@ -6,7 +6,7 @@ import {project,compareProbes,deriveChanges,slotFor,observe,SOURCES,getBytes,sha
 const good={board:true,corrections:true,index:true,proof:true};
 const t='2026-12-03T03:40:00Z';
 function fixture(){
- return {board:{axes:[{axis:'a',status:'MEASURED',kind:'model-comparison',separation:'TIE'}],totals:{axes:1,measured_axes:1,comparison_axes:1,separated_leads:0,ties:1,untested_separations:0},daily_report_quotation:{held_axes:{},policy_as_of:'2026-12-03'}},corrections:{corrections:[]},index:{date:'2026-12-03',freshness:{adapters:{one:{state:'FRESH',last_good_date:'2026-12-03'}}}},anchors:{opentimestamps:{state:'PENDING_CALENDAR_COMMITMENT'}}};
+ return {board:{axes:[{axis:'a',status:'MEASURED',kind:'model-comparison',separation:'TIE'}],totals:{axes:1,measured_axes:1,comparison_axes:1,separated_leads:0,ties:1,untested_separations:0},daily_report_quotation:{held_axes:{},policy_as_of:'2026-12-03'}},corrections:{corrections:[]},index:{date:'2026-12-03',n_capsules_total:1,batches:[{adapter:'one',n_capsules:1,states:{MEASURED:1}}],freshness:{adapters:{one:{state:'FRESH',last_good_date:'2026-12-03'}}}},anchors:{opentimestamps:{state:'PENDING_CALENDAR_COMMITMENT'}}};
 }
 test('valid snapshot does not grant execution',()=>assert.equal(project(fixture(),good,t).state,'VERIFIED_SNAPSHOT'));
 test('failed signature prevents publication projection',()=>{const r=project(fixture(),{...good,index:false},t);assert.equal(r.state,'INTEGRITY_FAILED');assert.equal(r.board,null)});

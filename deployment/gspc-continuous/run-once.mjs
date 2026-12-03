@@ -2,6 +2,7 @@ import {readdir,readFile,writeFile,link,unlink,stat,statfs,mkdir} from 'node:fs/
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
 import {observe,slotFor,sha,verifyStoredRow,deriveChanges,describeChanges} from './edge/reconcile.mjs';
+import {buildReports} from './edge/reports.mjs';
 const dir=process.argv[2];
 const trigger=process.argv[3]??'BOOTSTRAP';
 if(!dir||!['BOOTSTRAP','SCHEDULED'].includes(trigger))throw Error('Usage: run-once.mjs <private-receipt-directory> [BOOTSTRAP|SCHEDULED]');
@@ -24,9 +25,10 @@ const body={...observation,scheduled_at:new Date(now).toISOString(),trigger_kind
  source_change_events:describeChanges(observation.sources,priorSources),
  last_observed_sources:{...priorSources,...Object.fromEntries(Object.entries(observation.sources).filter(([,v])=>v.state==='OBSERVED'))},
  missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
+body.report_manifest=buildReports(body).manifest;
 const encoded=JSON.stringify(body);
 const row={slot,observed_at:body.observed_at,state:body.state,body:encoded,body_sha256:sha(encoded),predecessor_sha256:body.predecessor_sha256,trigger_kind:trigger};
 if(!verifyStoredRow(row))throw Error('GENERATED_RECEIPT_INVALID');
 const tmp=join(dir,'.tmp-'+randomUUID());
 try{await writeFile(tmp,JSON.stringify(row)+'\n',{flag:'wx',mode:0o600});await link(tmp,join(dir,slot+'.json'))}finally{await unlink(tmp).catch(()=>{})}
-console.log(JSON.stringify({status:'RECORDED',slot,state:body.state,integrity:body.integrity,interoperability:body.interoperability,body_sha256:row.body_sha256,trigger_kind:trigger}));
+console.log(JSON.stringify({status:'RECORDED',slot,state:body.state,integrity:body.integrity,interoperability:body.interoperability,body_sha256:row.body_sha256,report_count:body.report_manifest.report_count,report_root_sha256:body.report_manifest.root_sha256,trigger_kind:trigger}));

@@ -2,6 +2,7 @@ import {createHash} from 'node:crypto';
 import {Buffer} from 'node:buffer';
 import {checkIntegrity,describeAxis,describeSource,correctionBodyDigest} from './receiver-core.mjs';
 import {variants,growth} from './manifest.mjs';
+import {axisDetails,indexDetails,buildReports} from './reports.mjs';
 const base='https://councilof.ai';
 export const SOURCES={
  board:base+'/api/gspc',corrections:base+'/api/corrections',
@@ -41,9 +42,11 @@ export function project(input,integrity,at){
  const valid=Array.isArray(axes)&&axes.length>0&&axes.every(a=>typeof a.axis==='string'&&a.axis.length>0)&&new Set(axes.map(a=>a.axis)).size===axes.length;
  const t=input.board.totals??{};
  if(!valid||!safeInt(t.axes)||!safeInt(t.measured_axes)||axes.length!==t.axes||axes.filter(a=>a.status==='MEASURED').length!==t.measured_axes)return {state:'REVIEW_REQUIRED',board:null,axes:[],adapters:[],reasons:['ROSTER_OR_MEASURED_COUNT_MISMATCH']};
- const rows=axes.map(a=>({...describeAxis(a.axis,input.board.daily_report_quotation,input.corrections.corrections??[],integrity),measurement_status:a.status??null,kind:a.kind??null,separation:a.separation??null}));
+ const rows=axes.map(a=>({...describeAxis(a.axis,input.board.daily_report_quotation,input.corrections.corrections??[],integrity),measurement_status:a.status??null,kind:a.kind??null,separation:a.separation??null,report_detail:axisDetails(a)}));
+ const index_detail=indexDetails(input.index);
  const adapters=Object.keys(input.index.freshness?.adapters??{}).map(k=>describeSource(k,input.index,input.anchors,integrity));
  const reasons=[];
+ if(!index_detail.batch_total_reconciles||!index_detail.batch_state_counts_reconcile)reasons.push('INDEX_BATCH_COUNTS_UNCHECKABLE_OR_MISMATCH');
  const today=at.slice(0,10),yesterday=new Date(Date.parse(today)-86400000).toISOString().slice(0,10);
  if(![today,yesterday].includes(input.index.date))reasons.push('INDEX_OUTSIDE_DAILY_WINDOW');
  if(!adapters.length||adapters.some(a=>a.freshness!=='FRESH'||a.timestampState==='UNCHECKABLE'))reasons.push('ADAPTER_FRESHNESS_OR_PROOF_GAP');
@@ -55,7 +58,7 @@ export function project(input,integrity,at){
    public_count:t.public_count??null,quoted_holds:rows.filter(a=>a.quotation==='QUOTE_HELD').length,
    index_date:input.index.date??null,index_root:input.index.index_root??null,
    source_as_of:input.board.measured_on?.date??null,source_scope:'PUBLISHED_HISTORICAL_MEASUREMENTS_NOT_NEW_MODEL_RUNS'},
-   axes:rows,adapters};
+   axes:rows,adapters,index_detail};
 }
 export function compareProbes(results){
  return results.length===3&&results.every(r=>r.state==='MATCH')?'MATCH':'HOLD';
@@ -95,7 +98,7 @@ export async function observe(slot,at,fetcher=fetch){
  const reasons=[...projection.reasons];if(interoperability!=='MATCH')reasons.push('SYNTHETIC_CROSS_RUNTIME_PROBE_HOLD');
  return {schema:'csoai.gspc-continuous-observation/0.1',slot,observed_at:at,
   state:projection.state==='VERIFIED_SNAPSHOT'&&interoperability!=='MATCH'?'REVIEW_REQUIRED':projection.state,
-  reasons,sources,integrity,board:projection.board,axes:projection.axes,adapters:projection.adapters,
+  reasons,sources,integrity,board:projection.board,axes:projection.axes,adapters:projection.adapters,index_detail:projection.index_detail??null,
   probe_mask:mask,probes,interoperability,execution_authority:false,production_release_authority:false,
   new_model_measurements:0,scope:'READ_ONLY_PUBLIC_SOURCE_RECONCILIATION_AND_SYNTHETIC_INTEROP_PROBES'};
 }
@@ -139,6 +142,7 @@ export async function reconcile(db,scheduledTime,triggerKind,fetcher=fetch){
  const body={...observation,scheduled_at:new Date(scheduledTime).toISOString(),trigger_kind:triggerKind,
   predecessor_sha256:prev?.body_sha256??null,changed_sources:deriveChanges(observation.sources,previousDigests),
   source_change_events:describeChanges(observation.sources,previousDigests),last_observed_sources,missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
+ body.report_manifest=buildReports(body).manifest;
  const encoded=JSON.stringify(body),digest=sha(encoded);
  const result=await db.prepare("INSERT INTO observations(slot,observed_at,state,body,body_sha256,predecessor_sha256,trigger_kind) SELECT ?,?,?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM observations WHERE slot>=?) AND COALESCE((SELECT body_sha256 FROM observations ORDER BY slot DESC LIMIT 1),'')=?")
  .bind(slot,body.observed_at,body.state,encoded,digest,body.predecessor_sha256,triggerKind,slot,body.predecessor_sha256??'').run();

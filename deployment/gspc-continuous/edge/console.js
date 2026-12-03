@@ -8,11 +8,11 @@ const safeLink=(parent,text,url)=>{try{const u=new URL(url,location.origin);if(u
 const tone=s=>['MATCH','VERIFIED','FRESH','NO_LISTED_HOLD','VERIFIED_SNAPSHOT','EXACT_ROSTER_MATCH'].includes(s)?'ok':/FAILED|MISMATCH|UNOBSERVABLE|INVALID|STALE_MONITOR/.test(s)?'bad':'hold';
 const pill=(p,s)=>add(p,'span',fmt(s),'pill '+tone(String(s)));
 const pair=(p,name,val)=>{const r=add(p,'div',null,'check');add(r,'span',name);pill(r,val)};
-const tab=id=>{for(const b of document.querySelectorAll('[role=tab]'))b.setAttribute('aria-selected',String(b.dataset.tab===id));for(const p of document.querySelectorAll('[role=tabpanel]'))p.hidden=p.id!==id};
+const tab=id=>{for(const b of document.querySelectorAll('[role=tab]'))b.setAttribute('aria-selected',String(b.dataset.tab===id));for(const p of document.querySelectorAll('[role=tabpanel]'))p.hidden=p.id!==id;if(id==='reports')loadReports()};
 for(const b of document.querySelectorAll('[data-tab],[data-go]'))b.addEventListener('click',()=>tab(b.dataset.tab||b.dataset.go));
 let data=null, hist=[], busy=false;
 function metric(title,val,note,hold=false){const m=add(el('metrics'),'div',null,'metric');add(m,'div',title,'small');add(m,'div',fmt(val),'value'+(hold?' hold':''));add(m,'div',note,'sub')}
-function reset(){for(const id of ['metrics','decision','top-tasks','checks','changes','adapters','axis-list','queue-list','history-list','timeline'])clear(id);for(const id of ['axis-count','queue-count','roster-note','history-state'])el(id).textContent='';data=null;hist=[];el('receipt-result').textContent='No receipt selected.'}
+function reset(){for(const id of ['metrics','decision','top-tasks','checks','changes','adapters','axis-list','queue-list','history-list','timeline'])clear(id);for(const id of ['axis-count','queue-count','roster-note','history-state'])el(id).textContent='';data=null;hist=[];reportRequest++;clear('report-list');clear('report-links');el('report-manifest').textContent='No verified observation.';el('receipt-result').textContent='No receipt selected.'}
 function axes(){
  clear('axis-list');if(!data)return;
  const q=el('axis-search').value.toLowerCase().trim(),filter=el('axis-filter').value;
@@ -31,6 +31,31 @@ function queue(){
  el('queue-count').textContent=rows.length+' / '+data.review_queue.length+' candidates';
  for(const t of rows){const tr=add(el('queue-list'),'tr');pill(add(tr,'td'),t.priority);const c=add(tr,'td');add(c,'strong',t.title);add(c,'div',t.reason,'small');add(tr,'td',t.owner);safeLink(add(tr,'td'),'Read source',t.source)}
  if(!rows.length){const c=add(add(el('queue-list'),'tr'),'td','No matching review candidates.','empty');c.colSpan=4}
+}
+let reportRequest=0;
+async function loadReports(){
+ const request=++reportRequest,slot=data?.receipt?.slot;
+ clear('report-list');clear('report-links');el('report-result').textContent='Select Verify to recompute a report digest.';
+ if(slot==null){el('report-manifest').textContent='HOLD — no verified observation available.';return}
+ el('report-manifest').textContent='Loading manifest for slot '+slot+'…';
+ try{
+  const base='/api/reports/'+slot,r=await fetch(base,{cache:'no-store'}),m=await r.json();
+  if(request!==reportRequest||data?.receipt?.slot!==slot)return;
+  if(!r.ok||m.receipt_sha256!==data.receipt.sha256||m.manifest?.slot!==slot)throw Error('Receipt binding mismatch');
+  el('report-manifest').replaceChildren();add(el('report-manifest'),'strong',m.manifest.report_count+' reports · '+m.binding);add(el('report-manifest'),'div','Report root: '+m.manifest.root_sha256,'codebox');
+  for(const [label,path] of [['Read full report',base+'/report.md'],['Download JSON bundle',base+'/bundle'],['Manifest',base]]){const a=safeLink(el('report-links'),label,path);a.className='action'}
+  for(const item of m.manifest.entries){
+   const tr=add(el('report-list'),'tr');safeLink(add(tr,'td'),item.id,base+'/'+item.id);add(add(tr,'td'),'code',item.sha256.slice(0,16)+'…');
+   const b=add(add(tr,'td'),'button','Verify','action');b.addEventListener('click',async()=>{
+    const out=el('report-result');out.textContent='Verifying '+item.id+'…';
+    try{const r=await fetch(base+'/'+item.id,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);
+     const bytes=await r.arrayBuffer(),hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),x=>x.toString(16).padStart(2,'0')).join('');
+     if(request!==reportRequest)return;
+     out.textContent=hash===item.sha256&&hash===r.headers.get('X-Report-SHA256')&&r.headers.get('X-Receipt-SHA256')===m.receipt_sha256?'MATCH — '+item.id+' exact report bytes verified':'HOLD — report digest mismatch';
+    }catch(e){out.textContent='HOLD — '+e.message}
+   });
+  }
+ }catch(e){if(request===reportRequest)el('report-manifest').textContent='HOLD — '+e.message}
 }
 async function verifyReceipt(row){
  const out=el('receipt-result');out.textContent='Verifying exact bytes for slot '+row.slot+'…';
@@ -61,7 +86,7 @@ function show(){
  clear('adapters');for(const x of a){const tr=add(el('adapters'),'tr');add(tr,'td',x.source);pill(add(tr,'td'),x.freshness);add(tr,'td',fmt(x.recordedObservationDate))}
  if(!a.length){const c=add(add(el('adapters'),'tr'),'td','No verified adapter observation.','empty');c.colSpan=3}
  el('roster-note').replaceChildren();add(el('roster-note'),'span',d.registry.state+' · '+d.registry.declared_specialists+' declared specialists · proposed work, not deployed agents. ');safeLink(el('roster-note'),'Pinned source registry',d.registry.source);
- axes();queue();showHistory();
+ axes();queue();showHistory();if(!el("reports").hidden)loadReports();
 }
 async function refresh(){
  if(busy)return;busy=true;el('refresh').disabled=true;

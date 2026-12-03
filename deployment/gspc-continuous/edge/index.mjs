@@ -1,6 +1,7 @@
 import {reconcile,verifyStoredRow} from './reconcile.mjs';
 import {HTML,APP} from './ui.mjs';
 import {operations,ageState} from './ops-model.mjs';
+import {verifyReportSet,canonicalReport,reportHash,reportMarkdown} from './reports.mjs';
 const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'};
 const json=(body,status=200)=>new Response(JSON.stringify(body,null,2),{status,headers:{...headers,'Content-Type':'application/json; charset=utf-8'}});
 export default {
@@ -16,6 +17,21 @@ export default {
    if(!row)return json({error:'NOT_FOUND'},404);
    if(!verifyStoredRow(row))return json({error:'STORED_DIGEST_MISMATCH'},503);
    return new Response(row.body,{headers:{...headers,'Content-Type':'application/json; charset=utf-8','X-Receipt-SHA256':row.body_sha256}});
+  }
+  const reportPath=/^\/api\/reports\/(latest|0|[1-9][0-9]{0,12})(?:\/(bundle|report\.md|summary|index\/capsules|axis\/[a-z0-9_-]{1,80}|adapter\/[a-z0-9_-]{1,80}))?$/.exec(path);
+  if(reportPath){
+   const row=reportPath[1]==='latest'?await env.DB.prepare('SELECT * FROM observations ORDER BY slot DESC LIMIT 1').first():await env.DB.prepare('SELECT * FROM observations WHERE slot=?').bind(Number(reportPath[1])).first();
+   if(!row)return json({error:'OBSERVATION_NOT_FOUND'},404);
+   if(!verifyStoredRow(row))return json({error:'STORED_DIGEST_MISMATCH'},503);
+   let set;try{set=verifyReportSet(JSON.parse(row.body))}catch{return json({error:'REPORT_MANIFEST_MISMATCH'},503)}
+   const envelope={manifest:set.manifest,binding:set.binding,receipt_sha256:row.body_sha256,receipt_url:'/api/receipt/'+row.slot};
+   const view=reportPath[2];
+   if(!view)return json(envelope);
+   if(view==='bundle')return json({...envelope,reports:set.reports});
+   if(view==='report.md')return new Response(reportMarkdown(set,row.body_sha256),{headers:{...headers,'Content-Type':'text/plain; charset=utf-8'}});
+   const r=set.reports.find(x=>x.id===view);
+   if(!r)return json({error:'REPORT_NOT_FOUND'},404);
+   return new Response(canonicalReport(r),{headers:{...headers,'Content-Type':'application/json; charset=utf-8','X-Report-SHA256':reportHash(r),'X-Receipt-SHA256':row.body_sha256,'X-Report-Binding':set.binding}});
   }
   if(path==='/api/operations'){
    const row=await env.DB.prepare('SELECT * FROM observations ORDER BY slot DESC LIMIT 1').first();
