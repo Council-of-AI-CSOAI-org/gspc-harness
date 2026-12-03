@@ -1,0 +1,35 @@
+# SPDX-License-Identifier: Apache-2.0
+# Portable measurement runner. One image, one job, same result under Podman, Docker,
+# Kubernetes/OpenShift and GitHub Actions.
+#
+# Base: Red Hat UBI 9 Python 3.12, pinned by digest. The pin is reused from gspc-harness
+# PR #16 (.github/workflows/gspc-continuous-research.yml at commit
+# 38bf23817423e71c576bf9869fc8a69f0be06660), where CI pulled and ran it rootless.
+ARG BASE_IMAGE=registry.access.redhat.com/ubi9/python-312@sha256:fe8ca882d4a0168b1761ce4baaccd85c800eaffef63f9a130d0d4a74ea26424a
+FROM ${BASE_IMAGE}
+ARG BASE_IMAGE
+ENV GSPC_BASE_IMAGE=${BASE_IMAGE} \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PYTHONUNBUFFERED=1 \
+    PIP_NO_CACHE_DIR=1 \
+    PIP_DISABLE_PIP_VERSION_CHECK=1
+
+# The UBI Python image already runs as the non-root user 1001 in group 0; nothing here needs root.
+USER 1001
+WORKDIR /opt/app-root/src/runner
+
+COPY --chown=1001:0 requirements.lock ./
+RUN pip install --only-binary=:all: --require-hashes --no-deps -r requirements.lock
+
+COPY --chown=1001:0 pins.json evidence.py job.py ./
+
+# Build-time fetch of the pinned model and dataset. Every file is checked against its pinned
+# size and SHA-256; the build stops on any mismatch. The job itself then needs no network.
+RUN python3 -c "import onnxruntime, tokenizers, numpy, pyarrow" \
+ && python3 job.py fetch --inputs /opt/app-root/inputs \
+ && chmod -R a+rX,go-w /opt/app-root/inputs /opt/app-root/src/runner
+
+# No secrets, no credentials, no signing keys are copied or expected. Outputs go to /out.
+VOLUME /out
+ENTRYPOINT ["python3", "/opt/app-root/src/runner/job.py"]
+CMD ["run", "--inputs", "/opt/app-root/inputs", "--out", "/out"]

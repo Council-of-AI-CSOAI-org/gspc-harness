@@ -1,0 +1,139 @@
+name: Runner UBI end-to-end
+# Builds the runner image and runs the real job inside it on every pull request that touches
+# runner/. Nothing is pushed to a registry, nothing is deployed, nothing is signed or published.
+# Outputs are kept as run artifacts for 7 days and nowhere else.
+on:
+  pull_request:
+    paths:
+      - 'runner/**'
+      - '.github/workflows/runner-ubi-end-to-end.yml'
+permissions:
+  contents: read
+concurrency:
+  group: runner-ubi-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  unit:
+    name: unit (negative controls, manifest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Negative controls on synthetic rows and on the committed local run
+        run: python3 -B -m unittest discover -s runner/tests -v
+      - name: Job manifest tests and reproducibility
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest discover -s runner/openshift -p 'test_*.py' -v
+          python3 -B runner/openshift/render.py > /tmp/job.json
+          cmp runner/openshift/job.json /tmp/job.json
+  container:
+    name: container (${{ matrix.engine }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [podman, docker]
+    env:
+      ENGINE: ${{ matrix.engine }}
+      IMAGE: localhost/gspc-runner:ci
+      LOCAL_RUN: runner/evidence/local-m4-20261203
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Build image (pinned UBI base, hash-locked wheels, pinned inputs)
+        run: |
+          set -euo pipefail
+          $ENGINE version
+          if [ "$ENGINE" = podman ]; then test "$(podman info --format '{{.Host.Security.Rootless}}')" = true; fi
+          $ENGINE build -t "$IMAGE" -f runner/Containerfile runner
+          IMAGE_ID="$($ENGINE image inspect --format '{{.Id}}' "$IMAGE")"
+          echo "IMAGE_ID=$IMAGE_ID" >> "$GITHUB_ENV"
+          echo "image id: $IMAGE_ID"
+          test "$($ENGINE image inspect --format '{{.Config.User}}' "$IMAGE")" = 1001
+          O="$(mktemp -d)"; chmod 0755 "$O"; echo "O=$O" >> "$GITHUB_ENV"
+      - name: Run the job twice (no network, read-only root, arbitrary non-root user)
+        run: |
+          set -euo pipefail
+          for r in a b; do
+            mkdir -p "$O/$r"; chmod 0755 "$O/$r"
+            if [ "$ENGINE" = podman ]; then podman unshare chown 10001:0 "$O/$r"; else sudo chown 10001:0 "$O/$r"; fi
+            $ENGINE run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges \
+              --user 10001:0 --memory 3g --cpus 2 --tmpfs /tmp:rw,size=64m -e HOME=/tmp \
+              -e GSPC_IMAGE_ID="$IMAGE_ID" -v "$O/$r:/out:rw" "$IMAGE"
+            ls -l "$O/$r"
+          done
+      - name: Separate verify command inside a fresh container (binds rows to the pinned dataset)
+        run: |
+          set -euo pipefail
+          for r in a b; do
+            $ENGINE run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges \
+              --user 10001:0 --tmpfs /tmp:rw,size=64m -e HOME=/tmp -v "$O/$r:/out:ro" "$IMAGE" \
+              verify --out /out --inputs /opt/app-root/inputs --expect-reference --expect-unreviewed --strict-source
+          done
+      - name: Wrong pin must stop the job before scoring
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          p = json.load(open("runner/pins.json"))
+          p["model"]["files"]["onnx/model_quantized.onnx"]["sha256"] = "0" * 64
+          json.dump(p, open("/tmp/wrong-pins.json", "w"))
+          PY
+          mkdir -p "$O/wrongpin"; chmod 0755 "$O/wrongpin"
+          if [ "$ENGINE" = podman ]; then podman unshare chown 10001:0 "$O/wrongpin"; else sudo chown 10001:0 "$O/wrongpin"; fi
+          set +e
+          $ENGINE run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges \
+            --user 10001:0 --memory 3g --cpus 2 --tmpfs /tmp:rw,size=64m -e HOME=/tmp \
+            -v /tmp/wrong-pins.json:/opt/app-root/src/runner/pins.json:ro -v "$O/wrongpin:/out:rw" "$IMAGE"
+          code=$?
+          set -e
+          echo "exit code with a wrong pin: $code"
+          test "$code" -eq 3
+          test -z "$(ls -A "$O/wrongpin")"
+      - name: Host re-derivation, reference counts, repeat and cross-environment digests
+        run: |
+          set -euo pipefail
+          mkdir -p results; cp -r "$O/a" "$O/b" results/
+          python3 -B runner/job.py verify --out results/a --expect-reference --expect-unreviewed --strict-source
+          python3 -B runner/job.py verify --out results/b --expect-reference --expect-unreviewed --strict-source
+          python3 - <<'PY'
+          import json, os
+          load = lambda d: json.load(open(os.path.join(d, "evidence_record.json")))
+          a, b, local = load("results/a"), load("results/b"), load(os.environ["LOCAL_RUN"])
+          pins = json.load(open("runner/pins.json"))["reference"]
+          lines = []
+          for name, r in (("a", a), ("b", b)):
+            res = r["results"]
+            per = {k: v["false_alarms"] for k, v in res["per_split"].items()}
+            assert res["n"] == pins["expected_rows"], res["n"]
+            assert res["false_alarms"] == pins["expected_false_alarms_total"], res["false_alarms"]
+            assert per == pins["expected_false_alarms_per_split"], per
+            assert r["signed"] is False and r["state"] == "HOLD_FOR_REVIEW"
+            assert r["container"]["image_id"] == os.environ["IMAGE_ID"]
+            lines.append(f"run {name}: {res['false_alarms']}/{res['n']} false alarms, per split {per}, "
+                         f"decision digest {r['digests']['decision_digest_sha256']}")
+          da, db, dl = (x["digests"]["decision_digest_sha256"] for x in (a, b, local))
+          assert da == db, "two runs of the same image gave different decision digests"
+          assert da == dl, "container decision digest differs from the committed local run"
+          e = a["environment"]
+          lines.append(f"versions: python {e['python']}, onnxruntime {e['onnxruntime']}, tokenizers {e['tokenizers']}, "
+                       f"numpy {e['numpy']}, {e['platform']}")
+          lines.append("rows.jsonl identical between runs a and b: "
+                       + str(a["digests"]["rows_sha256"] == b["digests"]["rows_sha256"]))
+          lines.append("6-dp score digest equal to the local macOS run (diagnostic, not a pass criterion): "
+                       + str(a["digests"]["score_digest_6dp_nonportable_sha256"]
+                             == local["digests"]["score_digest_6dp_nonportable_sha256"]))
+          lines.append(f"image id {os.environ['IMAGE_ID']} (engine {os.environ['ENGINE']}); nothing pushed, signed or published")
+          print("\n".join(lines))
+          open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join("- " + x for x in lines) + "\n")
+          PY
+      - name: Negative controls against this run's real output
+        run: GSPC_REAL_OUT="$PWD/results/a" python3 -B -m unittest discover -s runner/tests -v
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        if: always()
+        with:
+          name: runner-evidence-${{ matrix.engine }}
+          path: results/
+          retention-days: 7
+          if-no-files-found: warn
