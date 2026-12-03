@@ -1,0 +1,5 @@
+name = "sovos-rooted-evidence-lab-20261203"
+main = "index.mjs"
+compatibility_date = "2026-12-03"
+workers_dev = true
+rules = [{ type = "Text", globs = ["**/*.json"], fallthrough = true }]

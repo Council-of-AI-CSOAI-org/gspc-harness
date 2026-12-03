@@ -1,0 +1,30 @@
+[
+  {
+    "environment": "cloudflare",
+    "path": "/variant/8",
+    "method": "GET",
+    "status": 404,
+    "observed_at": "2026-12-03T03:13:24.519315+00:00"
+  },
+  {
+    "environment": "cloudflare",
+    "path": "/evidence",
+    "method": "POST",
+    "status": 404,
+    "observed_at": "2026-12-03T03:13:24.602743+00:00"
+  },
+  {
+    "environment": "huggingface",
+    "path": "/variant/8",
+    "method": "GET",
+    "status": 404,
+    "observed_at": "2026-12-03T03:13:24.863054+00:00"
+  },
+  {
+    "environment": "huggingface",
+    "path": "/evidence",
+    "method": "POST",
+    "status": 405,
+    "observed_at": "2026-12-03T03:13:25.100158+00:00"
+  }
+]

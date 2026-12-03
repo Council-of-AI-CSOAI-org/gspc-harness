@@ -1,0 +1,76 @@
+---
+- name: Read-only SOVOS cross-runtime evidence reconciliation
+  hosts: localhost
+  connection: local
+  gather_facts: false
+  vars:
+    expected_sha256: "5bb061de664b847a4b24c2754649e94e11a7d92ffc1a025dbf552977f1d2f0e1"
+    endpoints:
+      - name: cloudflare
+        url: "https://sovos-rooted-evidence-lab-20261203.nicholastempleman.workers.dev/evidence"
+      - name: huggingface
+        url: "https://nicholastempleman-sovos-rooted-evidence-lab.hf.space/evidence"
+  tasks:
+    - name: Retrieve current public research outputs with verified TLS
+      ansible.builtin.uri:
+        url: "{{ item.url }}"
+        method: GET
+        return_content: true
+        status_code: 200
+        validate_certs: true
+        timeout: 30
+        follow_redirects: none
+        http_agent: CSOAI-research-readback/0.1
+      loop: "{{ endpoints }}"
+      register: received
+      changed_when: false
+      no_log: true
+    - name: Reject mismatches or unauthorized promotion
+      ansible.builtin.assert:
+        that:
+          - (item.content | hash('sha256')) == expected_sha256
+          - item.json.deployment_authority == false
+          - item.json.production_issuer == 'NOT_USED'
+          - item.json.human_approval == 'NOT_OBTAINED'
+          - item.json.metrics.verified_independent_receivers == 0
+          - item.json.metrics.held_capsules == 1
+        quiet: true
+        fail_msg: "HOLD: evidence mismatch or unexpected authority"
+        success_msg: "PASS: exact bytes and research-only authority"
+      loop: "{{ received.results }}"
+      loop_control:
+        label: "{{ item.item.name }}"
+    - name: Load pinned pattern manifest
+      ansible.builtin.set_fact:
+        patterns: "{{ lookup('ansible.builtin.file', playbook_dir + '/variant_manifest.json') | from_json }}"
+    - name: Retrieve all fixed synthetic pattern outputs
+      ansible.builtin.uri:
+        url: "{{ item.0.url | regex_replace('/evidence$', '') }}/variant/{{ item.1.mask }}"
+        method: GET
+        return_content: true
+        status_code: 200
+        validate_certs: true
+        timeout: 30
+        follow_redirects: none
+        http_agent: CSOAI-research-readback/0.1
+      loop: "{{ endpoints | product(patterns) | list }}"
+      register: variant_received
+      changed_when: false
+      no_log: true
+    - name: Verify every variant against pinned bytes and scope
+      ansible.builtin.assert:
+        that:
+          - (item.content | hash('sha256')) == item.item.1.sha256
+          - item.json.held_capsules == item.item.1.held_capsules
+          - item.json.unaffected_capsules == item.item.1.unaffected_capsules
+          - item.json.deployment_authority == false
+          - item.json.oracle_matches == true
+        quiet: true
+        fail_msg: "HOLD: rooted evidence variant mismatch"
+        success_msg: "PASS: rooted evidence variant"
+      loop: "{{ variant_received.results }}"
+      loop_control:
+        label: "{{ item.item.0.name }} / {{ item.item.1.mask }}"
+    - name: Explicitly preserve no release authority
+      ansible.builtin.debug:
+        msg: "PASS_READ_ONLY_PARITY. No remediation, issuer signing, production approval, payment or deployment authorized."
