@@ -12,7 +12,7 @@ const tab=id=>{for(const b of document.querySelectorAll('[role=tab]'))b.setAttri
 for(const b of document.querySelectorAll('[data-tab],[data-go]'))b.addEventListener('click',()=>tab(b.dataset.tab||b.dataset.go));
 let data=null, hist=[], busy=false;
 function metric(title,val,note,hold=false){const m=add(el('metrics'),'div',null,'metric');add(m,'div',title,'small');add(m,'div',fmt(val),'value'+(hold?' hold':''));add(m,'div',note,'sub')}
-function reset(){for(const id of ['metrics','decision','top-tasks','checks','adapters','axis-list','queue-list','history-list','timeline'])clear(id);for(const id of ['axis-count','queue-count','roster-note','history-state'])el(id).textContent='';data=null;hist=[];el('receipt-result').textContent='No receipt selected.'}
+function reset(){for(const id of ['metrics','decision','top-tasks','checks','changes','adapters','axis-list','queue-list','history-list','timeline'])clear(id);for(const id of ['axis-count','queue-count','roster-note','history-state'])el(id).textContent='';data=null;hist=[];el('receipt-result').textContent='No receipt selected.'}
 function axes(){
  clear('axis-list');if(!data)return;
  const q=el('axis-search').value.toLowerCase().trim(),filter=el('axis-filter').value;
@@ -57,6 +57,7 @@ function show(){
  clear('decision');pair(el('decision'),'Measurement state',d.measurement_state);pair(el('decision'),'Specialist registry',d.registry.state);pair(el('decision'),'Human approval',d.human_approval);add(el('decision'),'p','Index date: '+fmt(b?.index_date)+' · quotation holds: '+fmt(b?.quoted_holds)+' · new model runs in this cycle: '+fmt(d.new_model_measurements),'small');
  clear('top-tasks');for(const t of d.review_queue.slice(0,4)){const row=add(el('top-tasks'),'div',null,'check');add(row,'span',t.title);pill(row,t.priority)}if(!d.review_queue.length)add(el('top-tasks'),'p','No derived review candidates; release remains unauthorized.','small');
  clear('checks');for(const [k,v] of Object.entries(d.integrity??{}))pair(el('checks'),k,v===true?'VERIFIED':v===false?'FAILED':'UNOBSERVABLE');for(const x of p)pair(el('checks'),x.name,x.state);
+ clear('changes');if(!d.source_change_events)add(el('changes'),'p','Comparison classification was not recorded for this historical receipt.','small');else for(const e of d.source_change_events){const r=add(el('changes'),'div',null,'check');add(r,'span',e.source);add(r,'span',e.state,'small')}
  clear('adapters');for(const x of a){const tr=add(el('adapters'),'tr');add(tr,'td',x.source);pill(add(tr,'td'),x.freshness);add(tr,'td',fmt(x.recordedObservationDate))}
  if(!a.length){const c=add(add(el('adapters'),'tr'),'td','No verified adapter observation.','empty');c.colSpan=3}
  el('roster-note').replaceChildren();add(el('roster-note'),'span',d.registry.state+' · '+d.registry.declared_specialists+' declared specialists · proposed work, not deployed agents. ');safeLink(el('roster-note'),'Pinned source registry',d.registry.source);

@@ -51,15 +51,20 @@ function verified(key, message, sig) {
     verify(null, Buffer.from(message), key, Buffer.from(sig, 'hex'));
 }
 
+// Fixed, versioned verifier scope; never trust exclusions declared in an unsigned wrapper.
+export function correctionBodyDigest(doc) {
+  const ledgerBody = Object.fromEntries(Object.entries(doc)
+    .filter(([key]) => !unsignedLedgerFields.includes(key)));
+  return sha(canonical(ledgerBody, true));
+}
+
 export function checkIntegrity(input) {
   const key = pinnedKey(input.did);
   const {site_attestation: boardSignature, ...boardBody} = input.board;
   const board = boardSignature?.signer === boardDid && boardSignature.alg === 'Ed25519' &&
     verified(key, canonical(boardBody), boardSignature.sig);
   const ledgerSignature = input.corrections.signature;
-  const ledgerBody = Object.fromEntries(Object.entries(input.corrections)
-    .filter(([key]) => !unsignedLedgerFields.includes(key)));
-  const ledgerDigest = sha(canonical(ledgerBody, true));
+  const ledgerDigest = correctionBodyDigest(input.corrections);
   const corrections = ledgerSignature?.did === boardDid && ledgerSignature.id === ledgerDigest &&
     ledgerSignature.attestation?.content_id === ledgerDigest &&
     verified(key, canonical(ledgerSignature.attestation, true), ledgerSignature.signature);

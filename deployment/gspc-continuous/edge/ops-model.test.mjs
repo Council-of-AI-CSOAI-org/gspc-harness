@@ -17,3 +17,7 @@ test('window detects missed slots',()=>{const x=history();x[1].slot=7;assert.equ
 test('window detects stale head mismatch',()=>assert.equal(windowStatus(history(),{slot:11,body_sha256:h}).state,'POINTER_MISMATCH'));
 test('stale or future heartbeats do not turn into healthy',()=>{assert.equal(ageState(time,now+2101000).state,'STALE_MONITOR_HEARTBEAT');assert.equal(ageState(time,now-61000).state,'INVALID_HEARTBEAT_TIME')});
 test('unobserved board has no false roster success',()=>{const row=fixture(),o=JSON.parse(row.body);o.integrity={};o.axes=[];o.board=null;row.body=JSON.stringify(o);const r=operations(row,history(),now);assert.equal(r.board,null);assert.equal(r.registry.state,'HOLD_ROSTER_MISMATCH');assert.equal(r.axes.length,0)});
+test('method transitions and signed-body changes create explicit review candidates, wrapper drift does not',()=>{
+ const row=fixture(),o=JSON.parse(row.body);o.source_change_events=[{source:'corrections',state:'SIGNED_BODY_UNCHANGED_RAW_CHANGED',raw_changed:true},{source:'index',state:'COMPARISON_BASELINE_CHANGED',raw_changed:true},{source:'board',state:'SIGNED_BODY_CHANGED',raw_changed:true}];row.body=JSON.stringify(o);
+ const r=operations(row,history(),now);assert.equal(r.review_queue.filter(t=>t.kind==='source-change').length,2);assert.ok(!r.review_queue.some(t=>t.id==='source:corrections'));assert.equal(r.source_change_events.length,3);
+});

@@ -1,6 +1,6 @@
 import {createHash} from 'node:crypto';
 import {Buffer} from 'node:buffer';
-import {checkIntegrity,describeAxis,describeSource} from './receiver-core.mjs';
+import {checkIntegrity,describeAxis,describeSource,correctionBodyDigest} from './receiver-core.mjs';
 import {variants,growth} from './manifest.mjs';
 const base='https://councilof.ai';
 export const SOURCES={
@@ -12,13 +12,13 @@ export const SOURCES={
  did:'https://csoai.org/.well-known/did.json'
 };
 export const sha=b=>createHash('sha256').update(b).digest('hex');
-const canon=v=>Array.isArray(v)?'['+v.map(canon).join(',')+']':v&&typeof v==='object'?'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}':JSON.stringify(v);
-// Digest of a JSON source without the top-level fields that the source itself declares unsigned
-// (signature_check.unsigned_wrapper_fields), e.g. a per-request checked_at. Null when nothing is declared.
-export function stableDigest(b){
- try{const j=JSON.parse(Buffer.from(b).toString('utf8')),drop=j?.signature_check?.unsigned_wrapper_fields;
-  if(!j||typeof j!=='object'||Array.isArray(j)||!Array.isArray(drop)||!drop.length||!drop.every(x=>typeof x==='string'))return null;
-  return sha(canon(Object.fromEntries(Object.entries(j).filter(([k])=>!drop.includes(k)))))}catch{return null}
+export const VERIFIED_CORRECTION_SCOPE='VERIFIED_CORRECTION_SIGNED_BODY_V1';
+// Only the already verified correction body gets a stable content digest.
+// The byte digest and all source failures remain recorded separately.
+export function stableDigest(source,doc,integrity){
+ if(source!=='corrections'||integrity?.corrections!==true||!doc||Array.isArray(doc)||typeof doc!=='object')return null;
+ const id=doc.signature?.id;
+ return typeof id==='string'&&/^[a-f0-9]{64}$/.test(id)&&id===correctionBodyDigest(doc)?id:null;
 }
 const SLOT=900000;
 export const slotFor=t=>Math.floor(t/SLOT);
@@ -64,7 +64,7 @@ export async function observe(slot,at,fetcher=fetch){
  const raw={},sources={};let input=null;let integrity={board:null,corrections:null,index:null,proof:null};
  const entries=Object.entries(SOURCES);
  async function retrieve([key,url]){
-  try{const b=await getBytes(url,fetcher);raw[key]=b;const st=stableDigest(b);sources[key]={url,state:'OBSERVED',sha256:sha(b),bytes:b.length,...(st?{stable_sha256:st,stable_scope:'DECLARED_UNSIGNED_WRAPPER_FIELDS_REMOVED'}:{})}}
+  try{const b=await getBytes(url,fetcher);raw[key]=b;sources[key]={url,state:'OBSERVED',sha256:sha(b),bytes:b.length}}
   catch(e){sources[key]={url,state:'UNOBSERVABLE',reason:String(e?.name==='AbortError'?'TIMEOUT':e?.message??'FETCH_ERROR').slice(0,80)}}
  }
  for(let i=0;i<entries.length;i+=4)await Promise.all(entries.slice(i,i+4).map(retrieve));
@@ -73,7 +73,10 @@ export async function observe(slot,at,fetcher=fetch){
   try{input=Object.fromEntries(Object.entries(raw).map(([k,b])=>[k,k==='proof'?b:JSON.parse(b.toString('utf8'))]));input.indexBytes=raw.index}
   catch{projection.reasons=['SOURCE_PARSE_FAILED']}
   if(input){
-   try{integrity=checkIntegrity(input);projection=project(input,integrity,at)}
+   try{integrity=checkIntegrity(input);projection=project(input,integrity,at);
+    const stable=stableDigest('corrections',input.corrections,integrity);
+    if(stable)Object.assign(sources.corrections,{stable_sha256:stable,stable_scope:VERIFIED_CORRECTION_SCOPE});
+   }
    catch{projection={state:'INTEGRITY_FAILED',reasons:['PINNED_VERIFIER_REJECTED'],board:null,axes:[],adapters:[]}}
   }
  }
@@ -96,10 +99,23 @@ export async function observe(slot,at,fetcher=fetch){
   probe_mask:mask,probes,interoperability,execution_authority:false,production_release_authority:false,
   new_model_measurements:0,scope:'READ_ONLY_PUBLIC_SOURCE_RECONCILIATION_AND_SYNTHETIC_INTEROP_PROBES'};
 }
+export function describeChanges(current,prior){
+ return Object.keys(current).sort().map(source=>{
+  const x=current[source],y=prior?.[source];
+  if(x.state!=='OBSERVED')return {source,state:'UNOBSERVABLE',raw_changed:null};
+  if(!y||y.state!=='OBSERVED')return {source,state:'INITIAL_OBSERVATION',raw_changed:null};
+  const raw_changed=x.sha256!==y.sha256;
+  const xStable=!!x.stable_sha256,yStable=!!y.stable_sha256;
+  if(xStable!==yStable||(xStable&&x.stable_scope!==y.stable_scope))
+   return {source,state:'COMPARISON_BASELINE_CHANGED',raw_changed};
+  if(xStable){
+   return {source,state:x.stable_sha256!==y.stable_sha256?'SIGNED_BODY_CHANGED':raw_changed?'SIGNED_BODY_UNCHANGED_RAW_CHANGED':'UNCHANGED',raw_changed};
+  }
+  return {source,state:raw_changed?'RAW_BYTES_CHANGED':'UNCHANGED',raw_changed};
+ });
+}
 export function deriveChanges(current,prior){
- // Stable digests compare when both sides have one; raw digests when neither does; a change of digest method is not a source change.
- const differs=(x,y)=>x.stable_sha256&&y.stable_sha256?x.stable_sha256!==y.stable_sha256:!x.stable_sha256&&!y.stable_sha256?x.sha256!==y.sha256:false;
- return Object.keys(current).filter(k=>current[k].state==='OBSERVED'&&prior?.[k]?.state==='OBSERVED'&&differs(current[k],prior[k])).sort();
+ return describeChanges(current,prior).filter(x=>['SIGNED_BODY_CHANGED','RAW_BYTES_CHANGED'].includes(x.state)).map(x=>x.source);
 }
 export function verifyStoredRow(row){
  try{
@@ -122,7 +138,7 @@ export async function reconcile(db,scheduledTime,triggerKind,fetcher=fetch){
  const last_observed_sources={...previousDigests,...Object.fromEntries(Object.entries(observation.sources).filter(([,v])=>v.state==='OBSERVED'))};
  const body={...observation,scheduled_at:new Date(scheduledTime).toISOString(),trigger_kind:triggerKind,
   predecessor_sha256:prev?.body_sha256??null,changed_sources:deriveChanges(observation.sources,previousDigests),
-  last_observed_sources,missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
+  source_change_events:describeChanges(observation.sources,previousDigests),last_observed_sources,missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
  const encoded=JSON.stringify(body),digest=sha(encoded);
  const result=await db.prepare("INSERT INTO observations(slot,observed_at,state,body,body_sha256,predecessor_sha256,trigger_kind) SELECT ?,?,?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM observations WHERE slot>=?) AND COALESCE((SELECT body_sha256 FROM observations ORDER BY slot DESC LIMIT 1),'')=?")
  .bind(slot,body.observed_at,body.state,encoded,digest,body.predecessor_sha256,triggerKind,slot,body.predecessor_sha256??'').run();

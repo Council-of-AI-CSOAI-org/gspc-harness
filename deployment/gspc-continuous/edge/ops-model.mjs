@@ -35,9 +35,10 @@ export function operations(row,rows,now=Date.now(),catalog=registry){
  if(o.reasons?.includes('INDEX_OUTSIDE_DAILY_WINDOW'))push('index','P0','freshness','Reconcile daily capsule index','Published index: '+(o.board?.index_date??'UNOBSERVABLE'),'https://councilof.ai/measurement-capsules/v0.2/index.json','Capsule index owner');
  for(const a of o.adapters??[])if(a.freshness!=='FRESH'||a.timestampState==='UNCHECKABLE')push('adapter:'+a.source,'P1','freshness','Revalidate '+a.source,a.freshness+'; last good '+(a.recordedObservationDate??'unknown'),'https://councilof.ai/measurement-capsules/v0.2/index.json','Source adapter owner');
  for(const a of axes)if(a.quotation!=='NO_LISTED_HOLD')push('axis:'+a.axis,'P1','quotation','Review '+a.axis,a.quotation+(a.correction?.id?' · '+a.correction.id:''),'https://councilof.ai/api/corrections',a.specialist?.reviewer_role??'Axis owner');
+ for(const e of o.source_change_events??[])if(['COMPARISON_BASELINE_CHANGED','SIGNED_BODY_CHANGED','RAW_BYTES_CHANGED'].includes(e.state))push('source:'+e.source,'P1','source-change','Review source '+e.source,e.state,o.sources?.[e.source]?.url??'/api/latest','Source evidence owner');
  for(const p of o.probes??[])if(p.state!=='MATCH')push('probe:'+p.name,'P1','interop','Recheck '+p.name,p.state,p.url,'Runtime owner');
  return {schema:'csoai.gspc-operations-projection/0.1',scope:'READ_ONLY_REVIEW_QUEUE_NOT_AUTHORIZATION',heartbeat,receipt:{slot:row.slot,sha256:row.body_sha256,predecessor_sha256:row.predecessor_sha256,observed_at:o.observed_at,trigger_kind:o.trigger_kind},history,
-  measurement_state:o.state,board:o.board,integrity:o.integrity,adapters:o.adapters,probes:o.probes,reasons:o.reasons,changed_sources:o.changed_sources,
+  measurement_state:o.state,board:o.board,integrity:o.integrity,adapters:o.adapters,probes:o.probes,reasons:o.reasons,changed_sources:o.changed_sources,source_change_events:o.source_change_events??null,
   registry:{source:catalog.source,revision:catalog.revision,source_sha256:catalog.source_sha256,state:rosterMatch?'EXACT_ROSTER_MATCH':'HOLD_ROSTER_MISMATCH',declared_specialists:specialists.length},
   axes,review_queue:tasks,measurement_scope:'PUBLISHED_MEASUREMENT_OBSERVATION_NOT_NEW_MODEL_INFERENCE',new_model_measurements:o.new_model_measurements,production_authority:false,human_approval:'NOT_OBTAINED'};
 }

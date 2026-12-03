@@ -1,7 +1,7 @@
 import {readdir,readFile,writeFile,link,unlink,stat,statfs,mkdir} from 'node:fs/promises';
 import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
-import {observe,slotFor,sha,verifyStoredRow,deriveChanges} from './edge/reconcile.mjs';
+import {observe,slotFor,sha,verifyStoredRow,deriveChanges,describeChanges} from './edge/reconcile.mjs';
 const dir=process.argv[2];
 const trigger=process.argv[3]??'BOOTSTRAP';
 if(!dir||!['BOOTSTRAP','SCHEDULED'].includes(trigger))throw Error('Usage: run-once.mjs <private-receipt-directory> [BOOTSTRAP|SCHEDULED]');
@@ -21,6 +21,7 @@ const observation=await observe(slot,new Date().toISOString());
 const prior=prev?JSON.parse(prev.body):null,priorSources=prior?.last_observed_sources??{};
 const body={...observation,scheduled_at:new Date(now).toISOString(),trigger_kind:trigger,
  predecessor_sha256:prev?.body_sha256??null,changed_sources:deriveChanges(observation.sources,priorSources),
+ source_change_events:describeChanges(observation.sources,priorSources),
  last_observed_sources:{...priorSources,...Object.fromEntries(Object.entries(observation.sources).filter(([,v])=>v.state==='OBSERVED'))},
  missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
 const encoded=JSON.stringify(body);
