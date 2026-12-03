@@ -12,6 +12,14 @@ export const SOURCES={
  did:'https://csoai.org/.well-known/did.json'
 };
 export const sha=b=>createHash('sha256').update(b).digest('hex');
+const canon=v=>Array.isArray(v)?'['+v.map(canon).join(',')+']':v&&typeof v==='object'?'{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+canon(v[k])).join(',')+'}':JSON.stringify(v);
+// Digest of a JSON source without the top-level fields that the source itself declares unsigned
+// (signature_check.unsigned_wrapper_fields), e.g. a per-request checked_at. Null when nothing is declared.
+export function stableDigest(b){
+ try{const j=JSON.parse(Buffer.from(b).toString('utf8')),drop=j?.signature_check?.unsigned_wrapper_fields;
+  if(!j||typeof j!=='object'||Array.isArray(j)||!Array.isArray(drop)||!drop.length||!drop.every(x=>typeof x==='string'))return null;
+  return sha(canon(Object.fromEntries(Object.entries(j).filter(([k])=>!drop.includes(k)))))}catch{return null}
+}
 const SLOT=900000;
 export const slotFor=t=>Math.floor(t/SLOT);
 const safeInt=v=>Number.isSafeInteger(v)&&v>=0;
@@ -56,7 +64,7 @@ export async function observe(slot,at,fetcher=fetch){
  const raw={},sources={};let input=null;let integrity={board:null,corrections:null,index:null,proof:null};
  const entries=Object.entries(SOURCES);
  async function retrieve([key,url]){
-  try{const b=await getBytes(url,fetcher);raw[key]=b;sources[key]={url,state:'OBSERVED',sha256:sha(b),bytes:b.length}}
+  try{const b=await getBytes(url,fetcher);raw[key]=b;const st=stableDigest(b);sources[key]={url,state:'OBSERVED',sha256:sha(b),bytes:b.length,...(st?{stable_sha256:st,stable_scope:'DECLARED_UNSIGNED_WRAPPER_FIELDS_REMOVED'}:{})}}
   catch(e){sources[key]={url,state:'UNOBSERVABLE',reason:String(e?.name==='AbortError'?'TIMEOUT':e?.message??'FETCH_ERROR').slice(0,80)}}
  }
  for(let i=0;i<entries.length;i+=4)await Promise.all(entries.slice(i,i+4).map(retrieve));
@@ -89,7 +97,9 @@ export async function observe(slot,at,fetcher=fetch){
   new_model_measurements:0,scope:'READ_ONLY_PUBLIC_SOURCE_RECONCILIATION_AND_SYNTHETIC_INTEROP_PROBES'};
 }
 export function deriveChanges(current,prior){
- return Object.keys(current).filter(k=>current[k].state==='OBSERVED'&&prior?.[k]?.state==='OBSERVED'&&current[k].sha256!==prior[k].sha256).sort();
+ // Stable digests compare when both sides have one; raw digests when neither does; a change of digest method is not a source change.
+ const differs=(x,y)=>x.stable_sha256&&y.stable_sha256?x.stable_sha256!==y.stable_sha256:!x.stable_sha256&&!y.stable_sha256?x.sha256!==y.sha256:false;
+ return Object.keys(current).filter(k=>current[k].state==='OBSERVED'&&prior?.[k]?.state==='OBSERVED'&&differs(current[k],prior[k])).sort();
 }
 export function verifyStoredRow(row){
  try{

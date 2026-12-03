@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {project,compareProbes,deriveChanges,slotFor,observe,SOURCES,getBytes,sha,reconcile,verifyStoredRow} from './reconcile.mjs';
+import {Buffer} from 'node:buffer';
+import {project,compareProbes,deriveChanges,slotFor,observe,SOURCES,getBytes,sha,reconcile,verifyStoredRow,stableDigest} from './reconcile.mjs';
 const good={board:true,corrections:true,index:true,proof:true};
 const t='2026-12-03T03:40:00Z';
 function fixture(){
@@ -33,4 +34,16 @@ test('invalid predecessor prevents append and source fetch',async()=>{
  const db={prepare:()=>({first:async()=>({slot:1,body:'{}',body_sha256:'bad'})})};
  await assert.rejects(reconcile(db,1800000,'SCHEDULED',async()=>{fetched=true}),/PREDECESSOR_RECEIPT_INVALID/);
  assert.equal(fetched,false);
+});
+
+test('stable digest ignores only the fields the source declares unsigned',()=>{
+ const doc=(checked,entries)=>Buffer.from(JSON.stringify({schema:'s',corrections:entries,signature:{id:'x'},signature_check:{checked_at:checked,unsigned_wrapper_fields:['signature','signature_check']}}));
+ const a=stableDigest(doc('2026-12-03T04:24:49.697Z',[{id:1}])),b=stableDigest(doc('2026-12-03T04:24:49.830Z',[{id:1}])),c=stableDigest(doc('2026-12-03T04:24:49.830Z',[{id:2}]));
+ assert.equal(a,b);assert.notEqual(a,c);
+ assert.equal(stableDigest(Buffer.from('{"schema":"s"}')),null);assert.equal(stableDigest(Buffer.from('not json')),null);
+});
+test('change detection uses stable digests, and a method change is not a source change',()=>{
+ assert.deepEqual(deriveChanges({c:{state:'OBSERVED',sha256:'r2',stable_sha256:'s1'}},{c:{state:'OBSERVED',sha256:'r1',stable_sha256:'s1'}}),[]);
+ assert.deepEqual(deriveChanges({c:{state:'OBSERVED',sha256:'r2',stable_sha256:'s2'}},{c:{state:'OBSERVED',sha256:'r1',stable_sha256:'s1'}}),['c']);
+ assert.deepEqual(deriveChanges({c:{state:'OBSERVED',sha256:'r2',stable_sha256:'s1'}},{c:{state:'OBSERVED',sha256:'r1'}}),[]);
 });
