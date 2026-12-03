@@ -8,7 +8,9 @@ if(!dir||!['BOOTSTRAP','SCHEDULED'].includes(trigger))throw Error('Usage: run-on
 await mkdir(dir,{recursive:true,mode:0o700});
 const names=(await readdir(dir)).filter(n=>/^\d+\.json$/.test(n)).sort((a,b)=>Number(a.split('.')[0])-Number(b.split('.')[0]));
 const fs=await statfs(dir);
-if(fs.bavail*fs.bsize<2*1024**3)throw Error('INSUFFICIENT_FREE_DISK');
+const floor=Number(process.env.GSPC_RECEIPT_MIN_FREE_MIB??'2048');
+if(!Number.isSafeInteger(floor)||floor<64||floor>2048)throw Error('INVALID_FREE_DISK_FLOOR');
+if(fs.bavail*fs.bsize<floor*1024**2)throw Error('INSUFFICIENT_FREE_DISK');
 let used=0;for(const n of names)used+=(await stat(join(dir,n))).size;
 if(used>256*1024**2)throw Error('RECEIPT_BUDGET_REACHED_ARCHIVE_REVIEW_REQUIRED');
 const now=Date.now(),slot=slotFor(now);

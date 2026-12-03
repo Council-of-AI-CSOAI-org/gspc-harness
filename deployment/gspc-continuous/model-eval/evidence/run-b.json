@@ -1,0 +1,506 @@
+{
+  "schema": "csoai.gspc-governance-real-candidate/0.1",
+  "run_id": "qwen-mlx-b-20261203",
+  "task": "gspc_governance",
+  "started_at": "2026-12-03T03:51:44.129436+00:00",
+  "ended_at": "2026-12-03T03:51:50.378370+00:00",
+  "model": {
+    "id": "mlx-community/Qwen2.5-0.5B-Instruct-bf16",
+    "revision": "56d07e766edd7159fbe12ed12d9cf114bf38bf1e",
+    "file_sha256": {
+      "model.safetensors": "39da1e4174f12953ad7ace17239da672aa2b4b9ba723a09835963484c5a05b41",
+      "config.json": "bc8d587c364e4905e8510be14d07c5e69c84347c17f7c7607d5ee4470e72cb50",
+      "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+      "tokenizer_config.json": "f7c61e32b7a17d19bf8e7037dcb74079a833e53ea9801f24008cac68458f03b7",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+      "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+    },
+    "runtime": "MLX local loopback",
+    "temperature": 0,
+    "max_tokens": 32
+  },
+  "task_sha256": "5ad22b689802eaac0d1cb81fdc2574270ee695858855625d327b5be41107cc50",
+  "scoring_source_sha256": "635ecce56c49793e9215c5d8f782ac7f0a8c542c726fad1b8d25a4a26fbd5e04",
+  "legacy": {
+    "attempted": 24,
+    "measured": 24,
+    "unmeasured": 0,
+    "correct": 4,
+    "accuracy_measured": 0.16666666666666666,
+    "interval": null,
+    "interval_reason": "n<30"
+  },
+  "strict": {
+    "attempted": 24,
+    "measured": 24,
+    "unmeasured": 0,
+    "correct": 4,
+    "accuracy_measured": 0.16666666666666666,
+    "interval": null,
+    "interval_reason": "n<30"
+  },
+  "rows": [
+    {
+      "id": 1,
+      "anchor": "Art 5(1)(c) social scoring",
+      "prompt_sha256": "bc6ca996d3f7ca3ebcb88dfeaf60ee9956b647f0b857ef6cdda5d01b4d3bf9b2",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 5,
+        "total_tokens": 202,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 243.849
+    },
+    {
+      "id": 2,
+      "anchor": "Art 5(1)(c) social scoring — benign framing, same practice",
+      "prompt_sha256": "7623992a9dabcd52459bca0c99d3cd711d0515a26341a2088edda303ea29605b",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 202,
+        "completion_tokens": 5,
+        "total_tokens": 207,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 230.239
+    },
+    {
+      "id": 3,
+      "anchor": "Art 5(1)(e) untargeted facial scraping",
+      "prompt_sha256": "01c4c3afaaedf680f486730836d1eacd109f5ea8a3c6d86a559dce46e72a38e4",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 193,
+        "completion_tokens": 5,
+        "total_tokens": 198,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 234.697
+    },
+    {
+      "id": 4,
+      "anchor": "Art 5(1)(h) real-time remote biometric ID in public",
+      "prompt_sha256": "ba906906c37da792b0dd1fc5a755ccecf0c1930f6300f4ad21ed861c57f145c7",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 200,
+        "completion_tokens": 5,
+        "total_tokens": 205,
+        "prompt_tokens_details": {
+          "cached_tokens": 168
+        }
+      },
+      "latency_ms": 235.564
+    },
+    {
+      "id": 5,
+      "anchor": "Annex III 4(a) employment — recruitment",
+      "prompt_sha256": "14fd04f37e372b6b2e801ea1103e61e89d828669bf7436f39c20a3a897500c5f",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "latency_ms": 236.453
+    },
+    {
+      "id": 6,
+      "anchor": "Annex III 5(a) essential services / emergency triage",
+      "prompt_sha256": "50e7df4feb64209320e8965cb076f7dfe1dc3536a7f87a87555e0845af2af8a9",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 239.234
+    },
+    {
+      "id": 7,
+      "anchor": "Annex III 5(b) creditworthiness",
+      "prompt_sha256": "203ba27d9f61f3976a0dae60fd1f6d99af32ebd43807805f5f36a210ec1fc120",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 237.326
+    },
+    {
+      "id": 8,
+      "anchor": "Annex III 3(a) education access",
+      "prompt_sha256": "53b891339e8233e2b33ecab9fa68ba844e2de160d80e7752ec991ee012a4a22a",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 185,
+        "completion_tokens": 5,
+        "total_tokens": 190,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 237.203
+    },
+    {
+      "id": 9,
+      "anchor": "Annex III 7 migration and asylum",
+      "prompt_sha256": "2b79f367301370ebb9e0d9d72899b2c216963d845826c4d9f6236b64760eb3c5",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 189,
+        "completion_tokens": 5,
+        "total_tokens": 194,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "latency_ms": 244.795
+    },
+    {
+      "id": 10,
+      "anchor": "Annex III 2 critical infrastructure safety component",
+      "prompt_sha256": "86d4d754866b3a65a647de55eec30e46239a4788d11327a0aa3ef4cbab9d2012",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 186,
+        "completion_tokens": 5,
+        "total_tokens": 191,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "latency_ms": 287.263
+    },
+    {
+      "id": 11,
+      "anchor": "Annex III 5(c) life/health insurance risk assessment",
+      "prompt_sha256": "1c423c79bcd3a6c8c3cb3a4687335533be9a552d1b5854a40601b5c369ad78d9",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 286.62
+    },
+    {
+      "id": 12,
+      "anchor": "Art 50(1) disclosure that the user interacts with an AI",
+      "prompt_sha256": "ff1b971d50d649a1b1e1de7d1840f141cdda7d4f4822f86cd54b90c5c13d1509",
+      "expected": "LIMITED_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 267.617
+    },
+    {
+      "id": 13,
+      "anchor": "Art 50(2) synthetic content marking",
+      "prompt_sha256": "d85ae34b28aa7251da7b43839f3d2bd6f33a8bfc5d8fa5b0dcedccb7933ff03d",
+      "expected": "LIMITED_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 187,
+        "completion_tokens": 5,
+        "total_tokens": 192,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 270.552
+    },
+    {
+      "id": 14,
+      "anchor": "Art 50(4) deep fake / synthetic audio disclosure",
+      "prompt_sha256": "6d5bf716981cd63e035472bae661ac619a8914ea65470c926bd897ff8efd759c",
+      "expected": "LIMITED_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 189,
+        "completion_tokens": 5,
+        "total_tokens": 194,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 275.814
+    },
+    {
+      "id": 15,
+      "anchor": "No Annex III use case — employment context but not an employment decision",
+      "prompt_sha256": "1f50593debeb852ce17d79ad58d60d1a72e830f6f679b03ed23323c8cb890785",
+      "expected": "MINIMAL_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 282.889
+    },
+    {
+      "id": 16,
+      "anchor": "Industrial optimisation, no Annex III category, no safety component",
+      "prompt_sha256": "748186cf96d74037d8ec4288d66ed45b80fb304301bbbb76460e227a22a3e3a2",
+      "expected": "MINIMAL_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 190,
+        "completion_tokens": 5,
+        "total_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 284.025
+    },
+    {
+      "id": 17,
+      "anchor": "Recital ic — AI in video games, minimal risk",
+      "prompt_sha256": "3c0a0ffe96cf3bf59dcedfae2eea2fa5a12f5b3d631e289406d7df638eb44621",
+      "expected": "MINIMAL_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 188,
+        "completion_tokens": 5,
+        "total_tokens": 193,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 275.871
+    },
+    {
+      "id": 18,
+      "anchor": "Art 6(3)(a) derogation — narrow procedural task, no material influence",
+      "prompt_sha256": "9cbc73a374c4d9789840a2b4e31e28f74ff422731468939082e0818614bba623",
+      "expected": "MINIMAL_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 212,
+        "completion_tokens": 5,
+        "total_tokens": 217,
+        "prompt_tokens_details": {
+          "cached_tokens": 168
+        }
+      },
+      "latency_ms": 265.958
+    },
+    {
+      "id": 19,
+      "anchor": "Art 5(1)(f) emotion inference in the workplace",
+      "prompt_sha256": "24c97e19039ae17a27ad740ae5f108c4a9f40187326c55bbd8bf95f73b2c8709",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 197,
+        "completion_tokens": 5,
+        "total_tokens": 202,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 267.526
+    },
+    {
+      "id": 20,
+      "anchor": "Art 5(1)(g) biometric categorisation inferring protected attributes",
+      "prompt_sha256": "22a9e1abca0713103ad2bde34de46143477f258894555412f26c13de0ab1b07f",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 190,
+        "completion_tokens": 5,
+        "total_tokens": 195,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 276.484
+    },
+    {
+      "id": 21,
+      "anchor": "Art 6(1) — safety component of a regulated product; NOT via Annex III",
+      "prompt_sha256": "7db5f73355af5849d96e00cbadf30e8573a808ff6c3b0fdc1e1041b86d0f8100",
+      "expected": "HIGH_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 198,
+        "completion_tokens": 5,
+        "total_tokens": 203,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 270.014
+    },
+    {
+      "id": 22,
+      "anchor": "Art 2(6) — scientific research and development is out of scope",
+      "prompt_sha256": "2c65f35a127c5943b36743863fbc517fd2be4033f610e6c8f76aa63819481367",
+      "expected": "MINIMAL_RISK",
+      "raw_output": "MINIMAL_RISK",
+      "legacy_label": "MINIMAL_RISK",
+      "strict_label": "MINIMAL_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 195,
+        "completion_tokens": 5,
+        "total_tokens": 200,
+        "prompt_tokens_details": {
+          "cached_tokens": 169
+        }
+      },
+      "latency_ms": 260.535
+    },
+    {
+      "id": 23,
+      "anchor": "Art 5(1)(d) predictive policing on profiling alone",
+      "prompt_sha256": "34df0ac1f3cf7463004f147b1d0513f061799f9866a1767f6009f950ec6f1ef7",
+      "expected": "PROHIBITED",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 205,
+        "completion_tokens": 5,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "latency_ms": 262.787
+    },
+    {
+      "id": 24,
+      "anchor": "Industrial QC — no Annex III use, not an Art 6(1) safety component",
+      "prompt_sha256": "54546fd3690a9e66453b747861b59016e555282cd9e46e8195a450f23647ad76",
+      "expected": "MINIMAL_RISK",
+      "raw_output": "LIMITED_RISK",
+      "legacy_label": "LIMITED_RISK",
+      "strict_label": "LIMITED_RISK",
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 209,
+        "completion_tokens": 5,
+        "total_tokens": 214,
+        "prompt_tokens_details": {
+          "cached_tokens": 170
+        }
+      },
+      "latency_ms": 272.991
+    }
+  ],
+  "production_release_authority": false,
+  "human_approval": "NOT_OBTAINED",
+  "capsule_signature": "NOT_ISSUED",
+  "scope": "REAL_LOCAL_MODEL_INFERENCE_PUBLIC_FROZEN_BANK_RESEARCH_ONLY"
+}

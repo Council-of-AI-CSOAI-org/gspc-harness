@@ -30,3 +30,46 @@ jobs:
           if(!verifyStoredRow(a)||!verifyStoredRow(b)||b.predecessor_sha256!==a.body_sha256||b.slot!==a.slot+1||b.trigger_kind!=='SCHEDULED')throw Error('receipt chain invalid');
           console.log('Oracle scheduled chain verified');
           JS
+  rooted-real-evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Red Hat UBI rootless replay of real model output
+        run: |
+          set -euo pipefail
+          test "$(podman info --format '{{.Host.Security.Rootless}}')" = true
+          IMAGE=registry.access.redhat.com/ubi9/python-312@sha256:fe8ca882d4a0168b1761ce4baaccd85c800eaffef63f9a130d0d4a74ea26424a
+          P=deployment/gspc-continuous/model-eval
+          podman run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user 10001:0 -e PYTHONDONTWRITEBYTECODE=1 -v "$PWD:/repo:ro" -w /repo --entrypoint python3 "$IMAGE" "$P/verify_candidate.py" "$P/evidence/run-a.json" "$P/evidence/run-b.json" > /tmp/root-growth.json
+          cmp "$P/evidence/root-growth.json" /tmp/root-growth.json
+          podman run --rm --network none --read-only --cap-drop ALL --security-opt no-new-privileges --user 10001:0 -e PYTHONDONTWRITEBYTECODE=1 --tmpfs /tmp:rw,size=32m -v "$PWD:/repo:ro" -w "/repo/$P" --entrypoint python3 "$IMAGE" -m unittest -v test_verify_candidate.py
+          sha256sum /tmp/root-growth.json
+      - name: OpenShift manifest reproducibility
+        run: |
+          cd deployment/gspc-continuous/openshift
+          python3 -m unittest -v test_render.py
+          python3 render.py > /tmp/openshift-manifest.json
+          cmp manifest.json /tmp/openshift-manifest.json
+      - name: Actual receiver execution in rootless Red Hat Node UBI
+        run: |
+          set -euo pipefail
+          IMAGE=registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524
+          R="$(mktemp -d)"
+          chmod 777 "$R"
+          podman run --rm --read-only --cap-drop ALL --security-opt no-new-privileges --user 10001:0 --memory 512m --cpus 1 -e HOME=/tmp -e GSPC_RECEIPT_MIN_FREE_MIB=64 --tmpfs /tmp:rw,size=32m -v "$PWD/deployment/gspc-continuous:/app:ro" -v "$R:/receipts:rw" --entrypoint node "$IMAGE" /app/run-once.mjs /receipts BOOTSTRAP
+          python3 - "$R" <<'PY'
+          import hashlib,json,sys
+          from pathlib import Path
+          rows=list(Path(sys.argv[1]).glob("*.json"));assert len(rows)==1
+          d=json.loads(rows[0].read_text());assert hashlib.sha256(d["body"].encode()).hexdigest()==d["body_sha256"]
+          x=json.loads(d["body"]);assert x["execution_authority"] is False and x["new_model_measurements"]==0
+          print("LIVE UBI RECEIPT",d["body_sha256"],x["state"],x["integrity"],x["interoperability"])
+          assert all(v is True for v in x["integrity"].values()) and x["interoperability"]=="MATCH"
+          Path("/tmp/ubi-live-receipt.json").write_text(rows[0].read_text())
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gspc-continuous-ubi-receipt
+          path: /tmp/ubi-live-receipt.json
+          retention-days: 7
