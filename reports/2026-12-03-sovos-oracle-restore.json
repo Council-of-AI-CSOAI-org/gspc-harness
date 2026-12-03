@@ -1,0 +1,9 @@
+{
+  "scope": "selected public research source and evidence only; not full SOVOS data or key backup",
+  "source_commit": "13051d792c9f0dfb0c67f5ec00fc41ca8ba0f018",
+  "backup_sha256": "4054e9494cb5a5752f379d0404b419410d106f3989c4648abfe7ff1da0489741",
+  "archive_bytes": 82627,
+  "oracle_restore_byte_identical": true,
+  "restored_source_live_readback_matches": 16,
+  "observed_at": "2026-12-03T03:27:18.329246+00:00"
+}
