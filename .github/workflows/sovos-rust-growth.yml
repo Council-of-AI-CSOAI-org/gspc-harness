@@ -1,0 +1,42 @@
+name: SOVOS Rust proof interoperability
+on:
+  pull_request:
+    branches: [research/sovos-cross-runtime-20261203, main]
+    paths:
+      - 'deployment/root-growth/**'
+      - '.github/workflows/sovos-rust-growth.yml'
+permissions:
+  contents: read
+jobs:
+  proof-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and test pinned Rust toolchain
+        working-directory: deployment/root-growth
+        run: |
+          rustup toolchain install 1.94.0 --profile minimal --target wasm32-unknown-unknown
+          cargo +1.94.0 test --locked -- --nocapture
+          cargo +1.94.0 build --locked --release --bin sovos-root-growth
+          cargo +1.94.0 build --locked --release --target wasm32-unknown-unknown --lib
+      - name: Compare all eight native Rust outputs with Python manifest
+        run: |
+          python3 - <<'PY'
+          import subprocess,json,hashlib
+          from pathlib import Path
+          m=json.loads(Path('deployment/sovos-cross-runtime/ansible/variant_manifest.json').read_text())
+          for r in m:
+              b=subprocess.check_output(['deployment/root-growth/target/release/sovos-root-growth',str(r['mask'])])
+              assert hashlib.sha256(b).hexdigest()==r['sha256']
+          print('Eight Rust graph outputs match pinned Python/JS manifest')
+          PY
+          python3 deployment/root-growth/verify_live.py > /tmp/rust-growth-live.json
+      - name: Publish CPU-only Linux verifier and live receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: sovos-rust-linux-x86_64
+          path: |
+            deployment/root-growth/target/release/sovos-root-growth
+            /tmp/rust-growth-live.json
+          retention-days: 7
