@@ -3,6 +3,7 @@ import {Buffer} from 'node:buffer';
 import {checkIntegrity,describeAxis,describeSource,correctionBodyDigest} from './receiver-core.mjs';
 import {variants,growth} from './manifest.mjs';
 import {axisDetails,indexDetails,buildReports} from './reports.mjs';
+import {buildMemory} from './memory.mjs';
 const base='https://councilof.ai';
 export const SOURCES={
  board:base+'/api/gspc',corrections:base+'/api/corrections',
@@ -143,6 +144,7 @@ export async function reconcile(db,scheduledTime,triggerKind,fetcher=fetch){
   predecessor_sha256:prev?.body_sha256??null,changed_sources:deriveChanges(observation.sources,previousDigests),
   source_change_events:describeChanges(observation.sources,previousDigests),last_observed_sources,missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
  body.report_manifest=buildReports(body).manifest;
+ try{body.memory_manifest=buildMemory(body,prior).manifest;body.memory_status='COMMITTED'}catch{body.memory_status='HOLD_MEMORY_COMPUTATION_FAILED'}
  const encoded=JSON.stringify(body),digest=sha(encoded);
  const result=await db.prepare("INSERT INTO observations(slot,observed_at,state,body,body_sha256,predecessor_sha256,trigger_kind) SELECT ?,?,?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM observations WHERE slot>=?) AND COALESCE((SELECT body_sha256 FROM observations ORDER BY slot DESC LIMIT 1),'')=?")
  .bind(slot,body.observed_at,body.state,encoded,digest,body.predecessor_sha256,triggerKind,slot,body.predecessor_sha256??'').run();

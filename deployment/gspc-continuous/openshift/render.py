@@ -5,7 +5,7 @@ import hashlib,json
 from pathlib import Path
 P=Path(__file__).resolve().parents[1]
 IMAGE="registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524"
-FILES={"run-once.mjs":"run-once.mjs","reconcile.mjs":"edge/reconcile.mjs","receiver-core.mjs":"edge/receiver-core.mjs","manifest.mjs":"edge/manifest.mjs","reports.mjs":"edge/reports.mjs","specialists.mjs":"edge/specialists.mjs"}
+FILES={"run-once.mjs":"run-once.mjs","reconcile.mjs":"edge/reconcile.mjs","receiver-core.mjs":"edge/receiver-core.mjs","manifest.mjs":"edge/manifest.mjs","reports.mjs":"edge/reports.mjs","specialists.mjs":"edge/specialists.mjs","memory.mjs":"edge/memory.mjs"}
 def render():
     data={k:(P/v).read_text() for k,v in FILES.items()}
     digest=hashlib.sha256(json.dumps(data,sort_keys=True,separators=(",",":")).encode()).hexdigest()
