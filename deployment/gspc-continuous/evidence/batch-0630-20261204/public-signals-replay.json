@@ -1,0 +1,11 @@
+{
+  "schema": "csoai.public-signals-scoped-replay/0.1",
+  "source_sha256": "32ce106bb44ba0fd2b7478a24e09359c5001020ec217523e8e28f8f694ef9979",
+  "rows_recomputed": 184,
+  "counter_matches": 4,
+  "capsules_replayed": 4,
+  "canonical_bytes": "4/4",
+  "record_sha256": "a96c4902e3d583d282000b1bd21f6ec74db6cc00dedbc4aecd4663f5fc9850bf",
+  "scope": "SAVED_PUBLIC_RESPONSE_AND_UNSIGNED_PRIVATE_CANDIDATE_REPLAY",
+  "production_authority": false
+}

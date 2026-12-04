@@ -1,0 +1,62 @@
+{
+  "schema": "csoai.bounded-batch-gates/0.1",
+  "observed_cycle": 1995962,
+  "scope": "SCOPED_RECOVERY_AND_REPLAY_NOT_FULL_FLEET_OR_OFFICIAL_ADMISSION",
+  "gates": [
+    {
+      "gate": "G0",
+      "meaning": "Inventoried",
+      "state": "PASS_BOUNDED_SCOPE",
+      "evidence": "Pinned producer paths, source registry and archived inputs"
+    },
+    {
+      "gate": "G1",
+      "meaning": "Implemented",
+      "state": "PASS_BOUNDED_SCOPE",
+      "evidence": "Recovered existing source adapters; not complete fleet or daily jobs"
+    },
+    {
+      "gate": "G2",
+      "meaning": "Tested",
+      "state": "PASS_BOUNDED_SCOPE",
+      "evidence": "71 receiver; 3 render; 78 cross-ledger; 8 public-signals; live producer observations"
+    },
+    {
+      "gate": "G3",
+      "meaning": "Reproduced",
+      "state": "PASS_LOCAL_AND_SAME_OWNER_REPLAY_ONLY",
+      "evidence": "Saved bytes/projections, exact capsule and proof replay; no independent operators established"
+    },
+    {
+      "gate": "G4",
+      "meaning": "Human-approved",
+      "state": "HOLD_NOT_OBTAINED",
+      "evidence": "Fresh official regulatory screen, complete producer scope, qualified human admission and witness evidence outstanding"
+    },
+    {
+      "gate": "G5",
+      "meaning": "Released",
+      "state": "HOLD_OFFICIAL_RELEASE_NOT_AUTHORISED",
+      "evidence": "Research receiver already live; no new official index, signature or release"
+    },
+    {
+      "gate": "G6",
+      "meaning": "Accepted",
+      "state": "HOLD_INDEPENDENT_ACCEPTANCE_NOT_OBTAINED",
+      "evidence": "No independent institution or recipient acceptance"
+    }
+  ],
+  "evidence_files": {
+    "claim-watch-confirmation.json": "2c8d94e8ee5c4c59e28a67730e21e159cbd7efdfcc7f8ef90106dc15cb6c3078",
+    "cloudflare-0630.json": "6fb1cc16068a777b9552d3f78f2632dd923f192eb67313e64331c7a5535a9485",
+    "cross-ledger-eurc-summary.json": "b0df535a8e9d9952ff10efe0c9f1590160c80fbc0b7f67d79f2c15063c0a563c",
+    "oracle-1995961-row.json": "65b972976052c014152f7bea60c4053c7be756081b0f58e1bd7c7d4d73ca89dc",
+    "oracle-1995962-row.json": "b451758ced75f8db5ffc7f226b511b89fdcb674273933d2c0da0902fe6a6542d",
+    "private-archive-summary.json": "92874db007c602ee92261d1c8f736778a8d98ee3f06584d6dab7e5457009a894",
+    "public-signals-replay.json": "775bdea8e6a512bfc234548cc02d37b37f33c06f20346d11301f9e36d8ab9178",
+    "public-signals-summary.json": "34ea14013714e06b16767b9ebb2ab49b9d1722e99a194aa9c4a3713afe4c7305",
+    "runtime-readback.json": "f3c7fc934589177198050fdbf2a95b8f69cfc936f83a7d0436474714db3c4cac",
+    "self-parity-replay.json": "f5f0652d40c2c5cb1b885d70411b1d08d8da75af35dc7be844c06014ed957413"
+  },
+  "production_authority": false
+}

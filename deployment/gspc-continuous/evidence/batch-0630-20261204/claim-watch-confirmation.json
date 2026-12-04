@@ -1,0 +1,21 @@
+{
+  "schema": "csoai.claim-watch-bounded-confirmation/0.1",
+  "observed_at": "2026-12-04T06:32:36Z",
+  "registry_id": "claimreg-hiring-platforms-2026-09-24-rev2",
+  "first_read_sha256": "f6ad0d0cc1bc31aa24e24399b114e16f9c68c8edceee0d5261383d42d927d7a3",
+  "second_read_sha256": "61841f64cd27e27855d2388fffbcf40911eeb4d434c0c99a2421edb312c64df9",
+  "confirmation_gap_seconds": 767.0,
+  "first_pass_claims": 29,
+  "second_pass_claims": 19,
+  "matching_changed_source_digests": 17,
+  "unconfirmed_first_pass_changes": 2,
+  "first_pass_failed": 6,
+  "second_pass_http_counts": {
+    "200": 19
+  },
+  "literal_quote_absence_candidates": 5,
+  "producer_classification": "CHANGED_CONFIRMED",
+  "official_retry_completed": false,
+  "production_authority": false,
+  "scope": "BOUNDED_RESEARCH_COMPARISON_NO_PUBLISHED_LEDGER_CHANGE_NO_ALLEGATION"
+}

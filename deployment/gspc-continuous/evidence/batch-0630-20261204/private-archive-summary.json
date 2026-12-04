@@ -1,0 +1,8 @@
+{
+  "schema": "csoai.private-batch-archive/0.1",
+  "sha256": "eeab1102c4600433f629f4df7fca51d1d640aebefba708d062f02c2b28ebb9aa",
+  "bytes": 350284,
+  "archive_checksum_verified": true,
+  "scope": "SCOPED_PRODUCER_RECOVERY_NOT_FULL_SYSTEM_BACKUP",
+  "production_authority": false
+}
