@@ -15,6 +15,7 @@ function sourceBinding(o,k){
  const s=o.sources?.[k];
  if(!s||s.state!=='OBSERVED'||!HEX.test(s.sha256??''))return {state:'UNOBSERVABLE',digest:null,scope:null};
  if(k==='corrections'&&o.integrity?.corrections===true&&s.stable_scope==='VERIFIED_CORRECTION_SIGNED_BODY_V1'&&HEX.test(s.stable_sha256??''))return {state:'OBSERVED',digest:s.stable_sha256,scope:s.stable_scope};
+ if(k==='board'&&o.integrity?.board===true&&s.stable_scope==='VERIFIED_BOARD_SIGNED_BODY_V1'&&HEX.test(s.stable_sha256??''))return {state:'OBSERVED',digest:s.stable_sha256,scope:s.stable_scope};
  return {state:'OBSERVED',digest:s.sha256,scope:'RAW_BYTES'};
 }
 function sourceDelta(now,old){

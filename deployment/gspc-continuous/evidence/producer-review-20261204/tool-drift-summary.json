@@ -1,0 +1,63 @@
+{
+  "schema": "csoai.tool-drift-bounded-recovery-summary/0.1",
+  "source_revision": "8f4dc8bdd74bfe47fde8a372d665ba01e095afec",
+  "observations": [
+    {
+      "endpoint": "https://councilof.ai/mcp/",
+      "state": "RESPONDED",
+      "started": "2026-12-04T06:15:38Z",
+      "n_tools": 54,
+      "tools_complete": true,
+      "tools_list_status": "ok",
+      "tool_names_sha256": "411dee1bb0ae9e643fb9fbb5f2919f1da18e7dc2abc0cf002427e25e856cf186",
+      "result_file_sha256": "7f38429cb512cd5e3478997fd1347c200b9ed4f24a16ebfb55aef030276ae0d8"
+    },
+    {
+      "endpoint": "https://councilof.ai/mcp/",
+      "state": "RESPONDED",
+      "started": "2026-12-04T06:15:40Z",
+      "n_tools": 54,
+      "tools_complete": true,
+      "tools_list_status": "ok",
+      "tool_names_sha256": "411dee1bb0ae9e643fb9fbb5f2919f1da18e7dc2abc0cf002427e25e856cf186",
+      "result_file_sha256": "4f0b25270b3e53887f27d748c9236942b70e0218b4535fc4ee44b47633587a95"
+    }
+  ],
+  "original_grading_fixtures_passed": 27,
+  "original_tool_drift_tests_passed": 21,
+  "candidate_count": 1,
+  "capsule_bytes": 2938,
+  "candidate_measurement_state": "UNCHANGED_AT_NAME_GRANULARITY",
+  "description_and_schema": "UNCHECKABLE",
+  "signature": "UNSIGNED",
+  "jcs": "1/1",
+  "id_recomputed": true,
+  "merkle_recomputed": true,
+  "charter_profile_sha256": "35476d9a771abb3f4ddf4fa6dd63b10afe5153f119557c2ec9e97c86106b0daf",
+  "regulatory_snapshot_observed_at": "2026-12-02T05:17:16+00:00",
+  "regulatory_rows": 417,
+  "regulatory_fresh_rows": 0,
+  "regulatory_counts": {
+    "MATCHED_FROZEN_DIGEST_AT_CAPTURE": 270,
+    "DIFFERS_FROM_FROZEN_DIGEST_AT_CAPTURE": 80,
+    "COMPARABLE_CAPTURE_UNAVAILABLE": 67
+  },
+  "regulatory_claim_state": "REVIEW_REQUIRED",
+  "regulatory_acquisition": "OFFICIAL_ACQUISITION_UNAVAILABLE",
+  "publication": "HELD_PRIVATE_CANDIDATE",
+  "admission": "NOT_OBTAINED",
+  "source_sha256": {
+    "scripts/census/mcp-remote-probe.py": "d2f61a90bb28defa8626af441f733321054d2905255ffb083b08cf7a2e5b37c6",
+    "scripts/census/probe-exclusions.json": "32a246335fa203631c2aeaca0d22c4451b9d509b759f3e3b674a617a67a16e75",
+    "scripts/census/test_mcp_remote_probe.py": "1110936f381573bf79d79904a52ebb8d1b3ad0d32932d669334d2fb17ef5dfe2",
+    "packages/venturi-capsule/adapters/tool_drift.py": "bb51321ad8b217954e6743b12c91a43c6a894be7491dc194810af837be1cc94c",
+    "packages/venturi-capsule/venturi_capsule.py": "c25a98ff38b68c6080f652ce6e5648551852917a5af794f6fdd12872148d49eb",
+    "packages/venturi-capsule/test_tool_drift.py": "f0a86dafd03cae9d853998b4b4596a8a340104e10b81b72daa2ea341facc342c",
+    "packages/venturi-capsule/charter_profiles/2026-11-29.json": "35476d9a771abb3f4ddf4fa6dd63b10afe5153f119557c2ec9e97c86106b0daf",
+    "public/mechanism/frozen-live-comparison.json": "94bd20902c5e9ce40152600d837a6cb284b55a511a9a40f98a06cdb318cc236c",
+    "public/mechanism/capsule-provision-map.json": "c28b1118dfb554f55a3f108bc7a9210959c2823c167df7b1860a847ac0df3590",
+    "public/interop/frozen-provision-hashes.json": "e43c9bd52adeeda96b67a3ae63700c44f0aae3a44c74a0dac46fbed5f8008788"
+  },
+  "scope": "SAME_OWNER_TWO_LIVE_OBSERVATIONS_ONE_FIRST_PARTY_ENDPOINT_NAMES_ONLY",
+  "production_authority": false
+}

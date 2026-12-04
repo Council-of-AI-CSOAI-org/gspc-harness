@@ -92,3 +92,12 @@ test('human-readable report keeps holds and historical scope explicit',async()=>
  assert.match(body,/No production, signing, execution or certification authority/);
  assert.match(body,/HOLD_NO_AUTHORITY/);assert.match(body,/axis\/watchdog-ingest/);assert.match(body,/New revalidation triggers: 0/);
 });
+test('board stable comparison migration requires review; unchanged signed body with raw drift is quiet',()=>{
+ const scope='VERIFIED_BOARD_SIGNED_BODY_V1',stable='2'.repeat(64);
+ const p=clone(B);const a=change(o=>{o.sources.board.stable_scope=scope;o.sources.board.stable_sha256=stable});
+ assert.equal(buildMemory(a,p).sources.find(x=>x.source==='board').state,'SCOPE_CHANGED');
+ assert.equal(buildMemory(a,p).manifest.recheck_count,35);
+ p.sources.board.stable_scope=scope;p.sources.board.stable_sha256=stable;p.sources.board.sha256='3'.repeat(64);seal(p);
+ const q=buildMemory(a,p);assert.equal(q.sources.find(x=>x.source==='board').state,'UNCHANGED');assert.equal(q.manifest.recheck_count,0);
+ a.sources.board.stable_sha256='4'.repeat(64);seal(a);assert.equal(buildMemory(a,p).manifest.recheck_count,35);
+});

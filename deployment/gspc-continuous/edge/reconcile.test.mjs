@@ -57,3 +57,13 @@ test('stable change and method migration are explicit and raw drift preserved',(
  assert.equal(describeChanges({c:row('r2','s1')},{c:row('r1','s1','DECLARED_UNSIGNED_WRAPPER_FIELDS_REMOVED')})[0].state,'COMPARISON_BASELINE_CHANGED');
  assert.equal(describeChanges({c:{state:'UNOBSERVABLE'}},{c:row('r1','s1')})[0].state,'UNOBSERVABLE');
 });
+test('verified board stable body excludes only the attestation wrapper and binds all signed fields',()=>{
+ const sig={signer:'did:web:csoai.org#board-attestation-1',alg:'Ed25519',sig:'fixture'};
+ const a={axes:[{axis:'x',status:'MEASURED'}],metadata:{day:'2026-12-04'},site_attestation:sig};
+ const b={site_attestation:{...sig},metadata:{day:'2026-12-04'},axes:[{status:'MEASURED',axis:'x'}]};
+ const c={...b,metadata:{day:'2026-12-05'}};
+ assert.equal(stableDigest('board',a,{board:true}),stableDigest('board',b,{board:true}));
+ assert.notEqual(stableDigest('board',a,{board:true}),stableDigest('board',c,{board:true}));
+ assert.equal(stableDigest('board',a,{board:false}),null);
+ assert.equal(stableDigest('board',{...a,site_attestation:{...sig,signer:'other'}},{board:true}),null);
+});
