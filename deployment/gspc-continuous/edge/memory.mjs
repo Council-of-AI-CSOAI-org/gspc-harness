@@ -107,7 +107,30 @@ export function buildMemory(o,prior=null){
 }
 // Receipt readers must check the actual predecessor bytes before calling.
 export function verifyMemory(o,prior){
+ if(o.memory_status==='COMMITTED'&&!o.memory_manifest)fail('MISSING_COMMITTED_MEMORY_MANIFEST');
+ if(o.memory_status==='HOLD_MEMORY_COMPUTATION_FAILED')fail('MEMORY_COMPUTATION_HELD');
  const set=buildMemory(o,prior);
  if(o.memory_manifest&&canonicalReport(o.memory_manifest)!==canonicalReport(set.manifest))fail('MEMORY_MANIFEST_MISMATCH');
  return {...set,binding:o.memory_manifest?'COMMITTED_IN_OBSERVATION_RECEIPT':'REPLAY_NOT_COMMITTED_AT_OBSERVATION'};
+}
+export function memoryMarkdown(memory,receiptSha,heartbeat){
+ const m=memory.manifest,clean=x=>String(x??'UNKNOWN').replace(/[|\r\n<>]/g,' ');
+ const out=['# SOVOS reactive evidence memory','',
+ '**Research observation only. No production, signing, execution or certification authority.**','',
+ '- Slot: '+m.slot+'; predecessor: '+clean(m.prior_slot),
+ '- Receipt SHA-256: '+receiptSha,
+ '- Memory checkpoint: '+m.checkpoint_sha256,
+ '- Binding: '+memory.binding,
+ '- Continuity: '+m.continuity,
+ '- Monitor heartbeat: '+clean(heartbeat.state),
+ '- Report count: '+m.tree_size,
+ '- New revalidation triggers: '+m.recheck_count,
+ '- Existing report review holds: '+m.existing_review_count,
+ '- Observation changes: '+m.observation_changes+'; appraisal changes: '+m.appraisal_changes,'',
+ '## Three typed roots','',...Object.entries(m.roots).map(([k,v])=>'- '+k+': '+v),'',
+ '## Dependencies and changes','','| Source | State | Raw bytes changed |','|---|---|---|',...m.source_changes.map(x=>'| '+[x.source,x.state,x.raw_changed].map(clean).join(' | ')+' |'),'',
+ '## Current review and revalidation','','| Report | Existing holds | New revalidation reasons |','|---|---|---|'];
+ for(const r of memory.entries)out.push('| '+[r.id,r.admission.existing_holds.join('; ')||'No listed evidence hold',r.admission.reasons.join('; ')||'No new trigger'].map(clean).join(' | ')+' |');
+ out.push('','All entries retain HOLD_NO_AUTHORITY. A quiet cycle never grants release approval. Source-wide revalidation is conservative; the dependency map is limited to report references and DID, not an independently verified complete producer graph. The three roots commit selected report projections, not all underlying source bytes or an externally witnessed transparency log. Historical receipts remain unchanged.','');
+ return out.join('\n');
 }

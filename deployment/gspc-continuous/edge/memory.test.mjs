@@ -78,3 +78,17 @@ test('API checks actual predecessor bytes, manifest and read-only behavior',asyn
  assert.equal((await get('POST')).status,405);
  prev.body+=' ';assert.equal((await get()).status,503);
 });
+test('declared committed memory without a manifest is not legacy replay',()=>{
+ const a=clone(A);a.memory_status='COMMITTED';
+ assert.throws(()=>verifyMemory(a,B),/MISSING_COMMITTED_MEMORY_MANIFEST/);
+ a.memory_status='HOLD_MEMORY_COMPUTATION_FAILED';
+ assert.throws(()=>verifyMemory(a,B),/MEMORY_COMPUTATION_HELD/);
+});
+test('human-readable report keeps holds and historical scope explicit',async()=>{
+ const prev=row(B),a=clone(A);a.predecessor_sha256=prev.body_sha256;a.memory_manifest=buildMemory(a,B).manifest;const head=row(a);
+ const DB={prepare(sql){return {bind(){return this},first:async()=>sql.includes('slot<?')?prev:head}}};
+ const r=await worker.fetch(new Request('https://example.test/api/memory/'+a.slot+'/report.md'),{DB});
+ assert.equal(r.status,200);const body=await r.text();
+ assert.match(body,/No production, signing, execution or certification authority/);
+ assert.match(body,/HOLD_NO_AUTHORITY/);assert.match(body,/axis\/watchdog-ingest/);assert.match(body,/New revalidation triggers: 0/);
+});

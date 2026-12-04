@@ -1,0 +1,289 @@
+{
+  "schema": "csoai.memory-recovery-replay/0.1",
+  "archive_receipts": 24,
+  "report_manifests_verified": 24,
+  "linked_pairs": 23,
+  "committed_memory_manifests": 1,
+  "legacy_memory_replays": 22,
+  "first_receipt_predecessor_outside_archive": true,
+  "entries": [
+    {
+      "slot": 1995936,
+      "checkpoint_sha256": "cfbbbdfe202fabcf463fdd414278f988d9c5f6efd74649357946f28ef0758c50",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "6cbfe818f61ddf7d22b7fb88db9c2967345d7fef885902d14af5c69f89cf2c77"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 12,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995937,
+      "checkpoint_sha256": "ff3f35dd706df3549632b7fde3a9c57dc1737ace29ab3060bdd6f8d43b4f3e75",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995938,
+      "checkpoint_sha256": "bddc7aa75ec4efd9303f79a8ce7fd483d2ccdd005e84f0dea6b8daac0d9c1dea",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995939,
+      "checkpoint_sha256": "946057012cadbb1cf63cb56db1ab8779e9934b9824f061cc5a96de8eba2cac2d",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995940,
+      "checkpoint_sha256": "0ec02a31a3172f0080ba63dde332921d12de2a0859ce098ea5d7f9f9690681f4",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995941,
+      "checkpoint_sha256": "3ae2dc1f970372ab2086c8083b019f806bb634ec95c421004fbf8d272d12c649",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995942,
+      "checkpoint_sha256": "64d1ad1f736a5371d7f36cf7cce2c90f159608a3900e5796edc50f0ffde83ab7",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995943,
+      "checkpoint_sha256": "bee5746545ad5c72edd8fd4c82a7abd9d5ce45d45b7b1b043e9ac20ec27f9948",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995944,
+      "checkpoint_sha256": "3ce3e8de8be76af9976f494b8a9e3b4134a0c692f885e8cf9918ebc957d117f1",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995945,
+      "checkpoint_sha256": "805ff6882d210a90e2ab4aa7579713d6dd2fb5ca35716cf3b583f523682559f0",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995946,
+      "checkpoint_sha256": "ad0a0908641c87ed7171c4b3bda78cf73ac68c8327c18619e7228d225318966c",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995947,
+      "checkpoint_sha256": "2aa496d7f148c9bfdcec9f9fa05aa333842a3c766591c354e5d1a7e5e20d4bc9",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995948,
+      "checkpoint_sha256": "199151c072530da6f3d6c6f01f38157d4c7d33f6a667d893207718ea9bc5153f",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995949,
+      "checkpoint_sha256": "26188e9c1bca693f9d3ce81b71613d23be5482c8de4df14d2579fce1e6c2a133",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "49a052f3633528fbffe158f8edd3f32efe161078a58c4d5b87a3ac2b8deee212",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995950,
+      "checkpoint_sha256": "7555fafeaced8787ee8e9b94a190f5aa5bdfcfffac7a4f5c3fdff4ec39bd1161",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "cb7fbbb36ccaa40e04133a89a2e44ed84a2b9841c69c78bb266815604b0e4ca7",
+        "admission": "1a94f3b09df06e5bd66a86674acfa8f2dbabfbbeaa5e0ad175fdcacf76901c0a"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 1,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995951,
+      "checkpoint_sha256": "61699096b6d13226870d07859b48874d45423fa7a8ddfe3203f9b106ec39ef7e",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "cb7fbbb36ccaa40e04133a89a2e44ed84a2b9841c69c78bb266815604b0e4ca7",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995952,
+      "checkpoint_sha256": "86f2136eb7eddb7a95d67dc68d7cf48a7c2b4a887f800b4d40daf67f749a3681",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "cb7fbbb36ccaa40e04133a89a2e44ed84a2b9841c69c78bb266815604b0e4ca7",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995953,
+      "checkpoint_sha256": "a071aa4de43fc4ae83ee8d05d83a87de46e2793575f9766032a8a79ed49f8d21",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "cb7fbbb36ccaa40e04133a89a2e44ed84a2b9841c69c78bb266815604b0e4ca7",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995954,
+      "checkpoint_sha256": "1c31f5bef6c27b608bde55daef272949daf90f9bee737e82c2e117e2d1b7149f",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+        "admission": "4f570255fc70f23083afdb67202d05cd2e133ce4733faf526074ae339508cac4"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 10,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995955,
+      "checkpoint_sha256": "2e7e67c5f1a01fca4884a7b495b8226ae0e8c4151fd2f07f6b8c992ed5ebfebe",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995956,
+      "checkpoint_sha256": "39376186b8321a4183ade579072987be60dd603538e1938f34754e950ad54eba",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995957,
+      "checkpoint_sha256": "aefbeb72afdeb1d57498dc9ebb6e90483fba1ef2d0247e8fe7f2a08f891282a6",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "REPLAY_NOT_COMMITTED_AT_OBSERVATION",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    },
+    {
+      "slot": 1995958,
+      "checkpoint_sha256": "6f6f35e14eb44b23c8d23ea7fc59caf96f65bfe915f2eefe0187b04ec32c4726",
+      "roots": {
+        "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+        "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+        "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+      },
+      "binding": "COMMITTED_IN_OBSERVATION_RECEIPT",
+      "recheck_count": 0,
+      "existing_review_count": 26
+    }
+  ],
+  "scope": "EXACT_BYTES_AND_LOCAL_PROJECTION_REPLAY_NOT_ORIGINAL_SOURCE_RETRIEVAL_OR_EXTERNAL_WITNESS",
+  "production_authority": false
+}
