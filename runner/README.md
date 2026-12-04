@@ -60,7 +60,7 @@ podman run --rm --network none --read-only --cap-drop ALL --user 10001:0 -v "$PW
 python3 runner/job.py verify --out out --expect-reference --expect-unreviewed
 ```
 
-Without a container (what the committed local run used):
+Without a container:
 
 ```sh
 python3 -m pip install --require-hashes --no-deps -r runner/requirements.lock   # Linux, CPython 3.12
@@ -112,8 +112,9 @@ pre-filled review. A wrong input pin stops `run` with exit 3 before any scoring.
 
 CI (`.github/workflows/runner-ubi-end-to-end.yml`) builds the image with Podman and with Docker on each
 pull request that touches `runner/`, runs the job twice in each, runs `verify` in a fresh container,
-checks the counts against the reference, checks that both runs and the committed local run give the same
-decision digest, and keeps the outputs as run artifacts for 7 days. It pushes nothing and deploys nothing.
+checks the counts against the reference, checks that both runs give the same decision digest (and, when
+a local run is committed under `runner/evidence/`, that it gives that digest too), and keeps the outputs
+as run artifacts for 7 days. It pushes nothing and deploys nothing.
 
 ## Limits
 

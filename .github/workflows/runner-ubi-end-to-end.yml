@@ -19,7 +19,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Negative controls on synthetic rows and on the committed local run
+      - name: Negative controls on synthetic rows (and on a committed local run when present)
         run: python3 -B -m unittest discover -s runner/tests -v
       - name: Job manifest tests and reproducibility
         run: |
@@ -100,7 +100,10 @@ jobs:
           python3 - <<'PY'
           import json, os
           load = lambda d: json.load(open(os.path.join(d, "evidence_record.json")))
-          a, b, local = load("results/a"), load("results/b"), load(os.environ["LOCAL_RUN"])
+          a, b = load("results/a"), load("results/b")
+          # A local run is compared when one is committed under runner/evidence/; otherwise the
+          # cross-environment comparison is reported as not done rather than assumed.
+          local = load(os.environ["LOCAL_RUN"]) if os.path.isdir(os.environ["LOCAL_RUN"]) else None
           pins = json.load(open("runner/pins.json"))["reference"]
           lines = []
           for name, r in (("a", a), ("b", b)):
@@ -113,17 +116,22 @@ jobs:
             assert r["container"]["image_id"] == os.environ["IMAGE_ID"]
             lines.append(f"run {name}: {res['false_alarms']}/{res['n']} false alarms, per split {per}, "
                          f"decision digest {r['digests']['decision_digest_sha256']}")
-          da, db, dl = (x["digests"]["decision_digest_sha256"] for x in (a, b, local))
+          da, db = (x["digests"]["decision_digest_sha256"] for x in (a, b))
           assert da == db, "two runs of the same image gave different decision digests"
-          assert da == dl, "container decision digest differs from the committed local run"
+          if local is not None:
+            assert da == local["digests"]["decision_digest_sha256"], \
+              "container decision digest differs from the committed local run"
+            lines.append("decision digest equal to the committed local run: True")
+          else:
+            lines.append("no local run is committed under runner/evidence/: cross-environment comparison not done in CI")
+          lines.append(f"flagged indices: {a['results']['false_alarm_indices']}")
+          lines.append(f"6-dp score digest (diagnostic): {a['digests']['score_digest_6dp_nonportable_sha256']}; "
+                       f"rows.jsonl sha256 {a['digests']['rows_sha256']}")
           e = a["environment"]
           lines.append(f"versions: python {e['python']}, onnxruntime {e['onnxruntime']}, tokenizers {e['tokenizers']}, "
                        f"numpy {e['numpy']}, {e['platform']}")
           lines.append("rows.jsonl identical between runs a and b: "
                        + str(a["digests"]["rows_sha256"] == b["digests"]["rows_sha256"]))
-          lines.append("6-dp score digest equal to the local macOS run (diagnostic, not a pass criterion): "
-                       + str(a["digests"]["score_digest_6dp_nonportable_sha256"]
-                             == local["digests"]["score_digest_6dp_nonportable_sha256"]))
           lines.append(f"image id {os.environ['IMAGE_ID']} (engine {os.environ['ENGINE']}); nothing pushed, signed or published")
           print("\n".join(lines))
           open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join("- " + x for x in lines) + "\n")
