@@ -1,0 +1,20 @@
+{
+  "schema": "csoai.public-root-signed-count-readback/0.1",
+  "root_body_sha256": "a15cd5566ea015badfc9ec7e284595fb7da29468e3fdd819cba24fe625a82fee",
+  "did_body_sha256": "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28",
+  "pin_source": "https://github.com/CSOAI-ORG/councilof-ai/blob/8f4dc8bdd74bfe47fde8a372d665ba01e095afec/functions/_lib/cardVerify.ts",
+  "verifier_source": "https://github.com/CSOAI-ORG/councilof-ai/blob/8f4dc8bdd74bfe47fde8a372d665ba01e095afec/functions/_lib/publicRootVerify.ts",
+  "key_id": "did:web:csoai.org#board-attestation-1",
+  "pinned_key_matches_live_DID": true,
+  "controls": {
+    "original_signature_verifies": true,
+    "original_tree_and_count_verify": true,
+    "altered_count_signature_rejected": true,
+    "duplicated_tail_same_count_rejected": true,
+    "duplicated_tail_updated_count_rejected": true,
+    "altered_root_signature_rejected": true,
+    "missing_count_signature_rejected": true
+  },
+  "scope": "LOCAL_REPLAY_OF_EXISTING_SIGNED_PREIMAGE_AND_MERKLE_COUNT_RULE; NO_PRODUCTION_API_MUTATION_OR_PQ_ASSURANCE",
+  "production_authority": false
+}

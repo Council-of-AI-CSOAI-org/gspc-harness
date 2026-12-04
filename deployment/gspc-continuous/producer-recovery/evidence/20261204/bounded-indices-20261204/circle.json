@@ -1,0 +1,50 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:46Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:44Z",
+      "method": "GET",
+      "n_bytes": 177,
+      "note": "robots.txt",
+      "sha256": "1cca973b4b0359d7566ca3cca9cbd1472b4cbcdb3b6d10cfa326228c3f397d8c",
+      "status": 200,
+      "url": "https://developers.circle.com/robots.txt"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:45Z",
+      "method": "GET",
+      "n_bytes": 4798,
+      "note": "circle",
+      "sha256": "c6822e63bcc75dfa36ff01910d3e519071c85dc4eebc5cb6ffa810d84cde9c17",
+      "status": 200,
+      "url": "https://developers.circle.com/"
+    }
+  ],
+  "id": "circle",
+  "index": {
+    "applies_to_kinds": [],
+    "frame": null,
+    "id": "circle",
+    "listings": [],
+    "name": "Circle (developers.circle.com)",
+    "notes": [],
+    "openness": "PAYMENT_INFRA_NOT_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "USDC issuer and payment/crosschain APIs; publishes no listing of third-party x402 services to read",
+      "sha256": "c6822e63bcc75dfa36ff01910d3e519071c85dc4eebc5cb6ffa810d84cde9c17",
+      "status": 200,
+      "url": "https://developers.circle.com/"
+    },
+    "orphan_listings": [],
+    "read_state": "NOT_READ"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:44Z",
+  "wire_attempts": 2
+}

@@ -1,0 +1,157 @@
+{
+  "blocked": 0,
+  "budget_exhausted": true,
+  "ended_at": "2026-12-04T05:43:52Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:44Z",
+      "method": "GET",
+      "n_bytes": 556415,
+      "note": "a2aregistry",
+      "sha256": "43c8d8150fce13840b52270fdb8dc3ee9fc4b7a52e1c7f73fdae88ce7bda85bc",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=0"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:45Z",
+      "method": "GET",
+      "n_bytes": 723477,
+      "note": "a2aregistry",
+      "sha256": "a739fbbb848ea2bf389a423ad52876bc01861563ef9b18ae749ae41cd02ee4a5",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=100"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:46Z",
+      "method": "GET",
+      "n_bytes": 904752,
+      "note": "a2aregistry",
+      "sha256": "3119eb7f384300edda48b84e1d246a1487cc309a7a2c02fec104cc44e2a60100",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=200"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:47Z",
+      "method": "GET",
+      "n_bytes": 575822,
+      "note": "a2aregistry",
+      "sha256": "745906d0076fd8228f3c14e623509c8f002c86066528a0f239980b83494ae64f",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=300"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:48Z",
+      "method": "GET",
+      "n_bytes": 619511,
+      "note": "a2aregistry",
+      "sha256": "42a3db04db940bac5a695ca0b62a5186b99ad6f5a851ffe3cd1ca0ef5cfc774f",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=400"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:49Z",
+      "method": "GET",
+      "n_bytes": 480207,
+      "note": "a2aregistry",
+      "sha256": "f3e2d34fd14ba0fd289d6942ff9b0bd29615eca43b607575890402cd34d9de28",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=500"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:50Z",
+      "method": "GET",
+      "n_bytes": 515615,
+      "note": "a2aregistry",
+      "sha256": "32b346858577b3e9ae5f01ea5bc4c9c9aa9d9f91ebcce8f3cf5853e2cb9c61f8",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=600"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:52Z",
+      "method": "GET",
+      "n_bytes": 557189,
+      "note": "a2aregistry",
+      "sha256": "885ffe89a489ead4d6fce2beb0ddfb809c8ffebc767e07545488a7aeb7fce704",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=700"
+    },
+    {
+      "error": "RESEARCH_BUDGET_EXHAUSTED",
+      "fetched_at": "2026-12-04T05:43:52Z",
+      "method": "GET",
+      "n_bytes": 0,
+      "note": "a2aregistry",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": null,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=800"
+    }
+  ],
+  "id": "a2aregistry",
+  "index": {
+    "applies_to_kinds": [
+      "a2a-agent-card"
+    ],
+    "frame": "/api/agents, offset pages of 100 (the API's cap) to its stated total",
+    "id": "a2aregistry",
+    "listings": [
+      {
+        "fields": {
+          "description": "Independent AI-governance MEASUREMENT body. Publishes the living GSPC board (Governance · Safety · Provenance · Continuity) — quote totals.lid and totals.public_count from GET /api/gspc, never a typed integer here — with frozen item banks, published scoring code, and an Ed25519-signed board. Measurement only: not certification, not accreditation, no conformity assessment, no money from anything ranked. A2A v1.0 is served at the single interface below; MCP (a different protocol, not A2A) is at https://councilof.ai/mcp.",
+          "name": "Council of AI — Measurement Agent",
+          "protocolVersion": "1.0",
+          "skills": [
+            "article50-detect",
+            "axis-specialist",
+            "benchmark-quality-register",
+            "card-status-link",
+            "east-west-crosswalk",
+            "estate-index",
+            "eu-ai-act-screen",
+            "evidence-bundle",
+            "evidence-delivery",
+            "framework-readiness",
+            "gspc-board",
+            "gspc-route",
+            "measurement-capsules",
+            "server-evidence",
+            "x402-discovery"
+          ],
+          "url": "https://councilof.ai/api/a2a",
+          "version": "1.6.0"
+        },
+        "key": "https://councilof.ai/api/a2a",
+        "maps_to": [
+          "a2a:councilof.ai"
+        ]
+      }
+    ],
+    "n_read": 800,
+    "name": "A2A Registry (a2aregistry.org)",
+    "notes": [
+      "Research transport budget/scope/truncation; no full population claim"
+    ],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "keyless JSON API answered",
+      "sha256": "43c8d8150fce13840b52270fdb8dc3ee9fc4b7a52e1c7f73fdae88ce7bda85bc",
+      "status": 200,
+      "url": "https://a2aregistry.org/api/agents?limit=100&offset=0"
+    },
+    "orphan_listings": [],
+    "read_state": "PARTIAL",
+    "reported_total": 833
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:44Z",
+  "wire_attempts": 8
+}

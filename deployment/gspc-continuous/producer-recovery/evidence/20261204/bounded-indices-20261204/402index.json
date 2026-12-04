@@ -1,0 +1,818 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:44Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:38Z",
+      "method": "GET",
+      "n_bytes": 139044,
+      "note": "402index",
+      "sha256": "d383d899f11b9e76c54f06fee39c6d531b3ad57f82cfc53a7e82b461b8473cfe",
+      "status": 200,
+      "url": "https://402index.io/api/v1/services?limit=200&offset=0&q=councilof.ai"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:41Z",
+      "method": "GET",
+      "n_bytes": 64230,
+      "note": "402index",
+      "sha256": "a8507da04d16e02a173aee2700d078836a2ecacdff1537da2366bcb485a898d2",
+      "status": 200,
+      "url": "https://402index.io/api/v1/services?limit=200&offset=0&q=csoai.org"
+    }
+  ],
+  "id": "402index",
+  "index": {
+    "applies_to_kinds": [
+      "x402-door",
+      "x402-manifest"
+    ],
+    "frame": "search frame: q=councilof.ai and q=csoai.org, each read to its stated total (the whole index, 114k+ rows, is not walked daily); our rows are those whose URL host is ours",
+    "id": "402index",
+    "listings": [
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Art. 50 marking evidence: one signed pack for one generative output at a named URL, measured from its bytes. Detects C2PA and IPTC metadata only (C2PA manifest, assertion hashes, hard binding, claim signature; IPTC digitalSourceType); no watermark is read. States: DETECTED, NOT_DETECTED (not proof the output is unmarked) or UNCHECKABLE; never a legal determination. CSOAI is a C2PA member. Free unsigned preview; verification is free.",
+          "health_status": "healthy",
+          "id": "a4864ccc-5d7e-4db1-839a-4fd3faa8bc86",
+          "name": "CSOAI Machine-Readable Mark Detection Evidence",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png"
+        },
+        "key": "a4864ccc-5d7e-4db1-839a-4fd3faa8bc86",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Coverage evidence: one assembled row for one named asset from the dated coverage record, not a live chain read. Returns identity, measurement state with method and measured_at, provenance digests, and this record's honest anchor state: evidence packs UNSIGNED (0 signed) until signing runs. States exactly as recorded: DEEP_MEASURED, UNMEASURED_REASON_DOCUMENTED (reason included) or INDEXED_METADATA_ONLY. Free preview gives identity, state and as_of; verification is free on the public board.",
+          "health_status": "healthy",
+          "id": "dd0c50b0-d343-4824-8600-9c9fc4a8d31b",
+          "name": "Council of AI - coverage-evidence",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/coverage-evidence?asset=tether"
+        },
+        "key": "dd0c50b0-d343-4824-8600-9c9fc4a8d31b",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/coverage-evidence?asset=tether"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Council of AI measurement evidence at /api/discover/chainlink. Terms in https://councilof.ai/.well-known/x402.json. Verification is free.",
+          "health_status": "healthy",
+          "id": "521a6792-f3fc-4633-9fb6-6b9a92df9c38",
+          "name": "Council of AI - discover/chainlink",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/discover/chainlink"
+        },
+        "key": "521a6792-f3fc-4633-9fb6-6b9a92df9c38",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/discover/chainlink"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Council of AI measurement evidence at /api/discover/ondo. Terms in https://councilof.ai/.well-known/x402.json. Verification is free.",
+          "health_status": "healthy",
+          "id": "84c4c99f-3923-4d84-a465-8fd803201c2f",
+          "name": "Council of AI - discover/ondo",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/discover/ondo"
+        },
+        "key": "84c4c99f-3923-4d84-a465-8fd803201c2f",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/discover/ondo"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Council of AI measurement evidence at /api/discover/ondo-ousg. Terms in https://councilof.ai/.well-known/x402.json. Verification is free.",
+          "health_status": "healthy",
+          "id": "321e6774-2864-4e37-9569-456d537d0ef7",
+          "name": "Council of AI - discover/ondo-ousg",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/discover/ondo-ousg"
+        },
+        "key": "321e6774-2864-4e37-9569-456d537d0ef7",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/discover/ondo-ousg"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": null,
+          "health_status": "healthy",
+          "id": "db7177e9-7931-4d63-832e-6f0d54e8d540",
+          "name": "CSOAI Evidence Bundle",
+          "network": null,
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/evidence-bundle"
+        },
+        "key": "db7177e9-7931-4d63-832e-6f0d54e8d540",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1"
+        ],
+        "url_note": "listed URL differs from the manifest URL in its query string"
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "OSCAL evidence bundle for one obligation: EU AI Act Article 50/53, DORA or EU-CRA. Returns selected card objects with signature fields, any retained inclusion proofs, an OSCAL wrapper and assembly manifest. Does not verify input-card signatures. Reports manifest signing status and any unsigned reason. States: ASSEMBLED or ASSEMBLED-EMPTY; zero selected cards stays zero. Supported-card verification is free at /gspc-verify. No new measurement or conformity determination.",
+          "health_status": "healthy",
+          "id": "1205263a-43d0-431f-b861-66bc2292b575",
+          "name": "CSOAI AI Governance Evidence - existing-card OSCAL assembly",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1"
+        },
+        "key": "1205263a-43d0-431f-b861-66bc2292b575",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Provider change record: the signed history of document changes the daily watcher recorded for tracked model providers. Each diff leaf comes with its Merkle inclusion proof, assembled per request. States: each diff exactly as the watcher recorded it; the latest state per provider is free at the same path without history=1. Verification is free.",
+          "health_status": "healthy",
+          "id": "d1e944ac-ce39-4fd6-a794-2181fab89526",
+          "name": "CSOAI Provider Document Changes - hash-only history",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/feeds/provider-diff?history=1"
+        },
+        "key": "d1e944ac-ce39-4fd6-a794-2181fab89526",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/feeds/provider-diff?history=1"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Council of AI free discovery door (amount 0). Verify stays free at https://councilof.ai/gspc-verify. Metered attestation only — never a grade, rank, or certificate. Board: GET https://councilof.ai/api/gspc.",
+          "health_status": "healthy",
+          "id": "9133cd51-f69c-4b68-84f8-0c0bf4c313f7",
+          "name": "Council of AI GSPC",
+          "network": null,
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/free-door"
+        },
+        "key": "9133cd51-f69c-4b68-84f8-0c0bf4c313f7",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/free-door"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Fresh measurement capsule: re-measures one declared-vs-observed claim (TOOLS, VERSION or PROTOCOL) about one MCP endpoint, live, at the discovery boundary only — the endpoint's own discovery documents vs its initialize + tools/list answer. Returns CONSISTENT, INCONSISTENT or UNCHECKABLE with sha256 of every read and a board signature pinning the capsule id. Measurement, not endorsement; verification stays free.",
+          "health_status": "healthy",
+          "id": "8fbfd4b8-df0c-4a9c-bbe3-fbab33d03f45",
+          "name": "Fresh measurement capsule: re-measures one declared-vs-observed claim (TOOLS, VE",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/measurement/fresh-capsule"
+        },
+        "key": "8fbfd4b8-df0c-4a9c-bbe3-fbab33d03f45",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/measurement/fresh-capsule"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "A2A agents enumerable without a credential from the public registry frame, with their directory-listing state. A frame count, not a global count or trust score. Inspect the live x402 challenge for current terms.",
+          "health_status": "healthy",
+          "id": "a3438fe7-47d8-4c3a-9f19-7b859b65c7ba",
+          "name": "CSOAI A2A Registry Population Slice",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/a2a"
+        },
+        "key": "a3438fe7-47d8-4c3a-9f19-7b859b65c7ba",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/a2a"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Claim-maintenance registries slice: each published registry of a vendor's public claims, captured verbatim. Each claim is hashed, source-cited and paired with a measurement plan; file digest, reproducibility and .ots state are read from bytes. CLAIM_CAPTURED, never a claim of falsity. States: INDEXED, UNCHECKABLE or UNMEASURED. Free preview; verification is free.",
+          "health_status": "healthy",
+          "id": "28fa9bed-fac6-4aa2-9a96-97f0d61fa3f7",
+          "name": "CSOAI Claim Maintenance — published vendor-claim registries",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/claim-watch"
+        },
+        "key": "28fa9bed-fac6-4aa2-9a96-97f0d61fa3f7",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/claim-watch"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Corrections ledger slice, full history — every published correction (what was wrong, how it was caught, the fix, dated) with a per-entry content digest. The free /api/corrections stays free; this meters the assembled slice.",
+          "health_status": "healthy",
+          "id": "f83394c6-bc2c-4b83-8d6c-df17eaaeb232",
+          "name": "Corrections ledger slice, full history — every published correction (what was wr",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/corrections"
+        },
+        "key": "f83394c6-bc2c-4b83-8d6c-df17eaaeb232",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/corrections"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Layer-0 ceremony slice — every rail and probe of the estate's own machine surface at the ceremony's as_of with the HTTP status returned, and the ceremony artifact's .ots state. Self-attestation, dated.",
+          "health_status": "healthy",
+          "id": "053a6949-20a8-478b-9b17-dfbedbe78a61",
+          "name": "Layer-0 ceremony slice — every rail and probe of the estate's own machine surfac",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/layer0"
+        },
+        "key": "053a6949-20a8-478b-9b17-dfbedbe78a61",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/layer0"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "MCP registry listings slice — every server name the estate publishes in the official registry, classified on its latest version, with the registry's full-walk census and the effect-binding server probe's counts. Distribution, not adoption.",
+          "health_status": "healthy",
+          "id": "12df1f47-f956-41b9-8c61-8d5db7e1bc69",
+          "name": "MCP registry listings slice — every server name the estate publishes in the offi",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/mcp-registry"
+        },
+        "key": "12df1f47-f956-41b9-8c61-8d5db7e1bc69",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/mcp-registry"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "OpenTimestamps proof manifest slice — every published .ots proof of an estate artifact with the state its bytes were read into (Bitcoin-attested, calendar-pending, subject absent). A pending proof is not anchored.",
+          "health_status": "healthy",
+          "id": "aa28fdf5-a59d-434f-bbae-604fe73c2500",
+          "name": "OpenTimestamps proof manifest slice — every published .ots proof of an estate ar",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/ots-proofs"
+        },
+        "key": "aa28fdf5-a59d-434f-bbae-604fe73c2500",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/ots-proofs"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Stablecoin universe slice — every asset the frozen discovery index catalogues, with each reader's per-chain deployment reads and every unmeasured asset's own reason. Assets, never supply; a read, not a reserve attestation.",
+          "health_status": "healthy",
+          "id": "1d55261a-a79c-4ef1-8a95-a1318ece2a4a",
+          "name": "Stablecoin universe slice — every asset the frozen discovery index catalogues, w",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/stablecoins"
+        },
+        "key": "1d55261a-a79c-4ef1-8a95-a1318ece2a4a",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/stablecoins"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "SWIFT-linked bank census slice — every bank named in a dated public notice about the Swift digital-asset MVP, in its notice's own state (LIVE, COMMITTED, DISCOVERED). Mixed identity by design; never a client list.",
+          "health_status": "healthy",
+          "id": "36031226-8775-4639-ba72-c2870bc42172",
+          "name": "SWIFT-linked bank census slice — every bank named in a dated public notice about",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/swift"
+        },
+        "key": "36031226-8775-4639-ba72-c2870bc42172",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/swift"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "x402 Bazaar listings slice — the payable resources the two public discovery indexes catalogue, counted within each frame with the overlap published, plus the estate's own door census. Appearing in an index is not delivery.",
+          "health_status": "healthy",
+          "id": "204b90d1-30ef-425e-888c-51adbd391584",
+          "name": "x402 Bazaar listings slice — the payable resources the two public discovery inde",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/x402-bazaar"
+        },
+        "key": "204b90d1-30ef-425e-888c-51adbd391584",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/x402-bazaar"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "XRPL issued-asset slice — the assets whose signed xrpl.asset.state card sits on the current public root, from the live reader, with the issuer registry artifact beside it. A read, not a rating.",
+          "health_status": "healthy",
+          "id": "181ff835-c0e1-4187-91f0-e0b714a2b486",
+          "name": "XRPL issued-asset slice — the assets whose signed xrpl.asset.state card sits on ",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/pop/xrpl"
+        },
+        "key": "181ff835-c0e1-4187-91f0-e0b714a2b486",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/pop/xrpl"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Inclusion proof bundle for leaves available in the last published Merkle root, read from that root. Each leaf comes with its hash, index and proof path, plus the root and the signed card count. States: included with a path, or absent from the root. Verification is free: recompute any path against /root.json.",
+          "health_status": "healthy",
+          "id": "37594c23-d5c7-4c79-a289-f087af06a7af",
+          "name": "CSOAI Merkle Inclusion Proof Bundle - published-root evidence",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/proof?bundle=1"
+        },
+        "key": "37594c23-d5c7-4c79-a289-f087af06a7af",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/proof?bundle=1"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "MCP discovery probe receipt — one live read-only discovery of a public https MCP endpoint (server/discover, else initialize + tools/list; no tool is ever called): state, requested vs negotiated protocol version, tool count and tool-names sha256, Ed25519-signed. A probe, not a grade.",
+          "health_status": "healthy",
+          "id": "c8a6a85f-f4a2-4b76-9cb2-9a1d183b663b",
+          "name": "MCP discovery probe receipt — one live read-only discovery of a public https MCP",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp"
+        },
+        "key": "c8a6a85f-f4a2-4b76-9cb2-9a1d183b663b",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Token supply read receipt — one fresh totalSupply() read of an issuer-listed EVM deployment (USDC, address parsed from the issuer page on the request); on Ethereum the EIP-1186 storage proof is checked against the block stateRoot, elsewhere it is labelled OPERATOR_API. Not a reserve attestation.",
+          "health_status": "healthy",
+          "id": "6b6cf731-723f-4e01-b46a-35e602181eba",
+          "name": "Token supply read receipt — one fresh totalSupply() read of an issuer-listed EVM",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum"
+        },
+        "key": "6b6cf731-723f-4e01-b46a-35e602181eba",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "x402 challenge conformance receipt — one live GET of a public x402 resource scored by the daily census rule (HTTP 402, PAYMENT-REQUIRED header, x402Version 2 and extensions.bazaar in the body), Ed25519-signed. A non-conformant result is delivered as found.",
+          "health_status": "healthy",
+          "id": "d0039707-2808-4643-8a96-b6a4b7a917d1",
+          "name": "x402 challenge conformance receipt — one live GET of a public x402 resource scor",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door"
+        },
+        "key": "d0039707-2808-4643-8a96-b6a4b7a917d1",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Batch retrieval of signed AI measurement receipts. Council of AI independent measurement body - 23 behaviour axes, signed credentials, offline-verifiable.",
+          "health_status": "healthy",
+          "id": "c6129c73-cfe0-414e-9536-183850a59e43",
+          "name": "Council of AI - Signed Receipts Batch",
+          "network": null,
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/receipts/batch"
+        },
+        "key": "c6129c73-cfe0-414e-9536-183850a59e43",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z"
+        ],
+        "url_note": "listed URL differs from the manifest URL in its query string"
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Historical measurement-card batch from published roots for a requested time window, capped at 200 leaves. Each signed card-v0 leaf comes with its inclusion path and the root that carried it. States: the leaves found in the window, or an empty batch stated as empty. Not payment or settlement receipts. Free preview (count, span, batch sha256); verification is free.",
+          "health_status": "healthy",
+          "id": "fab34d13-9f34-43a7-8c73-498cfcaa03ec",
+          "name": "CSOAI Historical Measurement-Card Batch - not payment receipts",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z"
+        },
+        "key": "fab34d13-9f34-43a7-8c73-498cfcaa03ec",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "20000"
+          ],
+          "description": "Pay-per-call card-v0 commission receipt for one named subject. SHA-256-addressed; Ed25519-signed when the signer is available, otherwise sig_ed25519 is null with an unsigned_reason. It may reference up to 24 dated existing card-v1 records. Payment does not create a MEASURED GSPC board cell. Inspect the live x402 challenge for current terms.",
+          "health_status": "healthy",
+          "id": "a87b1bf2-6af4-4e6f-bf32-2e363801bdab",
+          "name": "CSOAI Named-Subject Commission Receipt",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.02,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/request-attestation"
+        },
+        "key": "a87b1bf2-6af4-4e6f-bf32-2e363801bdab",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id"
+        ],
+        "url_note": "listed URL differs from the manifest URL in its query string"
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": null,
+          "health_status": "healthy",
+          "id": "229312ab-be89-4203-b68c-2b0c8f9391e8",
+          "name": "CSOAI request-attestation",
+          "network": null,
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/request-attestation?subject=demo&axis=governance"
+        },
+        "key": "229312ab-be89-4203-b68c-2b0c8f9391e8",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id"
+        ],
+        "url_note": "listed URL differs from the manifest URL in its query string"
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "One named subject gets a card-v0 commission receipt, content-addressed, signed by did:web:csoai.org#board-attestation-1. Without that key: sig_ed25519:null, unsigned_reason. Check csoai.signer before paying. Paid reserve: up to 24 card-v1 references from dated /signed/card-matrix.json only; reserve_count covers that corpus. The interop root in the free preview is not included in the paid reserve. States: SIGNED or UNSIGNED. Payment never creates a MEASURED board cell. Verification is free.",
+          "health_status": "healthy",
+          "id": "83d8c070-6171-4171-a3b0-ae2163cebfd0",
+          "name": "CSOAI Subject Commission Receipt - existing-card references",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/request-attestation?subject=model-or-subject-id"
+        },
+        "key": "83d8c070-6171-4171-a3b0-ae2163cebfd0",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "RWA asset evidence: one signed card of one XRPL issued asset's on-ledger state, read live per request. Reads the AccountRoot flags, Domain, the two-way xrp-ledger.toml check and the gateway obligation, each raw fetch hashed. States: PROBED, UNCHECKABLE (an unreachable source is never a failure) or UNMEASURED. Free unsigned preview; verification is free. Signing is conditional on the Pages key being present. Merkle inclusion and Bitcoin anchoring are not established by this listing. Measurement, not certification.",
+          "health_status": "healthy",
+          "id": "511c5841-1005-423b-bd81-317bd0319d3e",
+          "name": "CSOAI RWA Evidence — RLUSD signed measurement",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/rwa/evidence?asset=RLUSD"
+        },
+        "key": "511c5841-1005-423b-bd81-317bd0319d3e",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/rwa/evidence?asset=RLUSD"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Signed derivative data feed: the signed streams already on the public root, assembled into one document per request. Carries the signals index, the first-fine watch feed, the root and the card index, each block with its own signature and key id and its as_of read from the file. States: each stream as signed, or UNCHECKABLE where its signature cannot be checked. Data only; verification is free and every stream is public at its own URL.",
+          "health_status": "healthy",
+          "id": "8a0b1923-5cd6-4335-ab46-084261a18606",
+          "name": "Council of AI - signed-data-feed",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/signed-data-feed?feed=1"
+        },
+        "key": "8a0b1923-5cd6-4335-ab46-084261a18606",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/signed-data-feed?feed=1"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Wrapped-asset parity evidence for DAI: every roster pair of that asset read live in one request, one signed card per pair (wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed). Per-pair states: ESCROW_PARITY_READ, UNCHECKABLE_NATIVE_ISSUANCE, INDEXED_CUSTODIAL or UNMEASURED. A measurement, not a reserve audit, rating or guarantee. Free preview: https://councilof.ai/api/wrapper/asset/dai?preview=1. Verification is free.",
+          "health_status": "healthy",
+          "id": "40047877-8e65-4757-87be-78ae999d2571",
+          "name": "CSOAI Wrapped-Asset Parity - DAI roster (all pairs)",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/wrapper/asset/dai"
+        },
+        "key": "40047877-8e65-4757-87be-78ae999d2571",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/wrapper/asset/dai"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Wrapped-asset parity evidence for USDC: every roster pair of that asset read live in one request, one signed card per pair (wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed). Per-pair states: ESCROW_PARITY_READ, UNCHECKABLE_NATIVE_ISSUANCE, INDEXED_CUSTODIAL or UNMEASURED. A measurement, not a reserve audit, rating or guarantee. Free preview: https://councilof.ai/api/wrapper/asset/usdc?preview=1. Verification is free.",
+          "health_status": "healthy",
+          "id": "54105b31-f9b3-4183-94e4-5c7bf177864f",
+          "name": "CSOAI Wrapped-Asset Parity - USDC roster (all pairs)",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/wrapper/asset/usdc"
+        },
+        "key": "54105b31-f9b3-4183-94e4-5c7bf177864f",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/wrapper/asset/usdc"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": null,
+          "description": "Wrapped-asset parity evidence for USDT: every roster pair of that asset read live in one request, one signed card per pair (wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed). Per-pair states: ESCROW_PARITY_READ, UNCHECKABLE_NATIVE_ISSUANCE, INDEXED_CUSTODIAL or UNMEASURED. A measurement, not a reserve audit, rating or guarantee. Free preview: https://councilof.ai/api/wrapper/asset/usdt?preview=1. Verification is free.",
+          "health_status": "healthy",
+          "id": "91f75899-5474-4fbe-aa82-56b71d9ae023",
+          "name": "CSOAI Wrapped-Asset Parity - USDT roster (all pairs)",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": null,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/wrapper/asset/usdt"
+        },
+        "key": "91f75899-5474-4fbe-aa82-56b71d9ae023",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/wrapper/asset/usdt"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Wrapped-asset parity evidence: change record for one pair between the two latest published ledger snapshots. Returns per-field deltas of wrapped supply, escrow balance and ratio, with both snapshot dates read from the files. States: DELTA_READ, or UNCHECKABLE when only one snapshot exists. Free preview; verification is free.",
+          "health_status": "healthy",
+          "id": "fc9f48dc-a981-4bb5-ac79-530c0a2df16f",
+          "name": "CSOAI Wrapped-Asset Changes - ledger-snapshot deltas",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum"
+        },
+        "key": "fc9f48dc-a981-4bb5-ac79-530c0a2df16f",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum"
+        ]
+      },
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Wrapped-asset parity evidence: one signed card of one bridged or wrapped token pair, read live from public RPC. Reads the wrapped totalSupply and the origin-chain bridge-escrow balance at finalized blocks whose hash a second RPC operator confirmed, raw reads hashed. States: ESCROW_PARITY_READ, UNCHECKABLE_NATIVE_ISSUANCE, INDEXED_CUSTODIAL or UNMEASURED. UNMEASURED answers 200 preview-only and is never sold. Free preview; verification is free.",
+          "health_status": "healthy",
+          "id": "48c5d974-e29e-4a08-b08c-b18ca5309a37",
+          "name": "CSOAI Wrapped-Asset Parity - pinned-block observation",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/wrapper?id=usdc.e:arbitrum"
+        },
+        "key": "48c5d974-e29e-4a08-b08c-b18ca5309a37",
+        "maps_to": [
+          "x402:door:https://councilof.ai/api/wrapper?id=usdc.e:arbitrum"
+        ]
+      }
+    ],
+    "n_read": 37,
+    "name": "402index.io",
+    "notes": [],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "keyless JSON API answered",
+      "sha256": "d383d899f11b9e76c54f06fee39c6d531b3ad57f82cfc53a7e82b461b8473cfe",
+      "status": 200,
+      "url": "https://402index.io/api/v1/services?limit=200&offset=0&q=councilof.ai"
+    },
+    "orphan_listings": [
+      {
+        "fields": {
+          "amount_atomic": [
+            "10000"
+          ],
+          "description": "Legacy address: permanently redirects to https://councilof.ai/api/signed-data-feed?feed=1. The current service assembles published evidence streams with their own source dates and signature states. This listing is not a fresh measurement or a separate product. Inspect the canonical service for current x402 terms. Verification remains free.",
+          "health_status": "healthy",
+          "id": "0005f41e-4b2d-40e1-a02a-9da1bf4b6a4c",
+          "name": "CSOAI Eunomia - published evidence feed assembly",
+          "network": [
+            "eip155:8453"
+          ],
+          "price_usd": 0.01,
+          "protocol": "x402",
+          "source": "self-registered",
+          "url": "https://councilof.ai/api/eunomia-data?feed=1"
+        },
+        "key": "0005f41e-4b2d-40e1-a02a-9da1bf4b6a4c",
+        "maps_to": []
+      }
+    ],
+    "read_state": "COMPLETE",
+    "reported_total": {
+      "councilof.ai": 137,
+      "csoai.org": 61
+    }
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:38Z",
+  "wire_attempts": 2
+}

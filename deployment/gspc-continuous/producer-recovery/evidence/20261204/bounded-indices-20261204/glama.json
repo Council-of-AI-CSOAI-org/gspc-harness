@@ -1,0 +1,42 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:31Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:31Z",
+      "method": "GET",
+      "n_bytes": 379,
+      "note": "glama",
+      "sha256": "0ee45a97e76f6120be2ff02184a262b4deabb157fcc3a6faadcd607ea6b0d4fa",
+      "status": 401,
+      "url": "https://glama.ai/api/mcp/v1/servers?query=csoai"
+    }
+  ],
+  "id": "glama",
+  "index": {
+    "applies_to_kinds": [
+      "mcp-server"
+    ],
+    "frame": null,
+    "id": "glama",
+    "listings": [],
+    "name": "Glama",
+    "notes": [],
+    "openness": "AUTH_REQUIRED",
+    "openness_evidence": {
+      "error": null,
+      "reason": "HTTP 401: the API requires a key",
+      "sha256": "0ee45a97e76f6120be2ff02184a262b4deabb157fcc3a6faadcd607ea6b0d4fa",
+      "status": 401,
+      "url": "https://glama.ai/api/mcp/v1/servers?query=csoai"
+    },
+    "orphan_listings": [],
+    "read_state": "NOT_READ"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:31Z",
+  "wire_attempts": 1
+}

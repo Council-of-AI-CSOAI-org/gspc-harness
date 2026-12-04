@@ -1,0 +1,128 @@
+{
+  "blocked": 0,
+  "budget_exhausted": true,
+  "ended_at": "2026-12-04T05:43:42Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:34Z",
+      "method": "GET",
+      "n_bytes": 354472,
+      "note": "cdp-bazaar",
+      "sha256": "312dfd804df4c1765cfdf573402bd390e351987c3423dd310ac4fa33da9530f1",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=0"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:35Z",
+      "method": "GET",
+      "n_bytes": 344240,
+      "note": "cdp-bazaar",
+      "sha256": "56c12e2ba3b0cffcb7a76d4d0d32f5e83173ff2a8e2606c474babb06e55b84e1",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=100"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:36Z",
+      "method": "GET",
+      "n_bytes": 321704,
+      "note": "cdp-bazaar",
+      "sha256": "96de03215a49d286d0a0f5798e7271b05f0eb66680bc1d1895d197577bfbd2a0",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=200"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:37Z",
+      "method": "GET",
+      "n_bytes": 307047,
+      "note": "cdp-bazaar",
+      "sha256": "2c3ffcccfb00388b1d62b9b4b57b4b1f244859c0b134ecf348c590661da3cc93",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=300"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:38Z",
+      "method": "GET",
+      "n_bytes": 335645,
+      "note": "cdp-bazaar",
+      "sha256": "a92ec58981025eb09723c6514b6d794361386e16217f08b36e3128a645665761",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=400"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:39Z",
+      "method": "GET",
+      "n_bytes": 331159,
+      "note": "cdp-bazaar",
+      "sha256": "c82810a3006fea34398f370f5e5c12022d9e44ad7a8701342119be4b9dbb7ca8",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=500"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:40Z",
+      "method": "GET",
+      "n_bytes": 332260,
+      "note": "cdp-bazaar",
+      "sha256": "5a1d01d5640d8f03f755f50f15c6d89d624ce1b1565f3a8b2336c7be1397dee3",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=600"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:41Z",
+      "method": "GET",
+      "n_bytes": 351820,
+      "note": "cdp-bazaar",
+      "sha256": "69fcb9bce94428ba147a2649e89c2fd1a3c7fd20859ec4cee9b13f539a2b2db3",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=700"
+    },
+    {
+      "error": "RESEARCH_BUDGET_EXHAUSTED",
+      "fetched_at": "2026-12-04T05:43:42Z",
+      "method": "GET",
+      "n_bytes": 0,
+      "note": "cdp-bazaar",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": null,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=800"
+    }
+  ],
+  "id": "cdp-bazaar",
+  "index": {
+    "applies_to_kinds": [
+      "x402-door",
+      "x402-manifest"
+    ],
+    "frame": "the whole discovery list, offset pages of 100 to the index's stated total; our rows are those whose resource host is ours",
+    "id": "cdp-bazaar",
+    "listings": [],
+    "n_read": 800,
+    "name": "CDP Bazaar",
+    "notes": [
+      "Research transport budget/scope/truncation; no full population claim"
+    ],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "keyless discovery list answered (the facilitator's Bazaar list)",
+      "sha256": "312dfd804df4c1765cfdf573402bd390e351987c3423dd310ac4fa33da9530f1",
+      "status": 200,
+      "url": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources?limit=100&offset=0"
+    },
+    "orphan_listings": [],
+    "pages": 9,
+    "read_state": "PARTIAL",
+    "reported_total": 93774
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:34Z",
+  "wire_attempts": 8
+}

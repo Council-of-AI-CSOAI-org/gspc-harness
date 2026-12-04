@@ -1,0 +1,578 @@
+{
+  "source_revision": "6d5525efc2994f09cb7382db8e5d7efb961516a4",
+  "source_sha256": "4848553ae992a20952eefcdc634cfbff3663e545f12a02520835be13991bd13d",
+  "source_total": 332,
+  "selected": [
+    {
+      "id": "api-a2a",
+      "path": "/api/a2a",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/a2a",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-a2a-key",
+      "path": "/api/a2a/key",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/a2a/key",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-a2a-route",
+      "path": "/api/a2a/route",
+      "method": "GET",
+      "lifecycle": "METHOD_NOT_ALLOWED",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/a2a/route",
+        "expect_status": [
+          405
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-a2a-verify",
+      "path": "/api/a2a/verify",
+      "method": "GET",
+      "lifecycle": "METHOD_NOT_ALLOWED",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/a2a/verify",
+        "expect_status": [
+          405
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-art50-marking-evidence",
+      "path": "/api/art50/marking-evidence",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-claims-events",
+      "path": "/api/claims/events",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/claims/events",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-claims-events-head",
+      "path": "/api/claims/events/head",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/claims/events/head",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-claims-reactions",
+      "path": "/api/claims/reactions",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/claims/reactions",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-claims-register",
+      "path": "/api/claims/register",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/claims/register",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-corrections",
+      "path": "/api/corrections",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/corrections",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-coverage-evidence",
+      "path": "/api/coverage-evidence",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/coverage-evidence?asset=tether",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-detector-interop",
+      "path": "/api/detector-interop",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/detector-interop",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-evidence-bundle",
+      "path": "/api/evidence-bundle",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/evidence-bundle?obligation=article-50&bundle=1",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-evidence-github",
+      "path": "/api/evidence/github",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/evidence/github",
+        "expect_status": [
+          400
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-evidence-pack",
+      "path": "/api/evidence-pack",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/evidence-pack",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-gspc",
+      "path": "/api/gspc",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/gspc",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-interop-bulk",
+      "path": "/api/interop-bulk",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/interop-bulk",
+        "expect_status": [
+          400
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-measurement-fresh-capsule",
+      "path": "/api/measurement/fresh-capsule",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/measurement/fresh-capsule",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-model-lifecycle",
+      "path": "/api/model-lifecycle",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/model-lifecycle",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-receipt-status",
+      "path": "/api/receipt-status",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/receipt-status",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-receipts",
+      "path": "/api/receipts",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/receipts",
+        "expect_status": [
+          400
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-receipts-batch",
+      "path": "/api/receipts/batch",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/receipts/batch?from=2026-01-01T00:00:00Z",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-receipts-latest",
+      "path": "/api/receipts/latest",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/receipts/latest",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-receipts-verify",
+      "path": "/api/receipts/verify",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/receipts/verify",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-regulation",
+      "path": "/api/regulation",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/regulation",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-regulator-findings",
+      "path": "/api/regulator-findings",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/regulator-findings",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-root",
+      "path": "/api/root",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/root",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-rwa-evidence",
+      "path": "/api/rwa/evidence",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/rwa/evidence?asset=RLUSD",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-watchdog-sources",
+      "path": "/api/watchdog-sources",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/watchdog-sources",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-wrapper",
+      "path": "/api/wrapper",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/wrapper?id=usdc.e:arbitrum",
+        "expect_status": [
+          200,
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-wrapper-asset-dai",
+      "path": "/api/wrapper/asset/dai",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/wrapper/asset/dai",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-wrapper-asset-usdc",
+      "path": "/api/wrapper/asset/usdc",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/wrapper/asset/usdc",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-wrapper-asset-usdt",
+      "path": "/api/wrapper/asset/usdt",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/wrapper/asset/usdt",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-wrapper-changes",
+      "path": "/api/wrapper/changes",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/wrapper/changes?id=usdc.e:arbitrum",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-wrapper-index-json",
+      "path": "/api/wrapper/index.json",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free",
+      "probe": {
+        "method": "GET",
+        "request": "/api/wrapper/index.json",
+        "expect_status": [
+          200
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-pop-a2a",
+      "path": "/api/pop/a2a",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/pop/a2a",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-pop-claim-watch",
+      "path": "/api/pop/claim-watch",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/pop/claim-watch",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    },
+    {
+      "id": "api-pop-corrections",
+      "path": "/api/pop/corrections",
+      "method": "GET",
+      "lifecycle": "LIVE",
+      "payment": "free_preview_then_x402",
+      "probe": {
+        "method": "GET",
+        "request": "/api/pop/corrections",
+        "expect_status": [
+          402
+        ],
+        "safe": true
+      }
+    }
+  ]
+}

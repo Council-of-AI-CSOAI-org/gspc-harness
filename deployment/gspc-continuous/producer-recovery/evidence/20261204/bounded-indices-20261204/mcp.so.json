@@ -1,0 +1,131 @@
+{
+  "blocked": 0,
+  "budget_exhausted": true,
+  "ended_at": "2026-12-04T05:43:44Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:31Z",
+      "method": "GET",
+      "n_bytes": 301,
+      "note": "robots.txt",
+      "sha256": "10e3440e0bf63d5dca51218715df5cde22422ad91f1addfe61912d58479ceeee",
+      "status": 200,
+      "url": "https://mcp.so/robots.txt"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:32Z",
+      "method": "GET",
+      "n_bytes": 571160,
+      "note": "mcp.so",
+      "sha256": "5cff5894ce359fad66a7781922dfebb23664ef946f9c6f46cd75b986890ecd40",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=1"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:34Z",
+      "method": "GET",
+      "n_bytes": 579622,
+      "note": "mcp.so",
+      "sha256": "0a8b78c8c96dd94f25ff55550f3279443b0c5c2e1eaa057ff62644c2cebd1ecf",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=2"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:35Z",
+      "method": "GET",
+      "n_bytes": 580553,
+      "note": "mcp.so",
+      "sha256": "69cd9b8849a0ae7c7bdf80b4e941b046596d6e72bea54e0c3f5bcb0108b6b991",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=3"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:36Z",
+      "method": "GET",
+      "n_bytes": 578272,
+      "note": "mcp.so",
+      "sha256": "28726ee3acc0ea74b022de0b6626c4bbe9e512b85f4d668f966a0c4802ef04b1",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=4"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:38Z",
+      "method": "GET",
+      "n_bytes": 581893,
+      "note": "mcp.so",
+      "sha256": "500839ab06ffb587e639ce91d21d52c9caa8d0ca88adf8881b602de985e3af44",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=5"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:40Z",
+      "method": "GET",
+      "n_bytes": 584428,
+      "note": "mcp.so",
+      "sha256": "1e6c05243ea38fb1e1af0e3dcf6ad78b8f5842306f154df71572c1110d32c559",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=6"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:42Z",
+      "method": "GET",
+      "n_bytes": 580486,
+      "note": "mcp.so",
+      "sha256": "59a6c33cbdf67abe1727f8286b2b54b3dee5ba6ed1ab10baa5149fecc51234b9",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=7"
+    },
+    {
+      "error": "RESEARCH_BUDGET_EXHAUSTED",
+      "fetched_at": "2026-12-04T05:43:44Z",
+      "method": "GET",
+      "n_bytes": 0,
+      "note": "mcp.so",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": null,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=8"
+    }
+  ],
+  "id": "mcp.so",
+  "index": {
+    "applies_to_kinds": [
+      "mcp-server"
+    ],
+    "frame": "bounded original sitemap reader",
+    "id": "mcp.so",
+    "listings": [],
+    "n_read": 7000,
+    "name": "mcp.so",
+    "notes": [
+      "https://mcp.so/sitemap.xml?section=servers&page=8: None RESEARCH_BUDGET_EXHAUSTED",
+      "Research transport budget/scope/truncation; no full population claim"
+    ],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "public sitemap answered (HTML directory; no keyless API)",
+      "sha256": "5cff5894ce359fad66a7781922dfebb23664ef946f9c6f46cd75b986890ecd40",
+      "status": 200,
+      "url": "https://mcp.so/sitemap.xml?section=servers&page=1"
+    },
+    "orphan_listings": [],
+    "pages": 8,
+    "positive_control": {
+      "expect": "/servers/firecrawl-firecrawl",
+      "found": false
+    },
+    "read_state": "PARTIAL"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:31Z",
+  "wire_attempts": 8
+}

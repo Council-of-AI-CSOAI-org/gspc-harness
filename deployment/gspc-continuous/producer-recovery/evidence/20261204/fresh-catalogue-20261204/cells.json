@@ -1,0 +1,3052 @@
+[
+  {
+    "fields_checked": [
+      "description.tool_count",
+      "presence",
+      "tools",
+      "url",
+      "version"
+    ],
+    "index": "mcp-registry",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "version",
+            "note": "registry server.version vs live serverInfo.version (the namespace the registry schema declares)",
+            "ours": "1.5.0",
+            "theirs": "1.5.0",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/mcp",
+            "theirs": [
+              "https://councilof.ai/mcp/"
+            ],
+            "verdict": "AGREES"
+          },
+          {
+            "field": "tools",
+            "ours": [
+              "art50_marking_evidence",
+              "axis_affect",
+              "axis_ai-adoption-components",
+              "axis_art5-safeguard",
+              "axis_care",
+              "axis_claim-maintenance",
+              "axis_company-practice",
+              "axis_conformance",
+              "axis_continuity",
+              "axis_cross-reality",
+              "axis_custody-disclosure",
+              "axis_detector-interop",
+              "axis_distribution-integrity",
+              "axis_effect-binding",
+              "axis_governance",
+              "axis_harness-fidelity",
+              "axis_humanoid-deployment",
+              "axis_humanoid-labour-index",
+              "axis_interop-conformance",
+              "axis_interpretability-reproducibility",
+              "axis_jail",
+              "axis_lab-practice",
+              "axis_labour-components",
+              "axis_machinery-conformity",
+              "axis_measurer-integrity",
+              "axis_openness",
+              "axis_provenance",
+              "axis_provenance-controls",
+              "axis_regulator-transparency",
+              "axis_regulatory-framework",
+              "axis_reserve-attestation",
+              "axis_safety",
+              "axis_serving-fidelity",
+              "axis_swarm",
+              "axis_watchdog-ingest",
+              "board_totals",
+              "commission_card",
+              "evidence_bundle",
+              "evidence_bundle_preview",
+              "framework_readiness",
+              "get_axis",
+              "get_card",
+              "get_root",
+              "list_cards",
+              "mcp_trust",
+              "measurement_index",
+              "receipts_batch",
+              "route",
+              "rwa_evidence",
+              "server_evidence",
+              "verify_capsule",
+              "verify_card",
+              "verify_inclusion",
+              "x402_trust"
+            ],
+            "theirs": [
+              "art50_marking_evidence",
+              "axis_affect",
+              "axis_ai-adoption-components",
+              "axis_art5-safeguard",
+              "axis_care",
+              "axis_claim-maintenance",
+              "axis_company-practice",
+              "axis_conformance",
+              "axis_continuity",
+              "axis_cross-reality",
+              "axis_custody-disclosure",
+              "axis_detector-interop",
+              "axis_distribution-integrity",
+              "axis_effect-binding",
+              "axis_governance",
+              "axis_harness-fidelity",
+              "axis_humanoid-deployment",
+              "axis_humanoid-labour-index",
+              "axis_interop-conformance",
+              "axis_interpretability-reproducibility",
+              "axis_jail",
+              "axis_lab-practice",
+              "axis_labour-components",
+              "axis_machinery-conformity",
+              "axis_measurer-integrity",
+              "axis_openness",
+              "axis_provenance",
+              "axis_provenance-controls",
+              "axis_regulator-transparency",
+              "axis_regulatory-framework",
+              "axis_reserve-attestation",
+              "axis_safety",
+              "axis_serving-fidelity",
+              "axis_swarm",
+              "axis_watchdog-ingest",
+              "board_totals",
+              "commission_card",
+              "evidence_bundle",
+              "evidence_bundle_preview",
+              "framework_readiness",
+              "get_axis",
+              "get_card",
+              "get_root",
+              "list_cards",
+              "mcp_trust",
+              "measurement_index",
+              "receipts_batch",
+              "route",
+              "rwa_evidence",
+              "server_evidence",
+              "verify_capsule",
+              "verify_card",
+              "verify_inclusion",
+              "x402_trust"
+            ],
+            "verdict": "AGREES"
+          },
+          {
+            "field": "description.tool_count",
+            "note": "a total 'N tools' claim in the listing text vs tools/list",
+            "ours": 54,
+            "theirs": 54,
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "ai.councilof/gspc",
+        "text_diffs": []
+      },
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "version",
+            "note": "registry server.version vs live serverInfo.version (the namespace the registry schema declares)",
+            "ours": "1.5.0",
+            "theirs": "1.4.4",
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/mcp",
+            "theirs": [
+              "https://councilof.ai/mcp"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "io.github.CSOAI-ORG/gspc",
+        "text_diffs": []
+      }
+    ],
+    "offering": "mcp:councilof.ai/mcp",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "presence",
+      "version"
+    ],
+    "index": "mcp-registry",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "version",
+            "note": "listed package version vs pypi latest",
+            "ours": "0.1.4",
+            "theirs": "0.1.3",
+            "verdict": "DIFFERS"
+          }
+        ],
+        "key": "io.github.CSOAI-ORG/council-signal-mcp",
+        "text_diffs": []
+      }
+    ],
+    "offering": "pypi:council-signal-mcp",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "presence",
+      "version"
+    ],
+    "index": "mcp-registry",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "version",
+            "note": "listed package version vs pypi latest",
+            "ours": "1.0.2",
+            "theirs": "1.0.1",
+            "verdict": "DIFFERS"
+          }
+        ],
+        "key": "io.github.CSOAI-ORG/councilof_mcp",
+        "text_diffs": []
+      }
+    ],
+    "offering": "pypi:councilof-mcp",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "presence",
+      "version"
+    ],
+    "index": "mcp-registry",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "version",
+            "note": "listed package version vs npm latest",
+            "ours": "0.2.9",
+            "theirs": "0.2.2",
+            "verdict": "DIFFERS"
+          }
+        ],
+        "key": "io.github.CSOAI-ORG/gspc",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Stdio MCP server for Council of AI's GSPC board and signed measurement evidence. Fifty-four tools: forty-nine free readers and five x402-metered evidence tools. Measurement only, never certification. Zero runtime dependencies.",
+            "theirs": "Independent AI-governance measurement MCP. Free reads + x402 evidence. Measurement not cert."
+          }
+        ]
+      }
+    ],
+    "offering": "npm:csoai-gspc-mcp",
+    "state": "INCONSISTENT"
+  },
+  {
+    "index": "mcp-registry",
+    "offering": "npm:csoai-governance-mcp",
+    "reason": "every latest entry named ai.councilof/* or io.github.CSOAI-ORG/*, each namespace searched and paged by cursor to its end",
+    "state": "NOT_LISTED"
+  },
+  {
+    "fields_checked": [
+      "presence",
+      "tools"
+    ],
+    "index": "smithery",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "tools",
+            "note": "missing from listing ['axis_affect', 'axis_ai-adoption-components', 'axis_art5-safeguard', 'axis_care', 'axis_claim-maintenance', 'axis_company-practice', 'axis_conformance', 'axis_continuity', 'axis_cross-reality', 'axis_custody-disclosure', 'axis_detector-interop', 'axis_distribution-integrity', 'axis_effect-binding', 'axis_governance', 'axis_harness-fidelity', 'axis_humanoid-deployment', 'axis_humanoid-labour-index', 'axis_interop-conformance', 'axis_interpretability-reproducibility', 'axis_jail', 'axis_lab-practice', 'axis_labour-components', 'axis_machinery-conformity', 'axis_measurer-integrity', 'axis_openness', 'axis_provenance', 'axis_provenance-controls', 'axis_regulator-transparency', 'axis_regulatory-framework', 'axis_reserve-attestation', 'axis_safety', 'axis_serving-fidelity', 'axis_swarm', 'axis_watchdog-ingest', 'framework_readiness']; listed but not served []",
+            "ours": [
+              "art50_marking_evidence",
+              "axis_affect",
+              "axis_ai-adoption-components",
+              "axis_art5-safeguard",
+              "axis_care",
+              "axis_claim-maintenance",
+              "axis_company-practice",
+              "axis_conformance",
+              "axis_continuity",
+              "axis_cross-reality",
+              "axis_custody-disclosure",
+              "axis_detector-interop",
+              "axis_distribution-integrity",
+              "axis_effect-binding",
+              "axis_governance",
+              "axis_harness-fidelity",
+              "axis_humanoid-deployment",
+              "axis_humanoid-labour-index",
+              "axis_interop-conformance",
+              "axis_interpretability-reproducibility",
+              "axis_jail",
+              "axis_lab-practice",
+              "axis_labour-components",
+              "axis_machinery-conformity",
+              "axis_measurer-integrity",
+              "axis_openness",
+              "axis_provenance",
+              "axis_provenance-controls",
+              "axis_regulator-transparency",
+              "axis_regulatory-framework",
+              "axis_reserve-attestation",
+              "axis_safety",
+              "axis_serving-fidelity",
+              "axis_swarm",
+              "axis_watchdog-ingest",
+              "board_totals",
+              "commission_card",
+              "evidence_bundle",
+              "evidence_bundle_preview",
+              "framework_readiness",
+              "get_axis",
+              "get_card",
+              "get_root",
+              "list_cards",
+              "mcp_trust",
+              "measurement_index",
+              "receipts_batch",
+              "route",
+              "rwa_evidence",
+              "server_evidence",
+              "verify_capsule",
+              "verify_card",
+              "verify_inclusion",
+              "x402_trust"
+            ],
+            "theirs": [
+              "art50_marking_evidence",
+              "board_totals",
+              "commission_card",
+              "evidence_bundle",
+              "evidence_bundle_preview",
+              "get_axis",
+              "get_card",
+              "get_root",
+              "list_cards",
+              "mcp_trust",
+              "measurement_index",
+              "receipts_batch",
+              "route",
+              "rwa_evidence",
+              "server_evidence",
+              "verify_capsule",
+              "verify_card",
+              "verify_inclusion",
+              "x402_trust"
+            ],
+            "verdict": "DIFFERS"
+          }
+        ],
+        "key": "csoai/gspc-mcp",
+        "text_diffs": []
+      }
+    ],
+    "offering": "mcp:councilof.ai/mcp",
+    "state": "INCONSISTENT"
+  },
+  {
+    "index": "smithery",
+    "offering": "pypi:council-signal-mcp",
+    "reason": "namespace:csoai and namespace:csgaglobal, every page to totalPages; each server read in detail",
+    "state": "NOT_LISTED"
+  },
+  {
+    "index": "smithery",
+    "offering": "pypi:councilof-mcp",
+    "reason": "namespace:csoai and namespace:csgaglobal, every page to totalPages; each server read in detail",
+    "state": "NOT_LISTED"
+  },
+  {
+    "index": "smithery",
+    "offering": "npm:csoai-gspc-mcp",
+    "reason": "namespace:csoai and namespace:csgaglobal, every page to totalPages; each server read in detail",
+    "state": "NOT_LISTED"
+  },
+  {
+    "index": "smithery",
+    "offering": "npm:csoai-governance-mcp",
+    "reason": "namespace:csoai and namespace:csgaglobal, every page to totalPages; each server read in detail",
+    "state": "NOT_LISTED"
+  },
+  {
+    "index": "glama",
+    "offering": "mcp:councilof.ai/mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "glama",
+    "offering": "pypi:council-signal-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "glama",
+    "offering": "pypi:councilof-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "glama",
+    "offering": "npm:csoai-gspc-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "glama",
+    "offering": "npm:csoai-governance-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "pulsemcp",
+    "offering": "mcp:councilof.ai/mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "pulsemcp",
+    "offering": "pypi:council-signal-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "pulsemcp",
+    "offering": "pypi:councilof-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "pulsemcp",
+    "offering": "npm:csoai-gspc-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "pulsemcp",
+    "offering": "npm:csoai-governance-mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcp.so",
+    "offering": "mcp:councilof.ai/mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcp.so",
+    "offering": "pypi:council-signal-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcp.so",
+    "offering": "pypi:councilof-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcp.so",
+    "offering": "npm:csoai-gspc-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcp.so",
+    "offering": "npm:csoai-governance-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcpizy",
+    "offering": "mcp:councilof.ai/mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcpizy",
+    "offering": "pypi:council-signal-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcpizy",
+    "offering": "pypi:councilof-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcpizy",
+    "offering": "npm:csoai-gspc-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "mcpizy",
+    "offering": "npm:csoai-governance-mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:manifest",
+    "reason": "read_state PARTIAL: cannot establish that no stale listing exists",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/coverage-evidence?asset=tether",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/free-door",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/discover/chainlink",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo-ousg",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/signed-data-feed?feed=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/proof?bundle=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/rwa/evidence?asset=RLUSD",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper?id=usdc.e:arbitrum",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdc",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdt",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/dai",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/feeds/provider-diff?history=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/measurement/fresh-capsule",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/stablecoins",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/swift",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/xrpl",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/x402-bazaar",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/mcp-registry",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/a2a",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/ots-proofs",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/layer0",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/corrections",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/claim-watch",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "cdp-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:manifest",
+    "reason": "read_state PARTIAL: cannot establish that no stale listing exists",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/coverage-evidence?asset=tether",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/free-door",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/discover/chainlink",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo-ousg",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/signed-data-feed?feed=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/proof?bundle=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/rwa/evidence?asset=RLUSD",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper?id=usdc.e:arbitrum",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdc",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdt",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/dai",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/feeds/provider-diff?history=1",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/measurement/fresh-capsule",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/stablecoins",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/swift",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/xrpl",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/x402-bazaar",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/mcp-registry",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/a2a",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/ots-proofs",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/layer0",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/corrections",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/pop/claim-watch",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "payai-bazaar",
+    "offering": "x402:door:https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "fields": [
+      {
+        "field": "stale_listings",
+        "note": "our listings in this index whose URL the manifest does not declare",
+        "ours": [],
+        "theirs": [
+          "0005f41e-4b2d-40e1-a02a-9da1bf4b6a4c"
+        ],
+        "verdict": "DIFFERS"
+      }
+    ],
+    "index": "402index",
+    "offering": "x402:manifest",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/coverage-evidence?asset=tether",
+            "theirs": "https://councilof.ai/api/coverage-evidence?asset=tether",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "dd0c50b0-d343-4824-8600-9c9fc4a8d31b",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/coverage-evidence?asset=tether",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/free-door",
+            "theirs": "https://councilof.ai/api/free-door",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "9133cd51-f69c-4b68-84f8-0c0bf4c313f7",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Live board totals and the signed public root, free: the axis totals and Merkle root, served through a real x402 settle. It reads nothing new: the totals are the board's own and the root is the published one. States: each axis MEASURED or UN...",
+            "theirs": "Council of AI free discovery door (amount 0). Verify stays free at https://councilof.ai/gspc-verify. Metered attestation only — never a grade, rank, or certificate. Board: GET https://councilof.ai/api/gspc."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/free-door",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/discover/chainlink",
+            "theirs": "https://councilof.ai/api/discover/chainlink",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "521a6792-f3fc-4633-9fb6-6b9a92df9c38",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Subject discovery links for Chainlink / LINK: identity, evidence routes, board and verify links. States: DISCOVERY_ONLY; the door reads nothing new and mints no measurement, and settling its zero-amount challenge charges nothing. Verificati...",
+            "theirs": "Council of AI measurement evidence at /api/discover/chainlink. Terms in https://councilof.ai/.well-known/x402.json. Verification is free."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/discover/chainlink",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/discover/ondo",
+            "theirs": "https://councilof.ai/api/discover/ondo",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "84c4c99f-3923-4d84-a465-8fd803201c2f",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Subject discovery links for Ondo Finance / ONDO: identity, evidence routes, board and verify links. States: DISCOVERY_ONLY; the door reads nothing new and mints no measurement, and settling its zero-amount challenge charges nothing. Verific...",
+            "theirs": "Council of AI measurement evidence at /api/discover/ondo. Terms in https://councilof.ai/.well-known/x402.json. Verification is free."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/discover/ondo-ousg",
+            "theirs": "https://councilof.ai/api/discover/ondo-ousg",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "321e6774-2864-4e37-9569-456d537d0ef7",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Subject discovery links for Ondo Finance OUSG on XRPL: identity, evidence routes, board and verify links. States: DISCOVERY_ONLY; the door reads nothing new and mints no measurement, and settling its zero-amount challenge charges nothing. V...",
+            "theirs": "Council of AI measurement evidence at /api/discover/ondo-ousg. Terms in https://councilof.ai/.well-known/x402.json. Verification is free."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo-ousg",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "note": "listed URL differs from the manifest URL in its query string",
+            "ours": "https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+            "theirs": "https://councilof.ai/api/request-attestation",
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "20000"
+            ],
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "a87b1bf2-6af4-4e6f-bf32-2e363801bdab",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "One named subject gets a card-v0 commission receipt, content-addressed, signed by did:web:csoai.org#board-attestation-1. Without that key: sig_ed25519:null, unsigned_reason. Check csoai.signer before paying. Paid reserve: up to 24 card-v1 r...",
+            "theirs": "Pay-per-call card-v0 commission receipt for one named subject. SHA-256-addressed; Ed25519-signed when the signer is available, otherwise sig_ed25519 is null with an unsigned_reason. It may reference up to 24 dated existing card-v1 records. ..."
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "note": "listed URL differs from the manifest URL in its query string",
+            "ours": "https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+            "theirs": "https://councilof.ai/api/request-attestation?subject=demo&axis=governance",
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "229312ab-be89-4203-b68c-2b0c8f9391e8",
+        "text_diffs": []
+      },
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+            "theirs": "https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "83d8c070-6171-4171-a3b0-ae2163cebfd0",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "note": "listed URL differs from the manifest URL in its query string",
+            "ours": "https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+            "theirs": "https://councilof.ai/api/evidence-bundle",
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "db7177e9-7931-4d63-832e-6f0d54e8d540",
+        "text_diffs": []
+      },
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+            "theirs": "https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "1205263a-43d0-431f-b861-66bc2292b575",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/signed-data-feed?feed=1",
+            "theirs": "https://councilof.ai/api/signed-data-feed?feed=1",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "8a0b1923-5cd6-4335-ab46-084261a18606",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/signed-data-feed?feed=1",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/proof?bundle=1",
+            "theirs": "https://councilof.ai/api/proof?bundle=1",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "37594c23-d5c7-4c79-a289-f087af06a7af",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/proof?bundle=1",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/rwa/evidence?asset=RLUSD",
+            "theirs": "https://councilof.ai/api/rwa/evidence?asset=RLUSD",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "511c5841-1005-423b-bd81-317bd0319d3e",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "RWA asset evidence: one signed card of one XRPL issued asset's on-ledger state, read live per request. Reads the AccountRoot flags, Domain, the two-way xrp-ledger.toml check and the gateway obligation, each raw fetch hashed. States: PROBED,...",
+            "theirs": "RWA asset evidence: one signed card of one XRPL issued asset's on-ledger state, read live per request. Reads the AccountRoot flags, Domain, the two-way xrp-ledger.toml check and the gateway obligation, each raw fetch hashed. States: PROBED,..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/rwa/evidence?asset=RLUSD",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/wrapper?id=usdc.e:arbitrum",
+            "theirs": "https://councilof.ai/api/wrapper?id=usdc.e:arbitrum",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "48c5d974-e29e-4a08-b08c-b18ca5309a37",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/wrapper?id=usdc.e:arbitrum",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum",
+            "theirs": "https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "fc9f48dc-a981-4bb5-ac79-530c0a2df16f",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/wrapper/asset/usdc",
+            "theirs": "https://councilof.ai/api/wrapper/asset/usdc",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "54105b31-f9b3-4183-94e4-5c7bf177864f",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Wrapped-asset parity evidence for USDC: every roster pair of that asset, read live in one request. One signed card per pair: wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed....",
+            "theirs": "Wrapped-asset parity evidence for USDC: every roster pair of that asset read live in one request, one signed card per pair (wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed)...."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdc",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/wrapper/asset/usdt",
+            "theirs": "https://councilof.ai/api/wrapper/asset/usdt",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "91f75899-5474-4fbe-aa82-56b71d9ae023",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Wrapped-asset parity evidence for USDT: every roster pair of that asset, read live in one request. One signed card per pair: wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed....",
+            "theirs": "Wrapped-asset parity evidence for USDT: every roster pair of that asset read live in one request, one signed card per pair (wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed)...."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdt",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/wrapper/asset/dai",
+            "theirs": "https://councilof.ai/api/wrapper/asset/dai",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "40047877-8e65-4757-87be-78ae999d2571",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Wrapped-asset parity evidence for DAI: every roster pair of that asset, read live in one request. One signed card per pair: wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed. ...",
+            "theirs": "Wrapped-asset parity evidence for DAI: every roster pair of that asset read live in one request, one signed card per pair (wrapped supply, escrow balance where an escrow exists, finalized blocks whose hash a second RPC operator confirmed). ..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/dai",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+            "theirs": "https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "a4864ccc-5d7e-4db1-839a-4fd3faa8bc86",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Art. 50 marking evidence: one evidence pack for one generative output at a named URL, measured from its bytes. The response explicitly reports its signature state. Detects C2PA and IPTC metadata only (C2PA manifest, assertion hashes, hard b...",
+            "theirs": "Art. 50 marking evidence: one signed pack for one generative output at a named URL, measured from its bytes. Detects C2PA and IPTC metadata only (C2PA manifest, assertion hashes, hard binding, claim signature; IPTC digitalSourceType); no wa..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/feeds/provider-diff?history=1",
+            "theirs": "https://councilof.ai/api/feeds/provider-diff?history=1",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "d1e944ac-ce39-4fd6-a794-2181fab89526",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/feeds/provider-diff?history=1",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "price",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "note": "listed URL differs from the manifest URL in its query string",
+            "ours": "https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+            "theirs": "https://councilof.ai/api/receipts/batch",
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          }
+        ],
+        "key": "c6129c73-cfe0-414e-9536-183850a59e43",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Historical measurement-card batch from published roots for a requested time window, capped at 200 leaves. Each signed card-v0 leaf comes with its inclusion path and the root that carried it. States: the leaves found in the window, or an emp...",
+            "theirs": "Batch retrieval of signed AI measurement receipts. Council of AI independent measurement body - 23 behaviour axes, signed credentials, offline-verifiable."
+          }
+        ]
+      },
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+            "theirs": "https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "price",
+            "note": "USDC atomic units",
+            "ours": "20000",
+            "theirs": [
+              "10000"
+            ],
+            "verdict": "DIFFERS"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "fab34d13-9f34-43a7-8c73-498cfcaa03ec",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+    "state": "INCONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/measurement/fresh-capsule",
+            "theirs": "https://councilof.ai/api/measurement/fresh-capsule",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "8fbfd4b8-df0c-4a9c-bbe3-fbab33d03f45",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Fresh measurement capsule: re-measures one declared-vs-observed claim about one MCP endpoint, live. Compares the endpoint's own discovery documents with its initialize and tools/list answers for TOOLS, VERSION or PROTOCOL, each read hashed;...",
+            "theirs": "Fresh measurement capsule: re-measures one declared-vs-observed claim (TOOLS, VERSION or PROTOCOL) about one MCP endpoint, live, at the discovery boundary only — the endpoint's own discovery documents vs its initialize + tools/list answer. ..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/measurement/fresh-capsule",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/stablecoins",
+            "theirs": "https://councilof.ai/api/pop/stablecoins",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "1d55261a-a79c-4ef1-8a95-a1318ece2a4a",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Stablecoin universe slice: every asset the frozen discovery index catalogues, read from the published artifact. Carries each reader's per-chain deployment reads and every unmeasured asset's own reason. Assets, never supply; a read, not a re...",
+            "theirs": "Stablecoin universe slice — every asset the frozen discovery index catalogues, with each reader's per-chain deployment reads and every unmeasured asset's own reason. Assets, never supply; a read, not a reserve attestation."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/stablecoins",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/swift",
+            "theirs": "https://councilof.ai/api/pop/swift",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "36031226-8775-4639-ba72-c2870bc42172",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "SWIFT-linked bank census slice: every bank named in a dated public notice about the Swift digital-asset MVP. Each row keeps its notice's own wording (LIVE, COMMITTED, DISCOVERED) and a hashed press URL; mixed identity by design, never a cli...",
+            "theirs": "SWIFT-linked bank census slice — every bank named in a dated public notice about the Swift digital-asset MVP, in its notice's own state (LIVE, COMMITTED, DISCOVERED). Mixed identity by design; never a client list."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/swift",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/xrpl",
+            "theirs": "https://councilof.ai/api/pop/xrpl",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "181ff835-c0e1-4187-91f0-e0b714a2b486",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "XRPL issued-asset slice: the assets whose signed xrpl.asset.state card sits on the current public root. Read from the live reader, with the issuer registry artifact beside it and never merged. States: INDEXED, UNCHECKABLE or UNMEASURED (a r...",
+            "theirs": "XRPL issued-asset slice — the assets whose signed xrpl.asset.state card sits on the current public root, from the live reader, with the issuer registry artifact beside it. A read, not a rating."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/xrpl",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/x402-bazaar",
+            "theirs": "https://councilof.ai/api/pop/x402-bazaar",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "204b90d1-30ef-425e-888c-51adbd391584",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "x402 Bazaar listings slice: the payable resources the two public discovery indexes catalogue, from the census artifact. Counted within each frame, with the overlap published, plus the estate's own door census. Appearing in an index is not d...",
+            "theirs": "x402 Bazaar listings slice — the payable resources the two public discovery indexes catalogue, counted within each frame with the overlap published, plus the estate's own door census. Appearing in an index is not delivery."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/x402-bazaar",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/mcp-registry",
+            "theirs": "https://councilof.ai/api/pop/mcp-registry",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "12df1f47-f956-41b9-8c61-8d5db7e1bc69",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "MCP registry listings slice: every server name the estate publishes in the official registry, from the census artifact. Each is classified on its latest version, beside the registry's full-walk census and the effect-binding server probe's c...",
+            "theirs": "MCP registry listings slice — every server name the estate publishes in the official registry, classified on its latest version, with the registry's full-walk census and the effect-binding server probe's counts. Distribution, not adoption."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/mcp-registry",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/a2a",
+            "theirs": "https://councilof.ai/api/pop/a2a",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "a3438fe7-47d8-4c3a-9f19-7b859b65c7ba",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "A2A registry population slice: the agents enumerable without a credential from the public A2A registry frame. Counted within that frame, with the estate's own directory-listing state beside it; a frame count, not a global count. States: IND...",
+            "theirs": "A2A agents enumerable without a credential from the public registry frame, with their directory-listing state. A frame count, not a global count or trust score. Inspect the live x402 challenge for current terms."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/a2a",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/ots-proofs",
+            "theirs": "https://councilof.ai/api/pop/ots-proofs",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "aa28fdf5-a59d-434f-bbae-604fe73c2500",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "OpenTimestamps proof manifest slice: every published .ots proof of an estate artifact, each state read from its bytes. Rows are Bitcoin-attested, calendar-pending or subject absent; a pending proof is not anchored. States: MEASURED when the...",
+            "theirs": "OpenTimestamps proof manifest slice — every published .ots proof of an estate artifact with the state its bytes were read into (Bitcoin-attested, calendar-pending, subject absent). A pending proof is not anchored."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/ots-proofs",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/layer0",
+            "theirs": "https://councilof.ai/api/pop/layer0",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "053a6949-20a8-478b-9b17-dfbedbe78a61",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Layer-0 ceremony slice: every rail and probe of the estate's own machine surface at the ceremony's as_of. Carries the HTTP status each returned and the ceremony artifact's .ots state; self-attestation, dated. States: INDEXED, UNCHECKABLE or...",
+            "theirs": "Layer-0 ceremony slice — every rail and probe of the estate's own machine surface at the ceremony's as_of with the HTTP status returned, and the ceremony artifact's .ots state. Self-attestation, dated."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/layer0",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/corrections",
+            "theirs": "https://councilof.ai/api/pop/corrections",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "f83394c6-bc2c-4b83-8d6c-df17eaaeb232",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Corrections ledger slice: the same entries as free /api/corrections, packaged with per-entry digests. Each entry states what was wrong, how it was caught, the fix and the date; /api/corrections stays free. States: INDEXED, UNCHECKABLE or UN...",
+            "theirs": "Corrections ledger slice, full history — every published correction (what was wrong, how it was caught, the fix, dated) with a per-entry content digest. The free /api/corrections stays free; this meters the assembled slice."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/corrections",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/pop/claim-watch",
+            "theirs": "https://councilof.ai/api/pop/claim-watch",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "28fa9bed-fac6-4aa2-9a96-97f0d61fa3f7",
+        "text_diffs": []
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/pop/claim-watch",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp",
+            "theirs": "https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "c8a6a85f-f4a2-4b76-9cb2-9a1d183b663b",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "MCP discovery probe receipt: one live, read-only discovery of a public https MCP endpoint, signed. Runs server/discover, else initialize and tools/list, and never calls a tool: protocol version requested and negotiated, tool count, tool-nam...",
+            "theirs": "MCP discovery probe receipt — one live read-only discovery of a public https MCP endpoint (server/discover, else initialize + tools/list; no tool is ever called): state, requested vs negotiated protocol version, tool count and tool-names sh..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door",
+            "theirs": "https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "d0039707-2808-4643-8a96-b6a4b7a917d1",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "x402 challenge conformance receipt: one live GET of a public x402 resource, checked and signed. The rule is the daily census's: HTTP 402, a PAYMENT-REQUIRED header, x402Version 2 and extensions.bazaar in the body. States: CONFORMANT, NOT_CO...",
+            "theirs": "x402 challenge conformance receipt — one live GET of a public x402 resource scored by the daily census rule (HTTP 402, PAYMENT-REQUIRED header, x402Version 2 and extensions.bazaar in the body), Ed25519-signed. A non-conformant result is del..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door",
+    "state": "CONSISTENT"
+  },
+  {
+    "fields_checked": [
+      "network",
+      "presence",
+      "protocol",
+      "url"
+    ],
+    "index": "402index",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum",
+            "theirs": "https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "x402",
+            "theirs": "x402",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "network",
+            "ours": "eip155:8453",
+            "theirs": [
+              "eip155:8453"
+            ],
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "6b6cf731-723f-4e01-b46a-35e602181eba",
+        "text_diffs": [
+          {
+            "field": "description",
+            "ours": "Token supply read receipt: one fresh totalSupply() read of an issuer-listed EVM deployment, signed. The address is parsed from the issuer's own page on the request (USDC). States: STATE_PROOF_VERIFIED on Ethereum (EIP-1186 proof checked aga...",
+            "theirs": "Token supply read receipt — one fresh totalSupply() read of an issuer-listed EVM deployment (USDC, address parsed from the issuer page on the request); on Ethereum the EIP-1186 storage proof is checked against the block stateRoot, elsewhere..."
+          }
+        ]
+      }
+    ],
+    "offering": "x402:door:https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum",
+    "state": "CONSISTENT"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:manifest",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/coverage-evidence?asset=tether",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/free-door",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/discover/chainlink",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/discover/ondo-ousg",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/request-attestation?subject=model-or-subject-id",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/evidence-bundle?obligation=article-50&bundle=1",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/signed-data-feed?feed=1",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/proof?bundle=1",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/rwa/evidence?asset=RLUSD",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/wrapper?id=usdc.e:arbitrum",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/changes?id=usdc.e:arbitrum",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdc",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/usdt",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/wrapper/asset/dai",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/feeds/provider-diff?history=1",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/receipts/batch?from=2026-01-01T00:00:00Z",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/measurement/fresh-capsule",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/stablecoins",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/swift",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/xrpl",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/x402-bazaar",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/mcp-registry",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/a2a",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/ots-proofs",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/layer0",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/corrections",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/pop/claim-watch",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/ras/mcp-probe?url=https://councilof.ai/mcp",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/ras/x402-check?url=https://councilof.ai/api/free-door",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402scan",
+    "offering": "x402:door:https://councilof.ai/api/ras/supply?asset=USDC&ledger=ethereum",
+    "reason": "index is AUTH_REQUIRED",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "x402-ecosystem",
+    "offering": "x402:manifest",
+    "reason": "index is UNREACHABLE",
+    "state": "UNCHECKABLE"
+  },
+  {
+    "index": "agentindex",
+    "offering": "a2a:councilof.ai",
+    "reason": "per-site page /site/<host> for each of our hosts; positive control /site/airbnb.com must be 200 and a nonsense host must be 404, else the presence probe proves nothing",
+    "state": "NOT_LISTED"
+  },
+  {
+    "index": "agentindex",
+    "offering": "a2a:csoai.org",
+    "reason": "per-site page /site/<host> for each of our hosts; positive control /site/airbnb.com must be 200 and a nonsense host must be 404, else the presence probe proves nothing",
+    "state": "NOT_LISTED"
+  },
+  {
+    "fields_checked": [
+      "presence",
+      "protocol",
+      "tools",
+      "url",
+      "version"
+    ],
+    "index": "a2aregistry",
+    "listings": [
+      {
+        "fields": [
+          {
+            "field": "presence",
+            "ours": true,
+            "theirs": true,
+            "verdict": "AGREES"
+          },
+          {
+            "field": "version",
+            "ours": "1.6.0",
+            "theirs": "1.6.0",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "url",
+            "ours": "https://councilof.ai/api/a2a",
+            "theirs": "https://councilof.ai/api/a2a",
+            "verdict": "AGREES"
+          },
+          {
+            "field": "tools",
+            "note": "A2A skills ids",
+            "ours": [
+              "article50-detect",
+              "axis-specialist",
+              "benchmark-quality-register",
+              "card-status-link",
+              "east-west-crosswalk",
+              "estate-index",
+              "eu-ai-act-screen",
+              "evidence-bundle",
+              "evidence-delivery",
+              "framework-readiness",
+              "gspc-board",
+              "gspc-route",
+              "measurement-capsules",
+              "server-evidence",
+              "x402-discovery"
+            ],
+            "theirs": [
+              "article50-detect",
+              "axis-specialist",
+              "benchmark-quality-register",
+              "card-status-link",
+              "east-west-crosswalk",
+              "estate-index",
+              "eu-ai-act-screen",
+              "evidence-bundle",
+              "evidence-delivery",
+              "framework-readiness",
+              "gspc-board",
+              "gspc-route",
+              "measurement-capsules",
+              "server-evidence",
+              "x402-discovery"
+            ],
+            "verdict": "AGREES"
+          },
+          {
+            "field": "protocol",
+            "ours": "1.0",
+            "theirs": "1.0",
+            "verdict": "AGREES"
+          }
+        ],
+        "key": "https://councilof.ai/api/a2a",
+        "text_diffs": []
+      }
+    ],
+    "offering": "a2a:councilof.ai",
+    "state": "CONSISTENT"
+  },
+  {
+    "index": "a2aregistry",
+    "offering": "a2a:csoai.org",
+    "reason": "read_state PARTIAL: absence cannot be established",
+    "state": "UNCHECKABLE"
+  }
+]

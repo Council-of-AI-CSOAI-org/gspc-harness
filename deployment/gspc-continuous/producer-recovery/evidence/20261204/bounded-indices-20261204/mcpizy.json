@@ -1,0 +1,79 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:34Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:31Z",
+      "method": "GET",
+      "n_bytes": 1189,
+      "note": "robots.txt",
+      "sha256": "eef6bca0f65d7bbf8739edaafb6c2ab697b1d8836f0f746a615dc069f6c18a74",
+      "status": 200,
+      "url": "https://mcpizy.com/robots.txt"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:32Z",
+      "method": "GET",
+      "n_bytes": 94446,
+      "note": "mcpizy",
+      "sha256": "a0a3066c25d73d76aae737f749d694435ddb22d557f05456c291a9c8b510c2b8",
+      "status": 200,
+      "url": "https://mcpizy.com/sitemap.xml"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:33Z",
+      "method": "GET",
+      "n_bytes": 86265,
+      "note": "mcpizy listing",
+      "sha256": "7a625ddc70ba567a844787b90a722ff0a05bf0a31ab016a109668f546b7681eb",
+      "status": 200,
+      "url": "https://mcpizy.com/directory/councilof-ai"
+    }
+  ],
+  "id": "mcpizy",
+  "index": {
+    "applies_to_kinds": [
+      "mcp-server"
+    ],
+    "frame": "bounded original sitemap reader",
+    "id": "mcpizy",
+    "listings": [],
+    "n_read": 734,
+    "name": "MCPizy",
+    "notes": [],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "public sitemap answered (HTML directory; no keyless API)",
+      "sha256": "a0a3066c25d73d76aae737f749d694435ddb22d557f05456c291a9c8b510c2b8",
+      "status": 200,
+      "url": "https://mcpizy.com/sitemap.xml"
+    },
+    "orphan_listings": [
+      {
+        "fields": {
+          "description": "Install councilof ai MCP server in 1 click. Public 22-axis AI governance measurement with signed evidence cards, independently verifiable roots, MCP and A2...",
+          "http_status": 200,
+          "name": "councilof ai MCP server — install in VS Code, Cursor, Claude",
+          "url": "https://mcpizy.com/directory/councilof-ai"
+        },
+        "key": "https://mcpizy.com/directory/councilof-ai",
+        "maps_to": []
+      }
+    ],
+    "pages": 1,
+    "positive_control": {
+      "expect": "/directory/fetch",
+      "found": false
+    },
+    "read_state": "PARTIAL"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:31Z",
+  "wire_attempts": 3
+}

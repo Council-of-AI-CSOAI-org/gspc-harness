@@ -4,6 +4,7 @@ import {operations,ageState} from './ops-model.mjs';
 import {verifyReportSet,canonicalReport,reportHash,reportMarkdown} from './reports.mjs';
 import {verifyMemory,memoryMarkdown} from './memory.mjs';
 import {verifyReview,reviewMarkdown} from './review.mjs';
+import {workPackets} from './work-packets.mjs';
 const headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff','Referrer-Policy':'no-referrer'};
 const json=(body,status=200)=>new Response(JSON.stringify(body,null,2),{status,headers:{...headers,'Content-Type':'application/json; charset=utf-8'}});
 export default {
@@ -51,7 +52,7 @@ export default {
     return json({...memory,heartbeat,receipt_sha256:row.body_sha256,receipt_url:'/api/receipt/'+row.slot,prior_receipt_url:prior?'/api/receipt/'+prior.slot:null},status);
    }catch{return json({error:'MEMORY_VERIFICATION_FAILED'},503)}
   }
-  const reviewPath=/^\/api\/review\/(latest|[1-9][0-9]{0,12})(\/report\.md)?$/.exec(path);
+  const reviewPath=/^\/api\/review\/(latest|[1-9][0-9]{0,12})(\/report\.md|\/work)?$/.exec(path);
   if(reviewPath){
    const row=reviewPath[1]==='latest'?await env.DB.prepare('SELECT * FROM observations ORDER BY slot DESC LIMIT 1').first():await env.DB.prepare('SELECT * FROM observations WHERE slot=?').bind(Number(reviewPath[1])).first();
    if(!row)return json({error:'OBSERVATION_NOT_FOUND'},404);
@@ -62,6 +63,7 @@ export default {
    if(prev&&(!verifyStoredRow(prev)||prev.body_sha256!==row.predecessor_sha256)||!prev&&row.predecessor_sha256!==null)return json({error:'PREDECESSOR_UNVERIFIED'},503);
    try{
     const ledger=verifyReview(o,prev?JSON.parse(prev.body):null),heartbeat=ageState(o.observed_at),status=heartbeat.state==='OBSERVATION_AVAILABLE'||reviewPath[1]!=='latest'?200:503;
+    if(reviewPath[2]==='/work')return json({work:workPackets(o,ledger),heartbeat,receipt_sha256:row.body_sha256},status);
     if(reviewPath[2])return new Response(reviewMarkdown(ledger,row.body_sha256,heartbeat),{status,headers:{...headers,'Content-Type':'text/plain; charset=utf-8'}});
     return json({ledger,heartbeat,receipt_sha256:row.body_sha256,receipt_url:'/api/receipt/'+row.slot},status);
    }catch{return json({error:'REVIEW_LEDGER_VERIFICATION_FAILED'},503)}
