@@ -1,0 +1,50 @@
+[
+  {
+    "mask": 0,
+    "sha256": "a3312bd37c90c21d489456d319ef4f010916a140897624e8a2bddb08c07981ca",
+    "held_capsules": 0,
+    "unaffected_capsules": 3
+  },
+  {
+    "mask": 1,
+    "sha256": "49ed2adf971de0c412e81e60a9f636742b93af1955e12b8f7bb62a6a924bbffb",
+    "held_capsules": 1,
+    "unaffected_capsules": 2
+  },
+  {
+    "mask": 2,
+    "sha256": "dea9cb416eaf04ddd85dc86e4c96d97bc74cfd481cd2b5735f2f2bef4306818b",
+    "held_capsules": 1,
+    "unaffected_capsules": 2
+  },
+  {
+    "mask": 3,
+    "sha256": "82cd1251d7d95117f178ff12ea6b552cd8439256d20cf0b5dbefcf12edd03585",
+    "held_capsules": 2,
+    "unaffected_capsules": 1
+  },
+  {
+    "mask": 4,
+    "sha256": "d710b90a0195a07f9523357b2b9589d64a7f8b740e85a2d0be6b08aa2349e918",
+    "held_capsules": 1,
+    "unaffected_capsules": 2
+  },
+  {
+    "mask": 5,
+    "sha256": "6d317c83a9709c3b33f322b3b2eb4ab135471d688ecc6678a7870b850fc3738a",
+    "held_capsules": 2,
+    "unaffected_capsules": 1
+  },
+  {
+    "mask": 6,
+    "sha256": "825bf90b69c8065e22d7aa1d797776b659c3409505e1c9546c1e7d474e8458e6",
+    "held_capsules": 2,
+    "unaffected_capsules": 1
+  },
+  {
+    "mask": 7,
+    "sha256": "9efe37bf67a66cc81629f9cc8c6f778505ce19a138e2467d9074e4a2000c8574",
+    "held_capsules": 3,
+    "unaffected_capsules": 0
+  }
+]

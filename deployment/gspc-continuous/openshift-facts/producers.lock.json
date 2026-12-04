@@ -1,0 +1,47 @@
+{
+  "schema": "csoai.gspc-facts-producers-lock/0.1",
+  "repo": "CSOAI-ORG/councilof-ai",
+  "commit": "a103e206aabb3b75674fceafe53e8e951e4dbef7",
+  "commit_date": "2026-12-04T08:21:41Z",
+  "families": {
+    "financial": {
+      "files": [
+        "scripts/grade_financial_ledgers.py",
+        "scripts/gspc_financial_facts.py",
+        "packages/venturi-capsule/card_regulatory_screen.py",
+        "packages/venturi-capsule/charter_context.py",
+        "packages/venturi-capsule/charter_profiles/2026-11-29.json",
+        "packages/venturi-capsule/measurement_scope.py",
+        "packages/venturi-capsule/regulatory_context.py",
+        "packages/venturi-capsule/batch_source_refresh.py",
+        "public/mechanism/frozen-live-comparison.json"
+      ]
+    },
+    "effect-binding": {
+      "files": [
+        "scripts/effect-binding/probe_listed.py",
+        "scripts/census/mcp-remote-probe.py",
+        "scripts/census/probe-exclusions.json",
+        "public/interop/effect-binding-server-probe-list.json"
+      ]
+    }
+  },
+  "files": {
+    "packages/venturi-capsule/batch_source_refresh.py": "e24f09bf850fa6595e4e3b9760758dfb043d30ec8f3a10c46823c8c0d3169a5f",
+    "packages/venturi-capsule/card_regulatory_screen.py": "3378ebbabb04b98b5420be217c2e596d404ff0e5d951a9c0009cacd7886222b9",
+    "packages/venturi-capsule/charter_context.py": "d84e10881415becefd27d8682e43923c02a8660b5dcf03c85dff1b1eedbc072d",
+    "packages/venturi-capsule/charter_profiles/2026-11-29.json": "35476d9a771abb3f4ddf4fa6dd63b10afe5153f119557c2ec9e97c86106b0daf",
+    "packages/venturi-capsule/measurement_scope.py": "7972d046ba0b70e686fb6c70a034667ec26387b683be9a583bec1251322631b6",
+    "packages/venturi-capsule/regulatory_context.py": "76b8123fb9571eee42046ea8028b81f732ce3de1b201de57f8be61efc5fdcae7",
+    "public/interop/effect-binding-server-probe-list.json": "65f01103f5f1c8783c07e8fdb412abee9a991f450876712f093e4ab6fd72d92b",
+    "public/mechanism/frozen-live-comparison.json": "94bd20902c5e9ce40152600d837a6cb284b55a511a9a40f98a06cdb318cc236c",
+    "scripts/census/mcp-remote-probe.py": "d2f61a90bb28defa8626af441f733321054d2905255ffb083b08cf7a2e5b37c6",
+    "scripts/census/probe-exclusions.json": "32a246335fa203631c2aeaca0d22c4451b9d509b759f3e3b674a617a67a16e75",
+    "scripts/effect-binding/probe_listed.py": "40804c089a252315a4ec257aefaa55733c0892cbd71de8c3e3c99057ce6297d5",
+    "scripts/grade_financial_ledgers.py": "2dff22d1305de0d05d6b6c30f0fcba57bba98e8f2244eba3a1f43d1671b139f6",
+    "scripts/gspc_financial_facts.py": "64126e9191b8823510cc773eeba9c485fa877558d9b31a685848d687d6543484"
+  },
+  "not_vendored": {
+    "scripts/mechanism/capture_frozen_live.py": "Official-source acquisition behind regulatory_at_measurement. It reads public/interop/corpus-v3/manifest.json (838 KB), which does not fit beside the rest in one ConfigMap. Without it the producer records source_acquisition.mode OFFICIAL_ACQUISITION_UNAVAILABLE and screens the frozen report pinned above."
+  }
+}

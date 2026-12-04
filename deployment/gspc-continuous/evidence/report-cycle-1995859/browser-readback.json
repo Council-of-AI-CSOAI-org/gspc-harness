@@ -1,0 +1,29 @@
+{
+  "schema": "csoai.gspc-report-browser-readback/0.1",
+  "observed_at": "2026-12-03T04:49:34.775113+00:00",
+  "scope": "FIRST_PARTY_BROWSER_ACCEPTANCE",
+  "outcomes": [
+    {
+      "viewport": [
+        1440,
+        900
+      ],
+      "report_rows": 48,
+      "browser_report_sha256_match": true,
+      "markdown_export": true,
+      "no_horizontal_page_overflow": true,
+      "page_errors": []
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "report_rows": 48,
+      "browser_report_sha256_match": true,
+      "markdown_export": true,
+      "no_horizontal_page_overflow": true,
+      "page_errors": []
+    }
+  ]
+}

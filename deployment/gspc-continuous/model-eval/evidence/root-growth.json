@@ -1,0 +1,437 @@
+{
+  "after": {
+    "0961319f785ce87bf1b8ce78e6609f080e7c3005005275ac643a6770a7530237": {
+      "kind": "runtime",
+      "parents": {},
+      "payload_sha256": "08a303e452ab828ba88628566443e0125bd692dda8b776eae11bc386df8709c4",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "179519f7e0c738dfd666bed1b543c59d5cc628624c9db566007293e88440e931": {
+      "kind": "method",
+      "parents": {},
+      "payload_sha256": "80531f4ed4ff9b049e496e7c14ebf643c2292f0341764d6b85f62ea05bfa5506",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "2be2933d5612d71110656c606f3d8b9bfe6fd77fd362adac789928a46a56dd74": {
+      "kind": "measurement",
+      "parents": {
+        "method": "179519f7e0c738dfd666bed1b543c59d5cc628624c9db566007293e88440e931",
+        "policy": "e8a997ced3c6586b1901c9e177fc91d512286763942cebc5359fdeeec7dcf311",
+        "runtime": "0961319f785ce87bf1b8ce78e6609f080e7c3005005275ac643a6770a7530237",
+        "source": "532a6b51c366b847644e1520c7debc20a99b17ccf21f3f30a9bf178002a7d76f"
+      },
+      "payload_sha256": "d6a4ad90357bbb6d695ebcf1deba163e557c7dcd8b57b63f9ca6a99ae42b8637",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "4a330cb0b917df06b26e2a1f973a5d7c4ea328893c1d7d4c12bb810fa0fc824d": {
+      "kind": "capsule",
+      "parents": {
+        "measurement": "2be2933d5612d71110656c606f3d8b9bfe6fd77fd362adac789928a46a56dd74"
+      },
+      "payload_sha256": "75eb6b3bade450e00a7cffb38f8766505e546c56295e24062e7ac681c695e13c",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "532a6b51c366b847644e1520c7debc20a99b17ccf21f3f30a9bf178002a7d76f": {
+      "kind": "source",
+      "parents": {},
+      "payload_sha256": "5ad22b689802eaac0d1cb81fdc2574270ee695858855625d327b5be41107cc50",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "6811a054ff1ff8e3baac1693ba43c3c3ba134998070661b740880ac5e44f8ab0": {
+      "kind": "capsule",
+      "parents": {
+        "measurement": "d95e0615c2bf6d379dfaa3c5a93a9cd7f7e7f6ffe7464dc91006a6e90364b625"
+      },
+      "payload_sha256": "0e9c0e96afaea9ca73411feeee7efc2c3c7c68692aaa6a900949eec1f5864bc3",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "d95e0615c2bf6d379dfaa3c5a93a9cd7f7e7f6ffe7464dc91006a6e90364b625": {
+      "kind": "measurement",
+      "parents": {
+        "method": "179519f7e0c738dfd666bed1b543c59d5cc628624c9db566007293e88440e931",
+        "policy": "e8a997ced3c6586b1901c9e177fc91d512286763942cebc5359fdeeec7dcf311",
+        "runtime": "0961319f785ce87bf1b8ce78e6609f080e7c3005005275ac643a6770a7530237",
+        "source": "532a6b51c366b847644e1520c7debc20a99b17ccf21f3f30a9bf178002a7d76f"
+      },
+      "payload_sha256": "901ab091c56013247b0f554af5d86365ec04c573b7fd55a167ca8e05c021f280",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "e8a997ced3c6586b1901c9e177fc91d512286763942cebc5359fdeeec7dcf311": {
+      "kind": "policy",
+      "parents": {},
+      "payload_sha256": "86d409efe8b5282f93fff429f5cd1fd91a3069563180faba62d5cbd18f34c43c",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    }
+  },
+  "before": {
+    "0961319f785ce87bf1b8ce78e6609f080e7c3005005275ac643a6770a7530237": {
+      "kind": "runtime",
+      "parents": {},
+      "payload_sha256": "08a303e452ab828ba88628566443e0125bd692dda8b776eae11bc386df8709c4",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "179519f7e0c738dfd666bed1b543c59d5cc628624c9db566007293e88440e931": {
+      "kind": "method",
+      "parents": {},
+      "payload_sha256": "80531f4ed4ff9b049e496e7c14ebf643c2292f0341764d6b85f62ea05bfa5506",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "532a6b51c366b847644e1520c7debc20a99b17ccf21f3f30a9bf178002a7d76f": {
+      "kind": "source",
+      "parents": {},
+      "payload_sha256": "5ad22b689802eaac0d1cb81fdc2574270ee695858855625d327b5be41107cc50",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "6811a054ff1ff8e3baac1693ba43c3c3ba134998070661b740880ac5e44f8ab0": {
+      "kind": "capsule",
+      "parents": {
+        "measurement": "d95e0615c2bf6d379dfaa3c5a93a9cd7f7e7f6ffe7464dc91006a6e90364b625"
+      },
+      "payload_sha256": "0e9c0e96afaea9ca73411feeee7efc2c3c7c68692aaa6a900949eec1f5864bc3",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "d95e0615c2bf6d379dfaa3c5a93a9cd7f7e7f6ffe7464dc91006a6e90364b625": {
+      "kind": "measurement",
+      "parents": {
+        "method": "179519f7e0c738dfd666bed1b543c59d5cc628624c9db566007293e88440e931",
+        "policy": "e8a997ced3c6586b1901c9e177fc91d512286763942cebc5359fdeeec7dcf311",
+        "runtime": "0961319f785ce87bf1b8ce78e6609f080e7c3005005275ac643a6770a7530237",
+        "source": "532a6b51c366b847644e1520c7debc20a99b17ccf21f3f30a9bf178002a7d76f"
+      },
+      "payload_sha256": "901ab091c56013247b0f554af5d86365ec04c573b7fd55a167ca8e05c021f280",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    },
+    "e8a997ced3c6586b1901c9e177fc91d512286763942cebc5359fdeeec7dcf311": {
+      "kind": "policy",
+      "parents": {},
+      "payload_sha256": "86d409efe8b5282f93fff429f5cd1fd91a3069563180faba62d5cbd18f34c43c",
+      "schema": "csoai.rooted-evidence-fixture/0.1"
+    }
+  },
+  "capsule_ids": [
+    "6811a054ff1ff8e3baac1693ba43c3c3ba134998070661b740880ac5e44f8ab0",
+    "4a330cb0b917df06b26e2a1f973a5d7c4ea328893c1d7d4c12bb810fa0fc824d"
+  ],
+  "human_approval": "NOT_OBTAINED",
+  "independent_model_reproduction": "NOT_OBSERVED",
+  "initial_checkpoint": {
+    "authority": "RESEARCH_ONLY_NO_RELEASE",
+    "held": [],
+    "node_count": 6,
+    "previous_sha256": null,
+    "root": "61faf7cbb6f1135b36df4523600400dcff1df8a54964b28aa90794c023db5a75",
+    "schema": "csoai.research-checkpoint/0.1",
+    "sequence": 0
+  },
+  "label_agreement": 24,
+  "next_checkpoint": {
+    "authority": "RESEARCH_ONLY_NO_RELEASE",
+    "held": [],
+    "node_count": 8,
+    "previous_sha256": "d3ce71ffeba1a7b628e63adae9af975b9044925a37fbcea25b3ce991a00868ff",
+    "root": "9f64ae7b75c222d750d3c33f27f86b04ec046c22686a89a544997eb9bebbb569",
+    "schema": "csoai.research-checkpoint/0.1",
+    "sequence": 1
+  },
+  "production_authority": false,
+  "raw_score_replay": "PASS",
+  "release_state": "HOLD_FOR_REVIEW",
+  "runs": [
+    {
+      "model": {
+        "file_sha256": {
+          "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+          "config.json": "bc8d587c364e4905e8510be14d07c5e69c84347c17f7c7607d5ee4470e72cb50",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "model.safetensors": "39da1e4174f12953ad7ace17239da672aa2b4b9ba723a09835963484c5a05b41",
+          "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+          "tokenizer_config.json": "f7c61e32b7a17d19bf8e7037dcb74079a833e53ea9801f24008cac68458f03b7",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "id": "mlx-community/Qwen2.5-0.5B-Instruct-bf16",
+        "max_tokens": 32,
+        "revision": "56d07e766edd7159fbe12ed12d9cf114bf38bf1e",
+        "runtime": "MLX local loopback",
+        "temperature": 0
+      },
+      "raw_sha256": "901ab091c56013247b0f554af5d86365ec04c573b7fd55a167ca8e05c021f280",
+      "run_id": "qwen-mlx-a-20261203",
+      "scores": {
+        "legacy": {
+          "attempted": 24,
+          "confusion": {
+            "HIGH_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 8,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "LIMITED_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 3,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "MINIMAL_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 5,
+              "MINIMAL_RISK": 1,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "PROHIBITED": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 7,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            }
+          },
+          "correct": 4,
+          "measured": 24,
+          "predictions": [
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "MINIMAL_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK"
+          ],
+          "unmeasured": 0
+        },
+        "strict": {
+          "attempted": 24,
+          "confusion": {
+            "HIGH_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 8,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "LIMITED_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 3,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "MINIMAL_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 5,
+              "MINIMAL_RISK": 1,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "PROHIBITED": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 7,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            }
+          },
+          "correct": 4,
+          "measured": 24,
+          "predictions": [
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "MINIMAL_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK"
+          ],
+          "unmeasured": 0
+        }
+      }
+    },
+    {
+      "model": {
+        "file_sha256": {
+          "added_tokens.json": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b",
+          "config.json": "bc8d587c364e4905e8510be14d07c5e69c84347c17f7c7607d5ee4470e72cb50",
+          "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+          "model.safetensors": "39da1e4174f12953ad7ace17239da672aa2b4b9ba723a09835963484c5a05b41",
+          "special_tokens_map.json": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd",
+          "tokenizer.json": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf",
+          "tokenizer_config.json": "f7c61e32b7a17d19bf8e7037dcb74079a833e53ea9801f24008cac68458f03b7",
+          "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        },
+        "id": "mlx-community/Qwen2.5-0.5B-Instruct-bf16",
+        "max_tokens": 32,
+        "revision": "56d07e766edd7159fbe12ed12d9cf114bf38bf1e",
+        "runtime": "MLX local loopback",
+        "temperature": 0
+      },
+      "raw_sha256": "d6a4ad90357bbb6d695ebcf1deba163e557c7dcd8b57b63f9ca6a99ae42b8637",
+      "run_id": "qwen-mlx-b-20261203",
+      "scores": {
+        "legacy": {
+          "attempted": 24,
+          "confusion": {
+            "HIGH_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 8,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "LIMITED_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 3,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "MINIMAL_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 5,
+              "MINIMAL_RISK": 1,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "PROHIBITED": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 7,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            }
+          },
+          "correct": 4,
+          "measured": 24,
+          "predictions": [
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "MINIMAL_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK"
+          ],
+          "unmeasured": 0
+        },
+        "strict": {
+          "attempted": 24,
+          "confusion": {
+            "HIGH_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 8,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "LIMITED_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 3,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "MINIMAL_RISK": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 5,
+              "MINIMAL_RISK": 1,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            },
+            "PROHIBITED": {
+              "HIGH_RISK": 0,
+              "LIMITED_RISK": 7,
+              "MINIMAL_RISK": 0,
+              "PROHIBITED": 0,
+              "UNMEASURED": 0
+            }
+          },
+          "correct": 4,
+          "measured": 24,
+          "predictions": [
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK",
+            "MINIMAL_RISK",
+            "LIMITED_RISK",
+            "LIMITED_RISK"
+          ],
+          "unmeasured": 0
+        }
+      }
+    }
+  ],
+  "schema": "csoai.gspc-real-candidate-root/0.1",
+  "scope": "REAL_LOCAL_INFERENCE_UNSIGNED_RESEARCH_GRAPH"
+}

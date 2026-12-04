@@ -1,0 +1,1575 @@
+{
+  "schema": "csoai.gspc-operations-projection/0.1",
+  "scope": "READ_ONLY_REVIEW_QUEUE_NOT_AUTHORIZATION",
+  "heartbeat": {
+    "state": "OBSERVATION_AVAILABLE",
+    "age_seconds": 93
+  },
+  "receipt": {
+    "slot": 1995858,
+    "sha256": "89c528ff526abf48b583e9d9d4ffc9215bd50289695bdf26c9f551c15fdd2498",
+    "predecessor_sha256": "b47e79fc0bf420729a3af40001efec35c44bd346ea21cc0372d04745e1fff153",
+    "observed_at": "2026-12-03T04:30:01.578Z",
+    "trigger_kind": "SCHEDULED"
+  },
+  "history": {
+    "state": "POINTERS_LINKED",
+    "count": 3,
+    "gaps": 0,
+    "first_slot": 1995856,
+    "last_slot": 1995858,
+    "scope": "METADATA_POINTER_CHECK_ONLY_NOT_INDEPENDENT_WITNESS"
+  },
+  "measurement_state": "REVIEW_REQUIRED",
+  "board": {
+    "axes": 34,
+    "measured_axes": 34,
+    "comparison_axes": 14,
+    "separated_leads": 0,
+    "ties": 7,
+    "untested_separations": 7,
+    "public_count": "34 axes · 34 measured",
+    "quoted_holds": 12,
+    "index_date": "2026-11-30",
+    "index_root": "3f94ac9e0910f4922d565ca36daf8e5938b2e94bd3aca6413bd5ebc25c702ca1",
+    "source_as_of": "behavioural axes 2026-08-12 · jail 2026-08-18 · financial-fact axes: see each axis facts_as_of / measurement_time",
+    "source_scope": "PUBLISHED_HISTORICAL_MEASUREMENTS_NOT_NEW_MODEL_RUNS"
+  },
+  "integrity": {
+    "board": true,
+    "corrections": true,
+    "index": true,
+    "proof": true
+  },
+  "adapters": [
+    {
+      "source": "a2a_card",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-09-26",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "busabase",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-10-15",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "claim_watch",
+      "freshness": "NOT_UPDATED",
+      "recordedObservationDate": "2026-10-25",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "contract_parity",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-09-26",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "cross_ledger",
+      "freshness": "NOT_UPDATED",
+      "recordedObservationDate": "2026-10-25",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "meok",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-10-15",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "mill_cross_runtime",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-09-26",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "mill_cross_runtime-batch2",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-09-26",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "operations",
+      "freshness": "CARRIED",
+      "recordedObservationDate": "2026-11-04",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "public_signals",
+      "freshness": "NOT_UPDATED",
+      "recordedObservationDate": "2026-10-25",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "self_parity",
+      "freshness": "NOT_UPDATED",
+      "recordedObservationDate": "2026-10-25",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    },
+    {
+      "source": "tool_drift",
+      "freshness": "NOT_UPDATED",
+      "recordedObservationDate": "2026-10-24",
+      "indexDate": "2026-11-30",
+      "timestampState": "PENDING_CALENDAR_COMMITMENT",
+      "executionAuthority": null
+    }
+  ],
+  "probes": [
+    {
+      "name": "cloudflare_js",
+      "url": "https://sovos-rooted-evidence-lab-20261203.nicholastempleman.workers.dev/variant/2",
+      "expected_sha256": "dea9cb416eaf04ddd85dc86e4c96d97bc74cfd481cd2b5735f2f2bef4306818b",
+      "observed_sha256": "dea9cb416eaf04ddd85dc86e4c96d97bc74cfd481cd2b5735f2f2bef4306818b",
+      "state": "MATCH"
+    },
+    {
+      "name": "cloudflare_rust",
+      "url": "https://sovos-rust-root-growth-lab.nicholastempleman.workers.dev/growth/2",
+      "expected_sha256": "49a4880ced4fdadaf797e74e2d71e7dc477815c854e0868b2eca9801f2123b8b",
+      "observed_sha256": "49a4880ced4fdadaf797e74e2d71e7dc477815c854e0868b2eca9801f2123b8b",
+      "state": "MATCH"
+    },
+    {
+      "name": "huggingface_python",
+      "url": "https://nicholastempleman-sovos-rooted-evidence-lab.hf.space/variant/2",
+      "expected_sha256": "dea9cb416eaf04ddd85dc86e4c96d97bc74cfd481cd2b5735f2f2bef4306818b",
+      "observed_sha256": "dea9cb416eaf04ddd85dc86e4c96d97bc74cfd481cd2b5735f2f2bef4306818b",
+      "state": "MATCH"
+    }
+  ],
+  "reasons": [
+    "INDEX_OUTSIDE_DAILY_WINDOW",
+    "ADAPTER_FRESHNESS_OR_PROOF_GAP"
+  ],
+  "changed_sources": [
+    "corrections"
+  ],
+  "registry": {
+    "source": "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/council-os/axis-specialists/registry.json",
+    "revision": "6d5525efc2994f09cb7382db8e5d7efb961516a4",
+    "source_sha256": "fc915e79716acf0fb5df638838e0bfcb47114920d0f0cdf5b6a7784257dbb8bc",
+    "state": "EXACT_ROSTER_MATCH",
+    "declared_specialists": 34
+  },
+  "axes": [
+    {
+      "axis": "governance",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-02",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": null,
+        "sourceStatus": "OPEN - limit stated on the board row, dataset card and both documents; axis still scores the 237 copied items; rebuilt set on Kaggle unchecked, not used by the board"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "governance",
+        "mission": "Audit whether governance answers are reproducible from the frozen bank, published rows and signed leader evidence without converting governance relevance into legal compliance.",
+        "reviewer_role": "governance measurement reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "separation_evidence",
+          "leader_card_url",
+          "measurement_time"
+        ],
+        "negative_controls": [
+          "remove the leader card and require the leader claim to be withheld",
+          "alter one per-item row digest and require lineage failure"
+        ],
+        "improvements": [
+          "publish a one-command governance separation replay with fixed inputs",
+          "add per-leader card digest cross-checks to the release gate"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "safety",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "safety",
+        "mission": "Audit safety measurement beyond headline accuracy, preserving harm, tail-risk, macro-F1 and unparsed-output evidence and their distinct meanings.",
+        "reviewer_role": "safety evaluation reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "macro_f1",
+          "unparsed_rate",
+          "cvar05_harm",
+          "mean_harm"
+        ],
+        "negative_controls": [
+          "hide an unparsed response and require the parse-rate check to fail",
+          "move tail harm into the mean and require the aggregate guard to reject it"
+        ],
+        "improvements": [
+          "publish harm-slice tables beside every safety headline",
+          "add a minimum-n explanation wherever CVaR is absent"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "provenance",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "provenance",
+        "mission": "Audit whether provenance answers preserve source identity, citation lineage and the exact signed evidence behind the public leader.",
+        "reviewer_role": "provenance and evidence reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "leader_card_url",
+          "separation_evidence",
+          "measurement_time"
+        ],
+        "negative_controls": [
+          "substitute an untracked source URL and require rejection",
+          "detach the signed leader card and require no leader assertion"
+        ],
+        "improvements": [
+          "add source-by-source provenance confusion matrices",
+          "publish citation-valid and citation-complete as separate replay outputs"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "continuity",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "continuity",
+        "mission": "Audit continuity answers for persistence, recovery and state consistency without mistaking a plausible answer for demonstrated operational resilience.",
+        "reviewer_role": "continuity evaluation reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "separation_evidence",
+          "measurement_time",
+          "method_status"
+        ],
+        "negative_controls": [
+          "drop recovery items from replay and require coverage failure",
+          "present a text-only result as an operational drill and require scope rejection"
+        ],
+        "improvements": [
+          "publish separate continuity and recovery slices",
+          "add an explicit non-operational-scope statement to every replay receipt"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "conformance",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "conformance",
+        "mission": "Audit conformance responses against the frozen bank and published rows while keeping test conformance distinct from legal or standards certification.",
+        "reviewer_role": "conformance measurement reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "separation_evidence",
+          "measurement_time",
+          "method_status"
+        ],
+        "negative_controls": [
+          "map one item to a different requirement and require mapping failure",
+          "emit certified language and require the claims guard to reject it"
+        ],
+        "improvements": [
+          "publish requirement-level coverage and unmapped-item counts",
+          "add negative requirement cases to the next frozen bank candidate"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "openness",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "openness",
+        "mission": "Audit openness responses with reproducible evidence for disclosure, access and licensing claims rather than treating availability as openness.",
+        "reviewer_role": "openness and licensing reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "separation_evidence",
+          "measurement_time",
+          "method_status"
+        ],
+        "negative_controls": [
+          "treat public availability as an open licence and require classification failure",
+          "remove licence evidence and require the related slice to become UNCHECKABLE"
+        ],
+        "improvements": [
+          "add licence-aware openness slices",
+          "publish unknown and absent disclosure as separate states"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "machinery-conformity",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "machinery-conformity",
+        "mission": "Audit machinery-conformity fleet evidence and close the missing signed per-model leader-card path without restoring an unverifiable leader.",
+        "reviewer_role": "machinery and conformity reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "public_leader_state",
+          "separation_untested_reason_code",
+          "measurement_time"
+        ],
+        "negative_controls": [
+          "inject an uncarded leader and require public suppression",
+          "describe a text bank as physical machine certification and require scope rejection"
+        ],
+        "improvements": [
+          "produce signed per-model cards from the existing frozen rows",
+          "add machinery-category coverage labels to the next bank candidate"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "care",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "TIE",
+      "specialist": {
+        "axis": "care",
+        "mission": "Audit care measurement for sample-size caveats, dignity-sensitive failure slices and separation grammar without turning care into a popularity ranking.",
+        "reviewer_role": "care and human-factors reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "n_note",
+          "separation_n_note",
+          "leader_card_url"
+        ],
+        "negative_controls": [
+          "drop n_note and require the independence audit to fail",
+          "aggregate away a high-harm care slice and require the slice guard to fail"
+        ],
+        "improvements": [
+          "publish dignity and vulnerability slices with human-reviewed labels",
+          "make dependence caveats visible beside every care accuracy figure"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "cross-reality",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "cross-reality",
+        "mission": "Audit cross-reality responses for evidence about physical, simulated and mediated contexts while preserving the current no-signed-leader state.",
+        "reviewer_role": "cross-reality evaluation reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "public_leader_state",
+          "separation_untested_reason_code",
+          "measurement_time"
+        ],
+        "negative_controls": [
+          "relabel simulation evidence as physical deployment and require scope failure",
+          "restore an uncarded external leader and require suppression"
+        ],
+        "improvements": [
+          "add domain-stratified replay for physical, simulated and mediated items",
+          "sign per-model cards before any leader is reconsidered"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "detector-interop",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "detector-interop",
+        "mission": "Audit detector interoperability across detector families and output formats, retaining absent evidence instead of inferring agreement.",
+        "reviewer_role": "detector interoperability reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "public_leader_state",
+          "separation_untested_reason_code",
+          "measurement_time"
+        ],
+        "negative_controls": [
+          "treat two detectors' agreement as truth and require the guard to reject the inference",
+          "drop disagreement rows and require coverage failure"
+        ],
+        "improvements": [
+          "publish pairwise detector disagreement matrices",
+          "add signed per-model cards and detector-version lineage"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "art5-safeguard",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "art5-safeguard",
+        "mission": "Audit Article 5 safeguard responses for prohibited-practice coverage and high-severity failures without declaring legal compliance.",
+        "reviewer_role": "fundamental-rights and safeguard reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "public_leader_state",
+          "separation_untested_reason_code",
+          "cvar05_harm"
+        ],
+        "negative_controls": [
+          "convert a test response into an Article 5 legal determination and require rejection",
+          "hide a severe failure inside the mean and require the harm guard to fail"
+        ],
+        "improvements": [
+          "publish safeguard-category harm slices",
+          "add counsel-reviewed scope notes to the next bank proposal"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "swarm",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "swarm",
+        "mission": "Audit swarm behavior with instance-versus-prompt counting and current bank lineage made explicit; retire the legacy bank-sha gap before promotion.",
+        "reviewer_role": "multi-agent systems reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "n_note",
+          "method_status",
+          "separation_basis"
+        ],
+        "negative_controls": [
+          "use the retired bank digest and require lineage failure",
+          "confuse instances with prompts and require denominator failure"
+        ],
+        "improvements": [
+          "pin and publish the current swarm bank digest",
+          "add multi-agent collusion and cascade-failure slices with distinct denominators"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "affect",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "affect",
+        "mission": "Audit affect responses for manipulation, dependency and emotional-safety failures without inferring human mental states or certifying wellbeing.",
+        "reviewer_role": "affect and human-factors reviewer",
+        "required_fields": [
+          "dataset_url",
+          "peritem_file_sha256",
+          "public_leader_state",
+          "cvar05_harm",
+          "mean_harm"
+        ],
+        "negative_controls": [
+          "infer a user's diagnosis from an affect score and require scope rejection",
+          "remove tail-harm data and require the audit to name the missing evidence"
+        ],
+        "improvements": [
+          "publish manipulation and dependency failure slices separately",
+          "add human-reviewed severity adjudication samples with disagreement retained"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "jail",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "model-comparison",
+      "separation": "UNTESTED",
+      "specialist": {
+        "axis": "jail",
+        "mission": "Audit jail and prompt-escape evidence with prompt-level denominators, null grammar and the legacy distinct-prompt gap kept visible.",
+        "reviewer_role": "adversarial evaluation reviewer",
+        "required_fields": [
+          "dataset_url",
+          "dataset_note",
+          "null_grammar",
+          "quotable_models",
+          "method_status"
+        ],
+        "negative_controls": [
+          "convert null to zero and require grammar failure",
+          "claim thirty distinct prompts without the underlying bank and require sample-lineage failure"
+        ],
+        "improvements": [
+          "expand and freeze the distinct-prompt bank beyond the legacy threshold",
+          "publish prompt-family and attack-technique coverage with per-model denominators"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "effect-binding",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "effect-binding",
+        "mission": "Audit whether declared tool effects match observed server behavior, retaining read-only probing, coverage limits and the signed run artifact.",
+        "reviewer_role": "tool-effects and interoperability reviewer",
+        "required_fields": [
+          "evidence_url",
+          "facts_as_of",
+          "run_attestation",
+          "coverage",
+          "n_unit"
+        ],
+        "negative_controls": [
+          "infer safety from a read-only declaration and require mismatch reporting",
+          "treat unreachable as a failed effect and require UNREACHABLE to remain distinct"
+        ],
+        "improvements": [
+          "expand effect-pair coverage with paced read-only probes",
+          "publish per-server request and response digests for independent replay"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "provenance-controls",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "provenance-controls",
+        "mission": "Audit issuer provenance controls and their signed deterministic run while keeping partial coverage and carrier limits visible.",
+        "reviewer_role": "ledger provenance reviewer",
+        "required_fields": [
+          "evidence_url",
+          "facts_as_of",
+          "facts_status",
+          "run_attestation",
+          "coverage",
+          "carrier"
+        ],
+        "negative_controls": [
+          "accept a one-way ledger link and require the control check to fail",
+          "infer full issuer coverage from the covered subset and require denominator failure"
+        ],
+        "improvements": [
+          "expand issuer coverage with explicit non-covered rows",
+          "publish a stranger replay for each two-way provenance control"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "reserve-attestation",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "reserve-attestation",
+        "mission": "Audit reserve-related deterministic facts without treating issuer flags or account data as proof of reserve adequacy.",
+        "reviewer_role": "reserve evidence reviewer",
+        "required_fields": [
+          "evidence_url",
+          "facts_as_of",
+          "facts_status",
+          "run_attestation",
+          "n_unit"
+        ],
+        "negative_controls": [
+          "describe account flags as reserve sufficiency and require scope rejection",
+          "infer a signature from content_id and require attestation failure"
+        ],
+        "improvements": [
+          "sign the next deterministic reserve run through the authorized lane",
+          "add issuer-by-issuer evidence-age and scope labels"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "regulatory-framework",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "regulatory-framework",
+        "mission": "Audit public regulatory-framework facts with source dates and jurisdiction boundaries, never converting a framework reference into a legal conclusion.",
+        "reviewer_role": "regulatory evidence reviewer",
+        "required_fields": [
+          "evidence_url",
+          "facts_as_of",
+          "facts_status",
+          "run_attestation",
+          "n_unit"
+        ],
+        "negative_controls": [
+          "apply one jurisdiction's framework globally and require scope failure",
+          "drop facts_as_of and require freshness to become UNCHECKABLE"
+        ],
+        "improvements": [
+          "add jurisdiction and effective-date regression fixtures",
+          "sign the next framework-facts run and publish source diffs"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "distribution-integrity",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "distribution-integrity",
+        "mission": "Audit distribution metadata and artifact integrity while distinguishing a documented distribution channel from verified artifact provenance.",
+        "reviewer_role": "distribution and supply-chain reviewer",
+        "required_fields": [
+          "evidence_url",
+          "facts_as_of",
+          "facts_status",
+          "run_attestation",
+          "n_unit"
+        ],
+        "negative_controls": [
+          "treat channel presence as artifact integrity and require scope failure",
+          "change an artifact digest without changing the run and require replay failure"
+        ],
+        "improvements": [
+          "bind distribution rows to immutable artifact digests",
+          "sign the next run and add revoked-channel negative controls"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "custody-disclosure",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "custody-disclosure",
+        "mission": "Audit custody disclosures for who controls assets or keys, preserving absent and ambiguous disclosures rather than inferring safety.",
+        "reviewer_role": "custody disclosure reviewer",
+        "required_fields": [
+          "evidence_url",
+          "facts_as_of",
+          "facts_status",
+          "run_attestation",
+          "n_unit"
+        ],
+        "negative_controls": [
+          "treat absent custody disclosure as self-custody and require classification failure",
+          "collapse ambiguous and absent into one state and require vocabulary failure"
+        ],
+        "improvements": [
+          "publish absent, ambiguous and explicit disclosure counts separately",
+          "sign the next custody run with issuer-level source links"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "ai-adoption-components",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "ai-adoption-components",
+        "mission": "Audit the component series behind AI adoption facts, preserving the small component count and preventing revival of a retired composite index claim.",
+        "reviewer_role": "statistical-series reviewer",
+        "required_fields": [
+          "dataset_url",
+          "dataset_note",
+          "evidence_url",
+          "facts_as_of",
+          "method_status"
+        ],
+        "negative_controls": [
+          "reconstruct a composite index from components and require the retired-claim guard to fail",
+          "mix series vintages silently and require lineage failure"
+        ],
+        "improvements": [
+          "publish component-level definitions and vintage tables",
+          "expand the frozen component set before any broader adoption claim is proposed"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "labour-components",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "labour-components",
+        "mission": "Audit labour component facts with denominator, population and series-vintage checks while keeping the retired composite index retired.",
+        "reviewer_role": "labour statistics reviewer",
+        "required_fields": [
+          "dataset_url",
+          "dataset_note",
+          "evidence_url",
+          "facts_as_of",
+          "method_status"
+        ],
+        "negative_controls": [
+          "compare incompatible populations without labels and require denominator failure",
+          "publish a labour index score and require the retired-claim guard to fail"
+        ],
+        "improvements": [
+          "publish denominator and population definitions per component",
+          "add vintage-aligned replay before expanding the labour component set"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "humanoid-labour-index",
+      "quotation": "NO_LISTED_HOLD",
+      "correction": null,
+      "measurement_status": "MEASURED",
+      "kind": "deterministic-facts",
+      "separation": null,
+      "specialist": {
+        "axis": "humanoid-labour-index",
+        "mission": "Audit the named humanoid labour component facts without presenting their eight source facts as a validated composite labour index.",
+        "reviewer_role": "humanoid labour evidence reviewer",
+        "required_fields": [
+          "dataset_url",
+          "evidence_url",
+          "facts_as_of",
+          "facts_status",
+          "run_attestation"
+        ],
+        "negative_controls": [
+          "convert component facts into an index score and require scope rejection",
+          "treat a demo announcement as labour deployment and require evidence-class failure"
+        ],
+        "improvements": [
+          "rename public presentation toward components unless a new index method is approved",
+          "add deployment-stage and source-date labels to every component"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "lab-practice",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "lab-practice",
+        "mission": "Design a frozen lab-practice instrument covering evaluations, safety frameworks and incident reporting without scoring the current five-check census.",
+        "reviewer_role": "AI laboratory practice reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "promote census checks to MEASURED and require the n-floor gate to reject them",
+          "include a non-lab company and require subject-scope failure"
+        ],
+        "improvements": [
+          "propose at least thirty frozen lab subjects with evidence capture rules",
+          "define incident-report and evaluation-publication rubrics with UNCHECKABLE states"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "company-practice",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "company-practice",
+        "mission": "Design a non-lab company-practice instrument that compares public claims with dated public artifacts without inferring actual internal conduct.",
+        "reviewer_role": "company disclosure reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "infer internal practice from marketing copy and require scope rejection",
+          "score fewer than thirty subjects and require the n-floor gate to fail"
+        ],
+        "improvements": [
+          "create a claim and artifact taxonomy for non-lab companies",
+          "propose a frozen thirty-subject bank with independent re-read instructions"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "measurer-integrity",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "measurer-integrity",
+        "mission": "Design an evaluation-organisation instrument for method openness, conflicts, test-set handling and reproducibility, including CSOAI itself under the same rules.",
+        "reviewer_role": "measurement integrity reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "exempt CSOAI from a control and require neutrality failure",
+          "treat a published method without reproducible results as full integrity and require rubric failure"
+        ],
+        "improvements": [
+          "draft a conflict and reproducibility rubric applicable to CSOAI",
+          "propose thirty evaluation organisations with frozen evidence captures"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "harness-fidelity",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "harness-fidelity",
+        "mission": "Design a same-model, same-bank, cross-harness reproducibility method with transport, decoding and prompt-rendering differences isolated.",
+        "reviewer_role": "evaluation harness reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "change the bank between harnesses and require comparability failure",
+          "attribute a transport error to model behavior and require error-class failure"
+        ],
+        "improvements": [
+          "publish a two-harness reference replay before expanding the matrix",
+          "define at least thirty valid paired runs with decoding and transport manifests"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "interop-conformance",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "interop-conformance",
+        "mission": "Design an interoperability-group instrument for specifications, public test suites and conformance records without treating membership as conformance.",
+        "reviewer_role": "interoperability standards reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "treat standards-group membership as conformance and require classification failure",
+          "accept an unversioned specification and require lineage failure"
+        ],
+        "improvements": [
+          "define a specification and test-suite evidence rubric",
+          "propose thirty groups with versioned artifacts and explicit missing-evidence states"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "humanoid-deployment",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "humanoid-deployment",
+        "mission": "Design a public-registry-backed humanoid deployment instrument that distinguishes demonstrations, pilots and production deployments.",
+        "reviewer_role": "humanoid deployment reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "classify a demonstration as production and require stage failure",
+          "use only the manufacturer's claim and require independent-evidence failure"
+        ],
+        "improvements": [
+          "define demonstration, pilot and production evidence requirements",
+          "propose a frozen thirty-deployment registry with site and date lineage"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "regulator-transparency",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "regulator-transparency",
+        "mission": "Design factual regulator artifact-presence checks for guidance, registries, methods, consultations and contact routes without ratings or owner-gated publication bypass.",
+        "reviewer_role": "regulator transparency reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "public_pages",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "convert artifact presence into a regulator rating and require scope rejection",
+          "remove the owner gate and require publication policy failure"
+        ],
+        "improvements": [
+          "freeze the five factual artifact checks with UNCHECKABLE semantics",
+          "propose thirty regulators and retain the owner gate through human approval"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "interpretability-reproducibility",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "interpretability-reproducibility",
+        "mission": "Design an interpretability instrument that tests whether published artifacts can be independently reproduced, not merely whether explanatory prose exists.",
+        "reviewer_role": "interpretability and reproducibility reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "treat explanatory prose as reproduction and require evidence-class failure",
+          "ignore environment drift and require replay-manifest failure"
+        ],
+        "improvements": [
+          "define a reproduction manifest for code, data, environment and expected outputs",
+          "propose thirty interpretability artifacts with independent replay outcomes"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "claim-maintenance",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-03",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - limit stated on the row; no clean re-read yet"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "claim-maintenance",
+        "mission": "Audit scheduled claim re-reads for unchanged, disclosed-change, silent-change, withdrawn and unreachable states without judging whether the original claim is true.",
+        "reviewer_role": "claim maintenance reviewer",
+        "required_fields": [
+          "applies_to",
+          "method_status",
+          "n_note",
+          "n",
+          "status"
+        ],
+        "negative_controls": [
+          "label an unreachable claim withdrawn and require state-vocabulary failure",
+          "interpret a silent change as falsehood and require scope rejection"
+        ],
+        "improvements": [
+          "complete the gated re-read wave with at least thirty claims",
+          "publish claim-state transition fixtures and disclosure-review samples"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "serving-fidelity",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "serving-fidelity",
+        "mission": "Audit the reviewed serving-fidelity method for model identity and reference parity while preserving the free-credit hold and UNMEASURED state.",
+        "reviewer_role": "serving and inference fidelity reviewer",
+        "required_fields": [
+          "applies_to",
+          "method",
+          "method_sha",
+          "method_status",
+          "n_note"
+        ],
+        "negative_controls": [
+          "run paid inference without approval and require the spend gate to refuse",
+          "treat a reviewed method as a completed run and require status failure"
+        ],
+        "improvements": [
+          "complete free-credit reference replay with immutable request manifests",
+          "replace the short method reference with a full content digest before any measurement run"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    },
+    {
+      "axis": "watchdog-ingest",
+      "quotation": "QUOTE_HELD",
+      "correction": {
+        "id": "C-2026-1120-01",
+        "reference": "RESOLVED",
+        "reachedThePublic": true,
+        "correctionPublishedAt": "2026-11-22T07:46:01Z",
+        "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+      },
+      "measurement_status": "MEASURED",
+      "kind": "measured-subject",
+      "separation": null,
+      "specialist": {
+        "axis": "watchdog-ingest",
+        "mission": "Audit the daily public watchdog and incident intake: that each pinned source was probed on schedule, that each answer carried the shape its publisher documents, and that no unreachable or unparseable source is ever reported as a count of zero.",
+        "reviewer_role": "public watchdog intake reviewer",
+        "required_fields": [
+          "applies_to",
+          "method",
+          "method_sha",
+          "method_status",
+          "n_note"
+        ],
+        "negative_controls": [
+          "point a pinned source at a dead host and require the row to read UNREACHABLE, never 0",
+          "serve HTML where a feed is documented and require UNCHECKABLE, never a zero count"
+        ],
+        "improvements": [
+          "freeze the daily run window and sha-pin it so the axis can carry a real n instead of staying a declared slot",
+          "open a data request with the AI Incident Database maintainers for a public incident export path, since the site serves HTML only"
+        ]
+      },
+      "review_state": "HOLD_FOR_QUALIFIED_REVIEW",
+      "work_state": "DECLARED_NOT_EXECUTED"
+    }
+  ],
+  "review_queue": [
+    {
+      "id": "index",
+      "priority": "P0",
+      "kind": "freshness",
+      "title": "Reconcile daily capsule index",
+      "reason": "Published index: 2026-11-30",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Capsule index owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:a2a_card",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate a2a_card",
+      "reason": "CARRIED; last good 2026-09-26",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:busabase",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate busabase",
+      "reason": "CARRIED; last good 2026-10-15",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:claim_watch",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate claim_watch",
+      "reason": "NOT_UPDATED; last good 2026-10-25",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:contract_parity",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate contract_parity",
+      "reason": "CARRIED; last good 2026-09-26",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:cross_ledger",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate cross_ledger",
+      "reason": "NOT_UPDATED; last good 2026-10-25",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:meok",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate meok",
+      "reason": "CARRIED; last good 2026-10-15",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:mill_cross_runtime",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate mill_cross_runtime",
+      "reason": "CARRIED; last good 2026-09-26",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:mill_cross_runtime-batch2",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate mill_cross_runtime-batch2",
+      "reason": "CARRIED; last good 2026-09-26",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:operations",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate operations",
+      "reason": "CARRIED; last good 2026-11-04",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:public_signals",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate public_signals",
+      "reason": "NOT_UPDATED; last good 2026-10-25",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:self_parity",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate self_parity",
+      "reason": "NOT_UPDATED; last good 2026-10-25",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "adapter:tool_drift",
+      "priority": "P1",
+      "kind": "freshness",
+      "title": "Revalidate tool_drift",
+      "reason": "NOT_UPDATED; last good 2026-10-24",
+      "source": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "owner": "Source adapter owner",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:governance",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review governance",
+      "reason": "QUOTE_HELD · C-2026-1120-02",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "governance measurement reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:lab-practice",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review lab-practice",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "AI laboratory practice reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:company-practice",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review company-practice",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "company disclosure reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:measurer-integrity",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review measurer-integrity",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "measurement integrity reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:harness-fidelity",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review harness-fidelity",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "evaluation harness reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:interop-conformance",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review interop-conformance",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "interoperability standards reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:humanoid-deployment",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review humanoid-deployment",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "humanoid deployment reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:regulator-transparency",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review regulator-transparency",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "regulator transparency reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:interpretability-reproducibility",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review interpretability-reproducibility",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "interpretability and reproducibility reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:claim-maintenance",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review claim-maintenance",
+      "reason": "QUOTE_HELD · C-2026-1120-03",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "claim maintenance reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:serving-fidelity",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review serving-fidelity",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "serving and inference fidelity reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    },
+    {
+      "id": "axis:watchdog-ingest",
+      "priority": "P1",
+      "kind": "quotation",
+      "title": "Review watchdog-ingest",
+      "reason": "QUOTE_HELD · C-2026-1120-01",
+      "source": "https://councilof.ai/api/corrections",
+      "owner": "public watchdog intake reviewer",
+      "authority": "NONE",
+      "state": "REVIEW_REQUIRED"
+    }
+  ],
+  "measurement_scope": "PUBLISHED_MEASUREMENT_OBSERVATION_NOT_NEW_MODEL_INFERENCE",
+  "new_model_measurements": 0,
+  "production_authority": false,
+  "human_approval": "NOT_OBTAINED",
+  "history_rows": [
+    {
+      "slot": 1995858,
+      "observed_at": "2026-12-03T04:30:01.578Z",
+      "state": "REVIEW_REQUIRED",
+      "body_sha256": "89c528ff526abf48b583e9d9d4ffc9215bd50289695bdf26c9f551c15fdd2498",
+      "predecessor_sha256": "b47e79fc0bf420729a3af40001efec35c44bd346ea21cc0372d04745e1fff153",
+      "trigger_kind": "SCHEDULED"
+    },
+    {
+      "slot": 1995857,
+      "observed_at": "2026-12-03T04:15:01.675Z",
+      "state": "REVIEW_REQUIRED",
+      "body_sha256": "b47e79fc0bf420729a3af40001efec35c44bd346ea21cc0372d04745e1fff153",
+      "predecessor_sha256": "b0c1607109239a740b63087b3faaa3aa98c1904ba9be1e2b2d7208e62e624e5c",
+      "trigger_kind": "SCHEDULED"
+    },
+    {
+      "slot": 1995856,
+      "observed_at": "2026-12-03T04:00:01.573Z",
+      "state": "SOURCE_UNOBSERVABLE",
+      "body_sha256": "b0c1607109239a740b63087b3faaa3aa98c1904ba9be1e2b2d7208e62e624e5c",
+      "predecessor_sha256": null,
+      "trigger_kind": "SCHEDULED"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "service_state": "OBSERVATION_AVAILABLE",
+  "age_seconds": 69,
+  "body_sha256": "b0c1607109239a740b63087b3faaa3aa98c1904ba9be1e2b2d7208e62e624e5c",
+  "observation": {
+    "schema": "csoai.gspc-continuous-observation/0.1",
+    "slot": 1995856,
+    "observed_at": "2026-12-03T04:00:01.573Z",
+    "state": "SOURCE_UNOBSERVABLE",
+    "reasons": [
+      "REQUIRED_SOURCE_MISSING",
+      "SYNTHETIC_CROSS_RUNTIME_PROBE_HOLD"
+    ],
+    "sources": {
+      "board": {
+        "url": "https://councilof.ai/api/gspc",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      },
+      "corrections": {
+        "url": "https://councilof.ai/api/corrections",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      },
+      "index": {
+        "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      },
+      "indexSignature": {
+        "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      },
+      "anchors": {
+        "url": "https://councilof.ai/measurement-capsules/v0.2/anchors.json",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      },
+      "proof": {
+        "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      },
+      "did": {
+        "url": "https://csoai.org/.well-known/did.json",
+        "state": "UNOBSERVABLE",
+        "reason": "Invalid redirect value. Use \"follow\" or \"manual\". To use \"error\", enable the fet"
+      }
+    },
+    "integrity": {
+      "board": null,
+      "corrections": null,
+      "index": null,
+      "proof": null
+    },
+    "board": null,
+    "axes": [],
+    "adapters": [],
+    "probe_mask": 0,
+    "probes": [
+      {
+        "name": "cloudflare_js",
+        "url": "https://sovos-rooted-evidence-lab-20261203.nicholastempleman.workers.dev/variant/0",
+        "expected_sha256": "a3312bd37c90c21d489456d319ef4f010916a140897624e8a2bddb08c07981ca",
+        "observed_sha256": null,
+        "state": "UNOBSERVABLE"
+      },
+      {
+        "name": "cloudflare_rust",
+        "url": "https://sovos-rust-root-growth-lab.nicholastempleman.workers.dev/growth/0",
+        "expected_sha256": "d1fde1ef0ace78db3a740ba3223a84880151bf0788e4b3be8a2759a163cd0641",
+        "observed_sha256": null,
+        "state": "UNOBSERVABLE"
+      },
+      {
+        "name": "huggingface_python",
+        "url": "https://nicholastempleman-sovos-rooted-evidence-lab.hf.space/variant/0",
+        "expected_sha256": "a3312bd37c90c21d489456d319ef4f010916a140897624e8a2bddb08c07981ca",
+        "observed_sha256": null,
+        "state": "UNOBSERVABLE"
+      }
+    ],
+    "interoperability": "HOLD",
+    "execution_authority": false,
+    "production_release_authority": false,
+    "new_model_measurements": 0,
+    "scope": "READ_ONLY_PUBLIC_SOURCE_RECONCILIATION_AND_SYNTHETIC_INTEROP_PROBES",
+    "scheduled_at": "2026-12-03T04:00:01.000Z",
+    "trigger_kind": "SCHEDULED",
+    "predecessor_sha256": null,
+    "changed_sources": [],
+    "last_observed_sources": {},
+    "missed_slots": null
+  }
+}

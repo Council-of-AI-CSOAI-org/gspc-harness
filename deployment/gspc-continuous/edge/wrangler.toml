@@ -1,0 +1,13 @@
+name = "gspc-continuous-research-20261203"
+main = "index.mjs"
+compatibility_date = "2026-12-03"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "gspc-continuous-research-20261203"
+database_id = "__D1_DATABASE_ID__"

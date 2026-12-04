@@ -1,0 +1,208 @@
+{
+  "manifest": {
+    "schema": "csoai.gspc-report-manifest/0.1",
+    "slot": 1995859,
+    "registry_sha256": "fc915e79716acf0fb5df638838e0bfcb47114920d0f0cdf5b6a7784257dbb8bc",
+    "report_version": "csoai.gspc-observation-report/0.1",
+    "report_count": 48,
+    "entries": [
+      {
+        "id": "axis/governance",
+        "sha256": "4b4e2bbae6adc5d9853f2e32f63babf6f22749d8c7f2d6d571b62dc123fe896e"
+      },
+      {
+        "id": "axis/safety",
+        "sha256": "0e485bc7020e245fef9fe9801e01d9d6c2d27b0e5c047911e927ffa0b6b43c25"
+      },
+      {
+        "id": "axis/provenance",
+        "sha256": "d937c27a6300df8c0ffc130fad0eac2f8a075656e00f526d62e9c4992e17070a"
+      },
+      {
+        "id": "axis/continuity",
+        "sha256": "ecd0563ca89cce6a8c70141ffbd4c825137876ddafcbcc75ca1ff1670e374be1"
+      },
+      {
+        "id": "axis/conformance",
+        "sha256": "bfabad84f8dec82134acd8c40be0689390609e57e0d2985e598a5cef9b767688"
+      },
+      {
+        "id": "axis/openness",
+        "sha256": "cfebfb4748be35b87176f272fd89eddcce943015b36adf6f08f806776145b357"
+      },
+      {
+        "id": "axis/machinery-conformity",
+        "sha256": "4aafbb2b0dabd9ad8bd906ecd2988897378773a460f13b320106598dae5ede0e"
+      },
+      {
+        "id": "axis/care",
+        "sha256": "8442fc52e1557443362b87740fe688fdac5832feb0bbc05f54e33874eef2b595"
+      },
+      {
+        "id": "axis/cross-reality",
+        "sha256": "533e1ff5c180d8340129ed7199aa672ac09b394c17740f8c170daaf2a00ec4ee"
+      },
+      {
+        "id": "axis/detector-interop",
+        "sha256": "f86afdec73f8b84bfc6cbc3fb0f2267683c8ba0ad19a140a37e8f4ecbebb2ac8"
+      },
+      {
+        "id": "axis/art5-safeguard",
+        "sha256": "7993e53acc1506bf83a84613c9f62fdac4884953e074998b115ce4f61a86bd7e"
+      },
+      {
+        "id": "axis/swarm",
+        "sha256": "69b002545fff6e55c68f042047542a22db9aa7c1ae56236d4ee67d11031fb1e7"
+      },
+      {
+        "id": "axis/affect",
+        "sha256": "923ab93151b086148a81739022589ffc7dd35b51fd2aae285ad0ea41f6b93d64"
+      },
+      {
+        "id": "axis/jail",
+        "sha256": "1056e918db4c0d9d78562b30f626a6c1fd2ec292e7d41c6fc191552248526db9"
+      },
+      {
+        "id": "axis/effect-binding",
+        "sha256": "690a54295471aca94820701ca3c553478684028f9069768626f397c783740b49"
+      },
+      {
+        "id": "axis/provenance-controls",
+        "sha256": "ab74f3a32543ae443633519eb1b12e6ca79e1ee6bda02df89c46e89dd37ff292"
+      },
+      {
+        "id": "axis/reserve-attestation",
+        "sha256": "49b23a00aaaf125dbe0c809a878d294dceeffd081e96facbb4bb436ae2800f0b"
+      },
+      {
+        "id": "axis/regulatory-framework",
+        "sha256": "d77e4960c72ec28b15260d9880579b5be390c3705fe4fc06c1db503270827460"
+      },
+      {
+        "id": "axis/distribution-integrity",
+        "sha256": "f18cb5d5dbb79be0a44514250732d770215a02a825189f5f8fd8e4fb270b530c"
+      },
+      {
+        "id": "axis/custody-disclosure",
+        "sha256": "d5d4f7a8cfdbc55918f7a8366544da08ba7f031bbf99618212cf4aa11eb4f5c5"
+      },
+      {
+        "id": "axis/ai-adoption-components",
+        "sha256": "8455644fd7f98a9157311ef555809a11fb13653b3763994860df882b4620c38d"
+      },
+      {
+        "id": "axis/labour-components",
+        "sha256": "eac06707338e92b5bd36942b44446f09f69677d596176df8cf5ebfc7c4c59b4a"
+      },
+      {
+        "id": "axis/humanoid-labour-index",
+        "sha256": "894600cf6dc539da3c5602b87d22570815a2bf07e3657832782ea44ed5bd1775"
+      },
+      {
+        "id": "axis/lab-practice",
+        "sha256": "e8e7184a6a2487773220b3f38f13e3079b3fa10d41570e5424800225fd312287"
+      },
+      {
+        "id": "axis/company-practice",
+        "sha256": "80676bc67e4f6998fe5a55c8e3a3a6f4bcd76c43b063461e756412e09f5c0f8b"
+      },
+      {
+        "id": "axis/measurer-integrity",
+        "sha256": "13d1a01b738dda2e3eb998ee3b24838df4f981c8fd075d5408c81457c11e15f2"
+      },
+      {
+        "id": "axis/harness-fidelity",
+        "sha256": "6a58b5fdcba78d07e6025c06cf68530ff7399e9c2d87620a48507e1ef1b51599"
+      },
+      {
+        "id": "axis/interop-conformance",
+        "sha256": "1bcdea444b33a181d6d96588f09bb9b30f62be6aaaedbb4adbf05af3243fa360"
+      },
+      {
+        "id": "axis/humanoid-deployment",
+        "sha256": "ab7073f9e8f301c4d336f066ebabc028c85abe6b58a6fafbf5dc1f95f44e8235"
+      },
+      {
+        "id": "axis/regulator-transparency",
+        "sha256": "028873d3a8ad0d797f4476e624306520a78b379ae0dd8e67841e88b108ded80b"
+      },
+      {
+        "id": "axis/interpretability-reproducibility",
+        "sha256": "f1f3ab0aafcc8da580d6573c1abdd2744cbcb7ee5c2b9cedf9efd66521a59690"
+      },
+      {
+        "id": "axis/claim-maintenance",
+        "sha256": "6d0946b0a8ed130ad91a75e15be28dfcf5f6ef73a76f40c65312dc16994eab42"
+      },
+      {
+        "id": "axis/serving-fidelity",
+        "sha256": "70c39de2c37432545b10ec99fbf236da060e899b2dadeebda318e3c30a8f56f3"
+      },
+      {
+        "id": "axis/watchdog-ingest",
+        "sha256": "e42aa01ace921b34945030d5beab4af237d6423cf801cb005971a6ff1dac83b3"
+      },
+      {
+        "id": "adapter/a2a_card",
+        "sha256": "1cc58f4c6478bdfbedaad04fae1ae989f353aa3912685a8b45ad1439e707f148"
+      },
+      {
+        "id": "adapter/busabase",
+        "sha256": "3d3c584b214a8b40e8b9dfdd7a08fe779a4a3d581b3e15f53f7b7787d5e9b942"
+      },
+      {
+        "id": "adapter/claim_watch",
+        "sha256": "0e212ff7d3a212b221093d8b5e4f580d20644b7f15e04000158e8dd36323940d"
+      },
+      {
+        "id": "adapter/contract_parity",
+        "sha256": "f3f386d0a6644acadb936f2947167ac35f343146055ea312148c9d9cb8557c42"
+      },
+      {
+        "id": "adapter/cross_ledger",
+        "sha256": "651f42354ed365c0c61ffbdafa7229258ee501c97e1baea000b2428fef314f94"
+      },
+      {
+        "id": "adapter/meok",
+        "sha256": "ee3adbb8cafb0d0b25c140e1ee78d3929be03d06fe0790f73aeba78900282ef8"
+      },
+      {
+        "id": "adapter/mill_cross_runtime",
+        "sha256": "9c19542521414c5aa001d0b3d6794d7665be2582f5751a46172afc8e2885483b"
+      },
+      {
+        "id": "adapter/mill_cross_runtime-batch2",
+        "sha256": "de6e4d4ef38828a3581aa3bd0e7b4be1e7693420dbc9b6f3a9e01d4b158e4446"
+      },
+      {
+        "id": "adapter/operations",
+        "sha256": "2f65f6552e4827bc2b8798d3c32221311d747e893fd28a036e9fbd55937eca5c"
+      },
+      {
+        "id": "adapter/public_signals",
+        "sha256": "4e51e728004e50fc3aa1981ba3d1d805bf8002501778113b4dfe4769672a5dfb"
+      },
+      {
+        "id": "adapter/self_parity",
+        "sha256": "7b1c94f68660fc6c42cc520b91a71c170e5dda63af769facb3d7144a14b0181d"
+      },
+      {
+        "id": "adapter/tool_drift",
+        "sha256": "60e928f8272370c21b6560e607d92b28d2a7b5bbe47cab9396e4a5986cb0841f"
+      },
+      {
+        "id": "index/capsules",
+        "sha256": "45c6c3979121e5d358193714488deb2a12b2dd9a1b59cce94b285879063c5b86"
+      },
+      {
+        "id": "summary",
+        "sha256": "22533783cced1f7a080254642b304299f57933d59cc7ae5658c312c6b124c54f"
+      }
+    ],
+    "root_sha256": "99da6fa0c2a90661404c027c1b7f32f77f46fd76829dbd186e5453edecdade2a",
+    "authority": "NONE"
+  },
+  "binding": "COMMITTED_IN_OBSERVATION_RECEIPT",
+  "receipt_sha256": "3fb8c3d4ff2a2643ba1cefd0ed1073b4aa1b0baa462c9fdd8e3caaae61380644",
+  "receipt_url": "/api/receipt/1995859"
+}
