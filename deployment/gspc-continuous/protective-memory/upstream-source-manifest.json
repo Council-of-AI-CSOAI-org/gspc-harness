@@ -1,0 +1,17 @@
+{
+  "source_repo": "https://github.com/CSOAI-ORG/councilof-ai",
+  "source_revision": "40d8bc913eea2d8cfa728e8833f6aecc6bb13186",
+  "files": {
+    "upstream/LICENSE": "d1c9de1ba9d7b4cdb5b2ba02270b92522a40be9a947864a2bb4311bc93f58fa9",
+    "upstream/event.py": "500a164f517b888d06e03e1456c3814b3d4e9c51c5d5b67a24727fbc5e52b220",
+    "upstream/governance/charter-map.json": "3cf5ee5aab1a1f363e539c5dcfbb6180e934d8b23fe3f3c108e2fa8898409cff",
+    "upstream/governance/constitutional-harness.json": "3dcf79a7526785324ef15deaa40adabc5e77fbc99c4ebd089309d948c3c3e32e",
+    "upstream/governance/working-groups.snapshot.json": "7c74712ad0f7d7c62375c3063a9ba67ef7b2ea792012c29c3f5ea33a1a3cfce8",
+    "upstream/memory_venturi.py": "fee33861233dec6b7e89dbbf91582c0016c9538dd257f796ab9cef493fe1bebc",
+    "upstream/render/__init__.py": "e9d532d063ca7ee49e68d0ad2d48c7fc89655a1517017dec8f6d488e0e059721",
+    "upstream/render/ocsf.py": "98b767e9a2be9ee3df6083580c2dccc47c55ebf42abfb1af3c3d4f5159c1d20f",
+    "upstream/render/otel.py": "b69cece4bbeae61e84a8b2af597f44757c767925020a32c80874cd94c2a52cce",
+    "upstream/test_memory_venturi.py": "69aa9902114a0639b68c758453bdb5b01cf4ead3d06e733ab914f06aa827c7db",
+    "upstream/test_targeted_invalidation.py": "80bf5fd89722190f70d5462bd5e758a7e06846dc6ae2198ac956f81b57174a3a"
+  }
+}

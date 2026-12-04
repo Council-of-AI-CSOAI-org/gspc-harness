@@ -1,0 +1,12 @@
+{
+  "schema": "csoai.protective-memory-edge-replay/0.1",
+  "axis_count": 34,
+  "scenarios": 43,
+  "disposition_matches": 2924,
+  "event_hashes_verified": 44,
+  "carrier_identity_matches": 88,
+  "event_head_sha256": "e142af965bc87d38e250210d6a109cb127164888a13e4f69260e548a9b456d5b",
+  "source_observation_sha256": "d746fc6d47a3a4d36410f30b6e9c713431c466c99ee3cc855dc512ae8025f538",
+  "scope": "REPLAY_OF_RECORDED_LAB_OUTPUTS_NOT_LIVE_VENDOR_TELEMETRY_OR_CACHE_EXECUTION",
+  "production_authority": false
+}
