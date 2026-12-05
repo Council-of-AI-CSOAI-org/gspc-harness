@@ -1,0 +1,115 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "batch/v1",
+      "kind": "Job",
+      "metadata": {
+        "name": "gspc-runner-notinject",
+        "labels": {
+          "app": "gspc-runner-notinject",
+          "research": "true"
+        },
+        "annotations": {
+          "csoai.org/state": "HOLD_FOR_REVIEW",
+          "csoai.org/note": "Unsigned research candidate. Created suspended."
+        }
+      },
+      "spec": {
+        "suspend": true,
+        "backoffLimit": 0,
+        "completions": 1,
+        "parallelism": 1,
+        "activeDeadlineSeconds": 1800,
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "gspc-runner-notinject",
+              "research": "true"
+            }
+          },
+          "spec": {
+            "restartPolicy": "Never",
+            "automountServiceAccountToken": false,
+            "enableServiceLinks": false,
+            "securityContext": {
+              "runAsNonRoot": true,
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            },
+            "containers": [
+              {
+                "name": "runner",
+                "image": "registry.invalid/replace-with-your-build/gspc-runner@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+                "imagePullPolicy": "IfNotPresent",
+                "args": [
+                  "run",
+                  "--inputs",
+                  "/opt/app-root/inputs",
+                  "--out",
+                  "/out"
+                ],
+                "env": [
+                  {
+                    "name": "HOME",
+                    "value": "/tmp"
+                  },
+                  {
+                    "name": "GSPC_IMAGE_DIGEST",
+                    "value": "sha256:0000000000000000000000000000000000000000000000000000000000000000"
+                  }
+                ],
+                "securityContext": {
+                  "allowPrivilegeEscalation": false,
+                  "readOnlyRootFilesystem": true,
+                  "runAsNonRoot": true,
+                  "capabilities": {
+                    "drop": [
+                      "ALL"
+                    ]
+                  }
+                },
+                "resources": {
+                  "requests": {
+                    "cpu": "1",
+                    "memory": "1Gi"
+                  },
+                  "limits": {
+                    "cpu": "2",
+                    "memory": "3Gi"
+                  }
+                },
+                "volumeMounts": [
+                  {
+                    "name": "out",
+                    "mountPath": "/out"
+                  },
+                  {
+                    "name": "tmp",
+                    "mountPath": "/tmp"
+                  }
+                ]
+              }
+            ],
+            "volumes": [
+              {
+                "name": "out",
+                "emptyDir": {
+                  "sizeLimit": "64Mi"
+                }
+              },
+              {
+                "name": "tmp",
+                "emptyDir": {
+                  "sizeLimit": "64Mi"
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}
