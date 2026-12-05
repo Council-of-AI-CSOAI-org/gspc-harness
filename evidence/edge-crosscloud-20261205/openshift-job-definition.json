@@ -1,0 +1,60 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "csoai-edge-crosscloud-replay-20261205",
+    "namespace": "nicholastempleman-dev",
+    "labels": {
+      "app.kubernetes.io/name": "csoai-edge-crosscloud-replay",
+      "app.kubernetes.io/part-of": "csoai",
+      "csoai.org/proof-level": "staging-readonly"
+    }
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "ttlSecondsAfterFinished": 86400,
+    "activeDeadlineSeconds": 180,
+    "template": {
+      "metadata": {
+        "labels": {
+          "app.kubernetes.io/name": "csoai-edge-crosscloud-replay"
+        }
+      },
+      "spec": {
+        "restartPolicy": "Never",
+        "containers": [
+          {
+            "name": "receiver",
+            "image": "registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524",
+            "command": [
+              "node",
+              "-e",
+              "(async()=> {\n const pinnedCommit=\"ca2c7885c6f1dfdf949fec8e4f330b1ddefd56d1\";\n const expectedSourceSha=\"b8ad82fe80a13f2ecb4a58b91a6ca19797253f7945acb44aff6785c36aa261c2\";\n const githubUrl=\"https://raw.githubusercontent.com/Council-of-AI-CSOAI-org/gspc-harness/\"+pinnedCommit+\"/edge-receiver/src/verify.js\";\n const workerUrl=\"https://csoai-evidence-receiver-staging.nicholastempleman.workers.dev/v1/verify/corrections\";\n async function load(url,limit) {\n  const response=await fetch(url,{redirect:\"manual\",headers:{accept:\"application/json\"},signal:AbortSignal.timeout(12000)});\n  if(response.status!==200) throw Error(\"source-status-\"+response.status);\n  const raw=await response.arrayBuffer();\n  if(raw.byteLength>limit) throw Error(\"source-over-size\");\n  return JSON.parse(new TextDecoder(\"utf-8\",{fatal:true}).decode(raw));\n }\n const codeResponse=await fetch(githubUrl,{redirect:\"manual\",signal:AbortSignal.timeout(12000)});\n if(codeResponse.status!==200)throw Error(\"source-code-unavailable\");\n const code=await codeResponse.text();\n const sourceDigest=Array.from(new Uint8Array(await crypto.subtle.digest(\"SHA-256\",new TextEncoder().encode(code)))).map(v=>v.toString(16).padStart(2,\"0\")).join(\"\");\n if(sourceDigest!==expectedSourceSha)throw Error(\"pinned-source-code-digest-mismatch\");\n const mod=await import(\"data:text/javascript;base64,\"+Buffer.from(code).toString(\"base64\"));\n const [source,did]=await Promise.all([load(mod.PINNED.sourceUrl,750000),load(mod.PINNED.keyUrl,20000)]);\n const verified=await mod.verifyCorrections(source,did);\n if(verified.status!==\"PASS_PINNED_SOURCE_AND_SIGNATURE\"||!verified.ed25519Verified)throw Error(\"redhat-local-cryptographic-verifier-failed\");\n const workerResponse=await fetch(workerUrl,{redirect:\"manual\",signal:AbortSignal.timeout(15000)});\n if(workerResponse.status!==200)throw Error(\"cloudflare-worker-http-\"+workerResponse.status);\n const edge=await workerResponse.json();\n if(edge.status!==\"PASS_PINNED_SOURCE_AND_SIGNATURE\"||edge.verifiedContentSha256!==verified.verifiedContentSha256||edge.correctionCount!==verified.correctionCount)throw Error(\"cross-cloud-receipt-disagreement\");\n const result={schema:\"csoai.cross-cloud-verifier-replay/0.1\",observedAt:new Date().toISOString(),host:\"RED_HAT_OPENSHIFT_DEV_SANDBOX\",containerImage:\"registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524\",verifierGitCommit:pinnedCommit,verifierSourceSha256:sourceDigest,cloudflareWorkerUrl:workerUrl,cloudflareHttpStatus:workerResponse.status,correctedBodySha256:verified.verifiedContentSha256,correctionCount:verified.correctionCount,redhatEd25519Verified:verified.ed25519Verified,cloudflareEd25519Verified:edge.ed25519Verified,match:true,independentOrganisation:false,scittReceiptVerified:false,appendOnlyConsistencyVerified:false,realHumanApproval:\"NOT_OBTAINED\",newCouncilRootSigned:false,x402Payment:\"NOT_ATTEMPTED\"};\n console.log(JSON.stringify(result));\n})().catch(e=>{console.error(JSON.stringify({schema:\"csoai.cross-cloud-verifier-replay/0.1\",result:\"HOLD\",reason:String(e.message).slice(0,140)}));process.exitCode=2});"
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              },
+              "limits": {
+                "cpu": "250m",
+                "memory": "256Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
