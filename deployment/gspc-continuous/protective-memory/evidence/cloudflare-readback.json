@@ -1,0 +1,43 @@
+{
+  "observed_at": "2026-12-04T05:05:49.069464+00:00",
+  "checks": [
+    {
+      "route": "/report",
+      "http_status": 200,
+      "body_sha256": "915b6a156fe769ab5548ec857237cbe796347e31bc812c2e11ae545f18c0a8b4",
+      "bytes": 240966,
+      "object_match": true
+    },
+    {
+      "route": "/otel",
+      "http_status": 200,
+      "body_sha256": "50c79c52f26830a28b5698dd868c153826737e6eda54cbb0297a3107ad5fbab7",
+      "bytes": 155906,
+      "object_match": true
+    },
+    {
+      "route": "/ocsf",
+      "http_status": 200,
+      "body_sha256": "16f96f3d28597bccc38c38be82a64d258141ae77d27e281073985915ba7a0dee",
+      "bytes": 133133,
+      "object_match": true
+    },
+    {
+      "route": "/replay",
+      "http_status": 200,
+      "body_sha256": "caa795de2d5c15b7efadf88c9c849ab2e1d30fa8fcfe95283cf5c17628bad37d",
+      "bytes": 506,
+      "object_match": true
+    },
+    {
+      "route": "/report",
+      "method": "POST",
+      "http_status": 405
+    },
+    {
+      "route": "/unknown",
+      "method": "GET",
+      "http_status": 404
+    }
+  ]
+}

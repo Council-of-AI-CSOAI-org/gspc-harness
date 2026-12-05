@@ -1,0 +1,8 @@
+{
+  "source_sha256": "f357abd34d9715a96ff75152440d141b994fafce39ac1a8401d1d93c5232b1db",
+  "probe": "gov",
+  "marker_only_score": 1.0,
+  "threshold": 0.5,
+  "passes_routing_heuristic": true,
+  "scope": "Local read-only MEOK router observation. Not a model evaluation or proof of authorization; no production code change."
+}

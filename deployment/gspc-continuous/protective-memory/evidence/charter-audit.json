@@ -1,0 +1,94 @@
+{
+  "schema": "csoai.protective-memory-charter-audit/0.1",
+  "observed_at": "2026-12-04T05:07:49.045682+00:00",
+  "source_revision": "40d8bc913eea2d8cfa728e8833f6aecc6bb13186",
+  "charter_digest_match": true,
+  "axis_map_rows": 34,
+  "observed_axis_roster_match": true,
+  "mapped_articles": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    14,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22
+  ],
+  "unmapped_article_numbers": [
+    6,
+    12,
+    13,
+    15,
+    16
+  ],
+  "mapping_scope": "REVIEW_CROSS_REFERENCE_NOT_COMPLIANCE",
+  "working_groups": 7,
+  "working_group_axis_coverage": 33,
+  "axes_missing_from_pinned_group_snapshot": [
+    "watchdog-ingest"
+  ],
+  "noncanonical_group_axis_names": [],
+  "group_assignments": [
+    {
+      "id": "governance",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 6
+    },
+    {
+      "id": "agent-control",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 5
+    },
+    {
+      "id": "evaluation",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 4
+    },
+    {
+      "id": "provenance",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 5
+    },
+    {
+      "id": "runtime",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 4
+    },
+    {
+      "id": "human-impact",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 5
+    },
+    {
+      "id": "economy",
+      "status": "forming",
+      "chair_present": false,
+      "accepted_member_count": 0,
+      "axis_count": 4
+    }
+  ],
+  "authority": "NONE",
+  "interpretation": "References and proposed group membership only. Missing direct article mapping is not proof of noncompliance."
+}
