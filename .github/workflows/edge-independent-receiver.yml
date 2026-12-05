@@ -6,6 +6,8 @@ on:
       - "docs/EDGE_RECV_01_CROSS_RUNTIME_RECEIVER.md"
       - "docs/EDGE_RECV_02_LIVE_CROSS_CLOUD_PROOF.md"
       - "docs/ASSURANCE_ACCEPTANCE_V1_REPORT.md"
+      - "docs/ASSURANCE_ACCEPTANCE_LIVE_20261205.md"
+      - "evidence/assurance-acceptance-20261205/**"
       - "evidence/edge-crosscloud-20261205/**"
       - ".github/workflows/edge-independent-receiver.yml"
   workflow_dispatch:

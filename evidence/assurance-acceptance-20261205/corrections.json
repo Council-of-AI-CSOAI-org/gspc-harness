@@ -1,0 +1,38 @@
+{
+  "schema": "csoai.edge-verification-result/0.1",
+  "status": "PASS_PINNED_SOURCE_AND_SIGNATURE",
+  "evidenceType": "REAL_PUBLIC_SIGNED_CORRECTIONS_SNAPSHOT",
+  "correctionCount": 97,
+  "verifiedContentSha256": "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+  "attestationSignedAt": "2026-11-24T00:55:02Z",
+  "signedBodyBytes": 259333,
+  "issuerDid": "did:web:csoai.org#board-attestation-1",
+  "issuerPublicKeyPinned": true,
+  "ed25519Verified": true,
+  "sourceHeadChangedFromPinnedHistory": false,
+  "independentOperatorVerified": false,
+  "longitudinalAppendOnlyProven": false,
+  "scittRfc9943ReceiptVerified": false,
+  "humanApproval": "NOT_ASSESSED",
+  "newRootCeremony": "NOT_PERFORMED",
+  "downstreamCapsuleAccepted": false,
+  "x402Payment": "NOT_ATTEMPTED",
+  "unsignedFields": [
+    "signature",
+    "signature_state",
+    "signature_check",
+    "correction_latency",
+    "note",
+    "fix_requires"
+  ],
+  "limitations": [
+    "Valid issuer signature does not prove truth, completeness or legal compliance",
+    "A new signed head requires source-change/human review and consistency evidence",
+    "The API issuer and this verifier are both controlled by Council-associated accounts",
+    "Source signing is not a SCITT transparency receipt or outside-party acceptance"
+  ],
+  "verifiedAt": "2026-12-05T02:34:09.283Z",
+  "sourceUrl": "https://councilof.ai/api/corrections",
+  "didUrl": "https://csoai.org/.well-known/did.json",
+  "comparisonHead": "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574"
+}
