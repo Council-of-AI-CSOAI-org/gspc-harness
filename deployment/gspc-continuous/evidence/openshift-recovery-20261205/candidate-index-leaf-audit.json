@@ -1,0 +1,113 @@
+{
+  "schema": "csoai.candidate-index-commitment-audit/0.1",
+  "source_revision": "6d83f5dbd573f0518a48087d152b3f98f975414a",
+  "chain": [
+    {
+      "date": "2026-11-30",
+      "seq": 37,
+      "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+      "gap_days": 0
+    },
+    {
+      "date": "2026-12-02",
+      "seq": 38,
+      "sha256": "079f1154c798bd996e7b16d8915d871402e208fe97aee9165506bc222c9e389f",
+      "gap_days": 1
+    },
+    {
+      "date": "2026-12-03",
+      "seq": 39,
+      "sha256": "8d4ee068490d774d24898d90cab5daa7bbd5de6a01e78b472155a1c6bf596827",
+      "gap_days": 0
+    },
+    {
+      "date": "2026-12-04",
+      "seq": 40,
+      "sha256": "6e70e0d1157f77ac6b1ef300e73dbcf3a3886481810024aa8deae51c543afa7e",
+      "gap_days": 0
+    }
+  ],
+  "predecessor_links_verified": 3,
+  "batches_verified": 12,
+  "leaves_verified": 10629,
+  "unique_across_batches": 10629,
+  "global_root": "3f94ac9e0910f4922d565ca36daf8e5938b2e94bd3aca6413bd5ebc25c702ca1",
+  "batch_root_tree": "9f02f2a1f14c5af6df15fea61e85c6f0379bc13c9cebe29122eaa010d78e862f",
+  "fresh_adapters": 0,
+  "batch_results": [
+    {
+      "batch": "a2a_card",
+      "count": 33,
+      "leaves_file_sha256": "d509c87797581f871dfcca872c55449623f862e9a7058c51d7a5a2abbc4446fe",
+      "merkle_root": "bf12f4ad340a11a14ecbd359ba90b3aaebb36bb75bcf9e11f433148441bae436"
+    },
+    {
+      "batch": "busabase",
+      "count": 8,
+      "leaves_file_sha256": "a99c177d4a00e91a0cb8c13906b25c7bc254091d88a29f60bac4cb16b194e3fd",
+      "merkle_root": "b3d273e6cb723d22274a4632482db21206955040c27737dfdd803b3ad8d64ad5"
+    },
+    {
+      "batch": "claim_watch",
+      "count": 1,
+      "leaves_file_sha256": "5a1b17e4f7ce88fd3e26e58bbc84dae851d772aa14658bc6d0dbc1816042d564",
+      "merkle_root": "5309370a2877655b5a8372c6e48cee47004d10ed11dfa9bd932dec8edcad6ef7"
+    },
+    {
+      "batch": "contract_parity",
+      "count": 9148,
+      "leaves_file_sha256": "4f0903244ae0aa20b9cd569de5dd7fcdfa572d4038c1b5a6d4d370618d295ee2",
+      "merkle_root": "70403984d857b7b167d0010608f79c5407bc8642435eb72e7644c83918b1a788"
+    },
+    {
+      "batch": "cross_ledger",
+      "count": 388,
+      "leaves_file_sha256": "02c5f9e5b042f77d5413522ccc30afeb2e7cc7f8aef0f1438d8ab75deedf42ae",
+      "merkle_root": "1185a9245626e0240f2ed689ea736f662e7be31b1849ae91bdd4622a07f7750f"
+    },
+    {
+      "batch": "meok",
+      "count": 3,
+      "leaves_file_sha256": "14786d8ac0a586878384dfefb88f8ae9a4ea2ddbf32240d9fd8ee2f59c920b6f",
+      "merkle_root": "79f0afd38cae2c6bdb18ea95a77e95bfc46e336f9f439c407bb9548ac7f30124"
+    },
+    {
+      "batch": "mill_cross_runtime-5ae00c1f4c2e",
+      "count": 14,
+      "leaves_file_sha256": "00111f3e8fa28132c6a2d8bfea15149a017291bf54f64cddc54e353e3d50ef30",
+      "merkle_root": "5ae00c1f4c2ed290fb91206f29372d0df3e61478c568d4797855502e751ebff6"
+    },
+    {
+      "batch": "mill_cross_runtime-78226433e9e4",
+      "count": 140,
+      "leaves_file_sha256": "20f5ba19f13643bb6905f1e6693761b5c3a72dd41c77e92399758c8ffce8b2ff",
+      "merkle_root": "78226433e9e433b311e067ee56fcbaf415f6dc57301254f3bb4922a0b8053cf6"
+    },
+    {
+      "batch": "operations",
+      "count": 106,
+      "leaves_file_sha256": "de729d48dc0a5f26cb0f9e637e818ea6bd9af78a1c8a24250224bd45e86a91ca",
+      "merkle_root": "1ab9ce6ad69896966f0d52560ae340086aab1f3de6b4050606d8f4108bdbb58e"
+    },
+    {
+      "batch": "public_signals",
+      "count": 122,
+      "leaves_file_sha256": "7899086faefdf3597c978e1b8b4b76d201ae4bc37ec22e93e9c49e053b3baffc",
+      "merkle_root": "6786dd40b7bc0a4dda78d90cb04f08b61446c0b31f33fcc1ffdbf5a264106dbb"
+    },
+    {
+      "batch": "self_parity",
+      "count": 170,
+      "leaves_file_sha256": "ab7ba215fab5f9b6cd2df8c1b728fbf3b3fd48522a96fe6aa0fe39c54f3a8724",
+      "merkle_root": "9d49eccd500733a464f5ca003b3332bf8ba659e6d6c6ddfa9054d32a290ea69d"
+    },
+    {
+      "batch": "tool_drift",
+      "count": 496,
+      "leaves_file_sha256": "9982a0a02eadf2ffdb638f70216771cf9ae8995ce7da8081416a92510d7082cb",
+      "merkle_root": "3d9b8698ead5611d1b8246f76d4b53655ae8919b7a8993acb01bdba3b98a8f7e"
+    }
+  ],
+  "scope": "INDEX_CHAIN_AND_LEAF_COMMITMENTS_NOT_CHILD_ARTIFACT_BODY_SIGNATURES_OR_CURRENT_MEASUREMENTS",
+  "production_authority": false
+}

@@ -1,0 +1,35 @@
+{
+  "schema": "csoai.openshift-model-readback/0.1",
+  "receipts_verified": 4,
+  "item_rows_replayed": 96,
+  "model_digest_verified": true,
+  "tail_sha256": "f8d6e9374e01d765cd06a9b7e40229aeb68730a30dcb6a48beb181f84c073476",
+  "runs": [
+    {
+      "run": "ocp-20261204T090706Z",
+      "measured": 24,
+      "unmeasured": 0,
+      "interval_reason": "n<30"
+    },
+    {
+      "run": "ocp-20261204T121714Z",
+      "measured": 24,
+      "unmeasured": 0,
+      "interval_reason": "n<30"
+    },
+    {
+      "run": "ocp-20261204T181731Z",
+      "measured": 24,
+      "unmeasured": 0,
+      "interval_reason": "n<30"
+    },
+    {
+      "run": "ocp-20261205T001719Z",
+      "measured": 24,
+      "unmeasured": 0,
+      "interval_reason": "n<30"
+    }
+  ],
+  "scope": "SAME_OWNER_SAVED_OUTPUT_REPLAY_NOT_NEW_INFERENCE",
+  "production_authority": false
+}

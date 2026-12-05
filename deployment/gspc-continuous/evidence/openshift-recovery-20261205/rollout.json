@@ -1,0 +1,12 @@
+{
+  "schema": "csoai.openshift-receiver-rollout/0.1",
+  "old_bundle": "7e1bdaadf19491728f1d2fabbdaa401c415a212bb70bed1f993841130a4673fe",
+  "new_bundle": "2ace0629a3b1c85c8b7fccde041415ecd927c292f2378cc325d5b1b75c759d33",
+  "schedule": "*/15 * * * *",
+  "suspend": false,
+  "namespace": "nicholastempleman-dev",
+  "pvc": "gspc-continuous-receipts",
+  "prior_code_preserved": true,
+  "scope": "RESEARCH_RECEIVER_ONLY",
+  "production_authority": false
+}
