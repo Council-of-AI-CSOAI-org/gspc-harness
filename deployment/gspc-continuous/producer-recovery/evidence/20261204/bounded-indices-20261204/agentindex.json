@@ -1,0 +1,87 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:49Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:44Z",
+      "method": "GET",
+      "n_bytes": 15105,
+      "note": "robots.txt",
+      "sha256": "64f5ddd69a7e0461ed60725a4515ab9e6bbfad6bcc157eef4d4a27d56b829867",
+      "status": 404,
+      "url": "https://www.agentindex.ai/robots.txt"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:45Z",
+      "method": "GET",
+      "n_bytes": 63010,
+      "note": "agentindex control+",
+      "sha256": "caf08748f705f9dcb0183adcece565d80b4a537174a87e1ae88bf26a4bf5a2eb",
+      "status": 200,
+      "url": "https://www.agentindex.ai/site/airbnb.com"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:46Z",
+      "method": "GET",
+      "n_bytes": 11973,
+      "note": "agentindex control-",
+      "sha256": "3ab774be6ecc3d230edd171b730bf50141d5b15d4083a254dc316ee1d69e1ff4",
+      "status": 404,
+      "url": "https://www.agentindex.ai/site/no-such-host-csoai-control.invalid"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:47Z",
+      "method": "GET",
+      "n_bytes": 11850,
+      "note": "agentindex",
+      "sha256": "463f9d069d7929716db6698d73877b37ff7580fd7c2e4ef0a5d2d71f9e1db0a4",
+      "status": 404,
+      "url": "https://www.agentindex.ai/site/councilof.ai"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:48Z",
+      "method": "GET",
+      "n_bytes": 11835,
+      "note": "agentindex",
+      "sha256": "1088044e519dc19ecbf76655b7a62fb08feba45d5ac8a6cd1d9c25e181198fd4",
+      "status": 404,
+      "url": "https://www.agentindex.ai/site/csoai.org"
+    }
+  ],
+  "id": "agentindex",
+  "index": {
+    "applies_to_kinds": [
+      "a2a-agent-card"
+    ],
+    "frame": "per-site page /site/<host> for each of our hosts; positive control /site/airbnb.com must be 200 and a nonsense host must be 404, else the presence probe proves nothing",
+    "id": "agentindex",
+    "listings": [],
+    "name": "AgentIndex (agentindex.ai)",
+    "notes": [],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "public HTML directory with per-site pages; no keyless API",
+      "sha256": "caf08748f705f9dcb0183adcece565d80b4a537174a87e1ae88bf26a4bf5a2eb",
+      "status": 200,
+      "url": "https://www.agentindex.ai/site/airbnb.com"
+    },
+    "orphan_listings": [],
+    "positive_control": {
+      "airbnb.com": 200,
+      "holds": true,
+      "nonsense": 404
+    },
+    "read_state": "COMPLETE"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:44Z",
+  "wire_attempts": 5
+}

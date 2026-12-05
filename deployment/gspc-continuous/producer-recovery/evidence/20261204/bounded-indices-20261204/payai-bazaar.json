@@ -1,0 +1,128 @@
+{
+  "blocked": 0,
+  "budget_exhausted": true,
+  "ended_at": "2026-12-04T05:43:50Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:35Z",
+      "method": "GET",
+      "n_bytes": 3803004,
+      "note": "payai-bazaar",
+      "sha256": "b35e72a2a52c1bee0d34520e2d68e50896635d2209f2710d1dd00a752bcd4c10",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=0"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:37Z",
+      "method": "GET",
+      "n_bytes": 2497579,
+      "note": "payai-bazaar",
+      "sha256": "048db809436ca1160e5efce7cbc3440c6cef1ffcdac32a01ae0054087c788b61",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=1000"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:38Z",
+      "method": "GET",
+      "n_bytes": 3212297,
+      "note": "payai-bazaar",
+      "sha256": "ca26528dd9551fe9b48933abef05a4814fc8aef5000bcd30966856f2b24c1c9c",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=2000"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:40Z",
+      "method": "GET",
+      "n_bytes": 2794853,
+      "note": "payai-bazaar",
+      "sha256": "b782bc29e49a85f71dbe5e70369e497ad5413fdec2d3629f6544c431186fcedc",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=3000"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:42Z",
+      "method": "GET",
+      "n_bytes": 3309884,
+      "note": "payai-bazaar",
+      "sha256": "2840c7efcf7b96bb930d6c0aa7a979a61005f68afa0894c235b81a674f066d20",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=4000"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:43Z",
+      "method": "GET",
+      "n_bytes": 3204994,
+      "note": "payai-bazaar",
+      "sha256": "1029ff1d717f39f39b9a0786e568dd95b7552986672c3c8a241fb5dd156a987a",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=5000"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:45Z",
+      "method": "GET",
+      "n_bytes": 3794506,
+      "note": "payai-bazaar",
+      "sha256": "29f65cff3b7c680020a657f49b0dbe92d839b92b84d0333b569fca3b603e58e7",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=6000"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:48Z",
+      "method": "GET",
+      "n_bytes": 2294652,
+      "note": "payai-bazaar",
+      "sha256": "026f8e6a15e21127ee4ffdee5013b21587ec39ed9c4df0b6d91487ce4c7ad1b7",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=7000"
+    },
+    {
+      "error": "RESEARCH_BUDGET_EXHAUSTED",
+      "fetched_at": "2026-12-04T05:43:50Z",
+      "method": "GET",
+      "n_bytes": 0,
+      "note": "payai-bazaar",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": null,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=8000"
+    }
+  ],
+  "id": "payai-bazaar",
+  "index": {
+    "applies_to_kinds": [
+      "x402-door",
+      "x402-manifest"
+    ],
+    "frame": "the whole discovery list, offset pages of 1000 to the index's stated total; our rows are those whose resource host is ours",
+    "id": "payai-bazaar",
+    "listings": [],
+    "n_read": 8000,
+    "name": "PayAI Bazaar",
+    "notes": [
+      "Research transport budget/scope/truncation; no full population claim"
+    ],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "keyless discovery list answered (the facilitator's Bazaar list)",
+      "sha256": "b35e72a2a52c1bee0d34520e2d68e50896635d2209f2710d1dd00a752bcd4c10",
+      "status": 200,
+      "url": "https://facilitator.payai.network/discovery/resources?limit=1000&offset=0"
+    },
+    "orphan_listings": [],
+    "pages": 9,
+    "read_state": "PARTIAL",
+    "reported_total": 19552
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:35Z",
+  "wire_attempts": 8
+}

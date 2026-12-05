@@ -1,0 +1,21 @@
+/** Read the existing Oracle receiver's newest two exact persisted rows. No writes. */
+import assert from 'node:assert/strict';
+import {readFileSync,readdirSync} from 'node:fs';
+import {join} from 'node:path';
+import {verifyStoredRow} from '/evac-bulk/gspc-continuous/receiver-20261203/edge/reconcile.mjs';
+import {verifyMemory} from '/evac-bulk/gspc-continuous/receiver-20261203/edge/memory.mjs';
+import {verifyReview} from '/evac-bulk/gspc-continuous/receiver-20261203/edge/review.mjs';
+import {verifyReportSet} from '/evac-bulk/gspc-continuous/receiver-20261203/edge/reports.mjs';
+const base='/evac-bulk/gspc-continuous/receiver-20261203/receipts';
+const names=readdirSync(base).filter(x=>/^[0-9]+\.json$/.test(x)).sort((a,b)=>parseInt(a)-parseInt(b));
+assert(names.length>=2);
+const [p,r]=names.slice(-2).map(n=>JSON.parse(readFileSync(join(base,n),'utf8')));
+assert(verifyStoredRow(p)&&verifyStoredRow(r));
+assert.equal(r.predecessor_sha256,p.body_sha256);
+assert.equal(r.slot,p.slot+1);
+const a=JSON.parse(p.body),b=JSON.parse(r.body),m=verifyMemory(b,a),l=verifyReview(b,a),v=verifyReportSet(b);
+assert.equal(v.manifest.report_count,48);
+assert.equal(m.binding,'COMMITTED_IN_OBSERVATION_RECEIPT');
+const axes=v.reports.filter(x=>x.kind==='axis'),adapters=v.reports.filter(x=>x.kind==='adapter');
+assert.equal(axes.length,34);assert.equal(adapters.length,12);
+console.log(JSON.stringify({slot:r.slot,observed_at:r.observed_at,receipt_sha256:r.body_sha256,previous_receipt_sha256:p.body_sha256,roots:m.manifest.roots,axis_reports:axes.map(x=>({id:x.id,measurement_time:x.measurement?.measurement_time,quotation:x.quotation_state,evidence_state:x.evidence_state})),adapter_reports:adapters.map(x=>({id:x.id,state:x.state,last_good_date:x.last_good_date})),new_rechecks:m.manifest.recheck_count,observation_changes:m.manifest.observation_changes,appraisal_changes:m.manifest.appraisal_changes,review_open:l.open_cases,interop:b.interoperability,integrity:b.integrity,source_changes:m.manifest.source_changes,production_authority:false}));

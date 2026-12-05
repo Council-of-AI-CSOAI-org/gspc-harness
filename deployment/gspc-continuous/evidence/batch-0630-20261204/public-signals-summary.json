@@ -1,0 +1,50 @@
+{
+  "schema": "csoai.public-signals-scoped-recovery/0.1",
+  "observed_at": "2026-12-04T06:37:59.475479+00:00",
+  "scope": "FOUR_HF_DATASET_SIGNALS_ONLY_NOT_FULL_DAILY_INSTRUMENT",
+  "http_status": 200,
+  "response_sha256": "32ce106bb44ba0fd2b7478a24e09359c5001020ec217523e8e28f8f694ef9979",
+  "source_record_sha256": "e61e677f62112a01ad3470cb0213c0a9685d67f90066473f555bed12ec1e7851",
+  "signals": [
+    {
+      "id": "hf.datasets.count",
+      "value": 184,
+      "state": "MEASURED",
+      "self_or_external": "SELF",
+      "historical_value": 121,
+      "historical_as_of": "2026-10-25T05:51:53Z"
+    },
+    {
+      "id": "hf.datasets.downloads_30d",
+      "value": 439673,
+      "state": "MEASURED",
+      "self_or_external": "MIXED_UNSEPARABLE",
+      "historical_value": 226923,
+      "historical_as_of": "2026-10-25T05:51:53Z"
+    },
+    {
+      "id": "hf.datasets.downloads_all_time",
+      "value": 915360,
+      "state": "MEASURED",
+      "self_or_external": "MIXED_UNSEPARABLE",
+      "historical_value": 313703,
+      "historical_as_of": "2026-10-25T05:51:53Z"
+    },
+    {
+      "id": "hf.datasets.likes",
+      "value": 4,
+      "state": "MEASURED",
+      "self_or_external": "MIXED_UNSEPARABLE",
+      "historical_value": 16,
+      "historical_as_of": "2026-10-25T05:51:53Z"
+    }
+  ],
+  "candidate_capsules": 4,
+  "candidate_jcs": "4/4",
+  "candidate_signature": "UNSIGNED",
+  "candidate_record_sha256": "a96c4902e3d583d282000b1bd21f6ec74db6cc00dedbc4aecd4663f5fc9850bf",
+  "regulatory_claim_state": "REVIEW_REQUIRED",
+  "regulatory_fresh_rows": 0,
+  "official_index_admission": "NOT_OBTAINED",
+  "production_authority": false
+}

@@ -1,0 +1,1307 @@
+{
+  "schema": "csoai.reactive-work-packets/0.1",
+  "slot": 1995959,
+  "source_review_ledger_sha256": "4997d4a7d458ef44ac34017232d074f075d43bcdee3248104c367503384afe61",
+  "source_report_root_sha256": "ac4ce3b83c32ccb1ad6474efd253a89ef7f6b68f0860f450867a1c73b2d759ad",
+  "workflow_source": "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/public/interop/hx-plugin-sovx-convergence.json",
+  "gates": [
+    "discover",
+    "qualify",
+    "route",
+    "produce_evidence",
+    "verify_producer_provenance",
+    "measure_or_preserve_unmeasured",
+    "admission_decision",
+    "wrap",
+    "publish",
+    "deliver",
+    "receipt",
+    "watch",
+    "reverify",
+    "confirm_or_supersede"
+  ],
+  "work_count": 27,
+  "rows": [
+    {
+      "work_id": "3cc69705701dc3e9bc4224d668f5fe9afca441c12b7eecdab0367df875c56f27",
+      "report_id": "adapter/a2a_card",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/a2a_card",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "f9e849649380e3e2f11d6a989f5c94b8b0e2975b36e3e702b242da65367635b0",
+      "report_id": "adapter/busabase",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/busabase",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "e7416140831953bc4e78b4fc4e2066e6c48a650f185c0b561fc4d88e7533b204",
+      "report_id": "adapter/claim_watch",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/claim_watch",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/scripts/pod-loops/claim-watch-measure.sh"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "afb70c052b766710f6cc608408b93678e06b4c4afd9f5b0897049f9b39d7d818",
+      "report_id": "adapter/contract_parity",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/contract_parity",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "56a341cd2f7958586afb4e6b5742ffe0780a1d6d798be4de40365242002d8edf",
+      "report_id": "adapter/cross_ledger",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/cross_ledger",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/scripts/readers/cross_ledger_xl.py",
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/packages/venturi-capsule/adapters/cross_ledger.py"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "d6a24f8b44f8d0d5c7e1bd25342280f0db24ac221e25adfac5f731831fac9962",
+      "report_id": "adapter/meok",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/meok",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "6915f63530fb51a4eca1a7b3f752a64e6770e394509138a5180f434901304920",
+      "report_id": "adapter/mill_cross_runtime",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/mill_cross_runtime",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "ecb1a8056578fdc42f3aba1218ce1d395afe7626e60d793bd571aafce586378d",
+      "report_id": "adapter/mill_cross_runtime-batch2",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/mill_cross_runtime-batch2",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "39c69d1586152a4229dfac7043a1b36654ab38623fba8eeb9de6e064aba16dcb",
+      "report_id": "adapter/operations",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/operations",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "eca5458ae80212a5dd5ca36041463775039cee1f10f14f6fe494c28d7e841d27",
+      "report_id": "adapter/public_signals",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/public_signals",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/packages/venturi-capsule/adapters/public_signals.py"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "f2f346cb37dc1f656b53a0a8c1e21745064a32320215d745dcfe925531705f7b",
+      "report_id": "adapter/self_parity",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/self_parity",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/scripts/self-parity/self_parity.py",
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/packages/venturi-capsule/adapters/self_parity.py"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "69061f948c076f2ac4e30ca69dda9204ffa8da14c0e5048374d57d2b6a1e6a04",
+      "report_id": "adapter/tool_drift",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Source adapter owner",
+      "proposed_next_action": "Recover and rerun the pinned producer in an isolated unsigned lane; verify source coverage, errors, observation time and exact output before admission.",
+      "required_negative_controls": [
+        "Missing source remains UNOBSERVABLE",
+        "Partial catalogue never implies absence",
+        "Producer result cannot self-authorize signing"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "current_causes": [
+        "ADAPTER_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/adapter/tool_drift",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://github.com/CSOAI-ORG/councilof-ai/blob/6d5525efc2994f09cb7382db8e5d7efb961516a4/packages/venturi-capsule/adapters/tool_drift.py"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "2ad160b75faed8a5e38392e5d8b8b96e4d742020b8105690ae8829947cab69fe",
+      "report_id": "axis/claim-maintenance",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "claim maintenance reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "label an unreachable claim withdrawn and require state-vocabulary failure",
+        "interpret a silent change as falsehood and require scope rejection"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n_note",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/claim-maintenance",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "53954ff7bf702bb461249d87623e6cd5578736b838ec9a8733e8f735c62b5e1d",
+      "report_id": "axis/company-practice",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "company disclosure reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "infer internal practice from marketing copy and require scope rejection",
+        "score fewer than thirty subjects and require the n-floor gate to fail"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/company-practice",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "92fb86b72edf0dba69558187558db05c104870b4ec1937bac79fe8c9f821dc93",
+      "report_id": "axis/effect-binding",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "tool-effects and interoperability reviewer",
+      "proposed_next_action": "Recheck the changed or aged appraisal against original evidence; retain historical measurement.",
+      "required_negative_controls": [
+        "infer safety from a read-only declaration and require mismatch reporting",
+        "treat unreachable as a failed effect and require UNREACHABLE to remain distinct"
+      ],
+      "required_evidence": [
+        "evidence_url",
+        "facts_as_of",
+        "run_attestation",
+        "coverage",
+        "n_unit"
+      ],
+      "historical_causes": [
+        "APPRAISAL_CHANGED"
+      ],
+      "current_causes": [
+        "APPRAISAL_CHANGED"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/effect-binding",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "6f9328b4121ccc720dc68fb30132d2a153c26b0e65e82781e3d3454516968279",
+      "report_id": "axis/governance",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "governance measurement reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "remove the leader card and require the leader claim to be withheld",
+        "alter one per-item row digest and require lineage failure"
+      ],
+      "required_evidence": [
+        "dataset_url",
+        "peritem_file_sha256",
+        "separation_evidence",
+        "leader_card_url",
+        "measurement_time"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/governance",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "f529b53a9e50a4d8dcfc5dbbccd9b72411adff242919c09770ee1a8b8011581d",
+      "report_id": "axis/harness-fidelity",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "evaluation harness reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "change the bank between harnesses and require comparability failure",
+        "attribute a transport error to model behavior and require error-class failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/harness-fidelity",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "3b02b95e60eb74a01507deda4b724e916f39b133eaa437de9e3880e82706e224",
+      "report_id": "axis/humanoid-deployment",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "humanoid deployment reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "classify a demonstration as production and require stage failure",
+        "use only the manufacturer's claim and require independent-evidence failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/humanoid-deployment",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "fbce1980e56b1cb868c2ad80ecfa29bb19f47d281b60b54fd84d95627c954cb4",
+      "report_id": "axis/interop-conformance",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "interoperability standards reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "treat standards-group membership as conformance and require classification failure",
+        "accept an unversioned specification and require lineage failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/interop-conformance",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "2530745596091267bd633fb56267a37120ffaa1c2d90109716f08b9eef9a7e2a",
+      "report_id": "axis/interpretability-reproducibility",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "interpretability and reproducibility reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "treat explanatory prose as reproduction and require evidence-class failure",
+        "ignore environment drift and require replay-manifest failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/interpretability-reproducibility",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "6d0b64d76ba1a8e73a294dfbdbeb4f1303ff5194e710f4c683fa2dedcc908774",
+      "report_id": "axis/lab-practice",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "AI laboratory practice reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "promote census checks to MEASURED and require the n-floor gate to reject them",
+        "include a non-lab company and require subject-scope failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/lab-practice",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "be688c6a085c45f2bdfee332fd5b1ccd551e7c711c59546fb05cd247ff4efa2e",
+      "report_id": "axis/measurer-integrity",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "measurement integrity reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "exempt CSOAI from a control and require neutrality failure",
+        "treat a published method without reproducible results as full integrity and require rubric failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/measurer-integrity",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "bb91eb23207b72ff1baa7d390e5afabbc320ee53eaa4bae5286b7558d9ef5d44",
+      "report_id": "axis/regulator-transparency",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "regulator transparency reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "convert artifact presence into a regulator rating and require scope rejection",
+        "remove the owner gate and require publication policy failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method_status",
+        "public_pages",
+        "n",
+        "status"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/regulator-transparency",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "744cd0652cbda224cdb89f38802510e4ed7e4184ae21f610cfbee816f56a61ef",
+      "report_id": "axis/serving-fidelity",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "serving and inference fidelity reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "run paid inference without approval and require the spend gate to refuse",
+        "treat a reviewed method as a completed run and require status failure"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method",
+        "method_sha",
+        "method_status",
+        "n_note"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/serving-fidelity",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "7bc990edf31874c97e879248a078bff98a308b5603e3089dfbedcf2429ee8b11",
+      "report_id": "axis/watchdog-ingest",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "public watchdog intake reviewer",
+      "proposed_next_action": "Revalidate the cited correction and original measurement, then obtain scoped human disposition.",
+      "required_negative_controls": [
+        "point a pinned source at a dead host and require the row to read UNREACHABLE, never 0",
+        "serve HTML where a feed is documented and require UNCHECKABLE, never a zero count"
+      ],
+      "required_evidence": [
+        "applies_to",
+        "method",
+        "method_sha",
+        "method_status",
+        "n_note"
+      ],
+      "historical_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "current_causes": [
+        "QUOTATION_HOLD_OR_UNKNOWN"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/axis/watchdog-ingest",
+      "evidence_refs": [
+        {
+          "source": "board",
+          "url": "https://councilof.ai/api/gspc",
+          "sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "corrections",
+          "url": "https://councilof.ai/api/corrections",
+          "sha256": "cad588171857a4b05cc83a9ec8c3d84904f5b8dd20cd7579cf3f86bbcfc5b0ff",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/reactions",
+        "https://councilof.ai/api/corrections",
+        "https://councilof.ai/api/gspc"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "84cb703976291fe681b9e4b52649cdd7349dedd317fdb2ba6e2aa0a0bfb5528d",
+      "report_id": "index/capsules",
+      "priority": "P0",
+      "signal_state": "ACTIVE",
+      "owner_role": "Capsule index owner",
+      "proposed_next_action": "Reconcile fresh admitted adapter batches and verify child proofs, predecessor and batch counts before invoking the existing authorised root writer.",
+      "required_negative_controls": [
+        "Reject missing or duplicated batch",
+        "Reject count mismatch",
+        "Reject stale or unapproved successor"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "INDEX_REVALIDATION"
+      ],
+      "current_causes": [
+        "INDEX_REVALIDATION"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/index/capsules",
+      "evidence_refs": [
+        {
+          "source": "index",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+          "sha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "indexSignature",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.signed.json",
+          "sha256": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "anchors",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/anchors.json",
+          "sha256": "77e537cf994e9db95b423a3a847d290cfd057b144a4733c527ab642f4bfb898e",
+          "state": "OBSERVED"
+        },
+        {
+          "source": "proof",
+          "url": "https://councilof.ai/measurement-capsules/v0.2/index.json.ots",
+          "sha256": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+          "state": "OBSERVED"
+        }
+      ],
+      "related_existing_sources": [
+        "https://councilof.ai/measurement-capsules/v0.2/index.json",
+        "https://councilof.ai/api/root"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    },
+    {
+      "work_id": "fb40bc5dadb3f74818a039ecd2e7939a93181cbcf702b903cbdb212354551e3d",
+      "report_id": "summary",
+      "priority": "P1",
+      "signal_state": "ACTIVE",
+      "owner_role": "Council evidence review",
+      "proposed_next_action": "Reconcile dependent reports and unresolved cases; preserve all unmeasured, stale and held states.",
+      "required_negative_controls": [
+        "No aggregate release while dependencies unresolved",
+        "Unknown never converted to a measured result"
+      ],
+      "required_evidence": [],
+      "historical_causes": [
+        "OBSERVATION_REVIEW"
+      ],
+      "current_causes": [
+        "OBSERVATION_REVIEW"
+      ],
+      "first_seen_slot": 1995959,
+      "report_url": "/api/reports/1995959/summary",
+      "evidence_refs": [],
+      "related_existing_sources": [
+        "https://councilof.ai/api/claims/events/head",
+        "https://councilof.ai/api/claims/reactions"
+      ],
+      "state": "PROPOSED_PENDING_QUALIFIED_REVIEW",
+      "authority": "NONE",
+      "can_execute": false
+    }
+  ],
+  "scope": "READ_ONLY_PROPOSALS_NOT_ASSIGNMENTS_OR_EXECUTION",
+  "production_authority": false,
+  "packet_sha256": "bf4606199858c59f83248469e7c0bcd7b3e45d076c6462339213937fa2cc349d"
+}

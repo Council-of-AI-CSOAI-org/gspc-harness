@@ -1,0 +1,777 @@
+{
+  "schema": "csoai.endpoint-contract-readback/0.1",
+  "registry_sha256": "4848553ae992a20952eefcdc634cfbff3663e545f12a02520835be13991bd13d",
+  "registry_entries": 332,
+  "selected_safe_GET_probes": 38,
+  "observed_at": "2026-12-04T05:48:05.282515+00:00",
+  "counts": {
+    "STATUS_MATCH": 38,
+    "STATUS_MISMATCH": 0,
+    "UNOBSERVABLE": 0
+  },
+  "rows": [
+    {
+      "id": "api-a2a",
+      "request": "/api/a2a",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:50.724317+00:00",
+      "http_status": 200,
+      "response_sha256": "5305664824d87803169ba9ffd022d2156ced210f8bb745ebab85f3311fa1fe9f",
+      "response_bytes": 6975,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 98.61,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-a2a-key",
+      "request": "/api/a2a/key",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:50.750213+00:00",
+      "http_status": 200,
+      "response_sha256": "0637ebb370aa3d648def642ff37c5037af074db495b6cec0834cb30cca8e420d",
+      "response_bytes": 387,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 124.37,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-a2a-route",
+      "request": "/api/a2a/route",
+      "declared_lifecycle": "METHOD_NOT_ALLOWED",
+      "expected_status": [
+        405
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:50.742592+00:00",
+      "http_status": 405,
+      "response_sha256": "1e77189aa5527ce96fbdd023fcc497812977a6cb67b96ea4c204ca7a8e9a8863",
+      "response_bytes": 69,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 116.67,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-a2a-verify",
+      "request": "/api/a2a/verify",
+      "declared_lifecycle": "METHOD_NOT_ALLOWED",
+      "expected_status": [
+        405
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:51.240936+00:00",
+      "http_status": 405,
+      "response_sha256": "12aa4e63e55cb4ec4255ac22969ff1bea797dd1eae249e095446e2358418fcce",
+      "response_bytes": 48,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 132.37,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-art50-marking-evidence",
+      "request": "/api/art50/marking-evidence?url=https://councilof.ai/og-image.png",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:47:51.290924+00:00",
+      "http_status": 402,
+      "response_sha256": "1a31045675a5f50e6136c8951852d3afcb5ec7aec7fcee5859144517a214d2a8",
+      "response_bytes": 16098,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 182.13,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-claims-events",
+      "request": "/api/claims/events",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:51.230531+00:00",
+      "http_status": 200,
+      "response_sha256": "a90c509de5433c862c4ecf8d20c77cedd6a97b70b317d5e19138a135ac15a933",
+      "response_bytes": 4632,
+      "body_truncated": false,
+      "content_type": "application/x-ndjson; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 121.55,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-claims-events-head",
+      "request": "/api/claims/events/head",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:51.744605+00:00",
+      "http_status": 200,
+      "response_sha256": "8e562572dfcb4571dd3c24740039bf90fd53b3da718ae501d0a8058451f69c7f",
+      "response_bytes": 5375,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 101.7,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-claims-reactions",
+      "request": "/api/claims/reactions",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:51.823734+00:00",
+      "http_status": 200,
+      "response_sha256": "4b82ba6a5d65d55bdd3d46c2025e88d0be28ef2052a4c8bcbecadfb5ca7d3d0b",
+      "response_bytes": 5040,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 180.64,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-claims-register",
+      "request": "/api/claims/register",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:51.749484+00:00",
+      "http_status": 200,
+      "response_sha256": "2415b221a5d0b4e05b9814fabc772b1fe1154c47be4224243c95c3d42d3f2a35",
+      "response_bytes": 83665,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 106.3,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-corrections",
+      "request": "/api/corrections",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:52.347721+00:00",
+      "http_status": 200,
+      "response_sha256": "19a21512fcec9362c780126839e3e0a9082a7b5f2622e662d973d38a9851edf2",
+      "response_bytes": 280301,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 171.57,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-coverage-evidence",
+      "request": "/api/coverage-evidence?asset=tether",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:47:52.280485+00:00",
+      "http_status": 402,
+      "response_sha256": "a7db580c295416a7177cb17824112ffe9c4b7b658b17e0c07720219660e52d41",
+      "response_bytes": 5444,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 104.11,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-detector-interop",
+      "request": "/api/detector-interop",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:52.336420+00:00",
+      "http_status": 200,
+      "response_sha256": "47ca7912d211d2d886a954475e7eb1b66a96846015233aa3016328d34411eadd",
+      "response_bytes": 2663,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 159.86,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-evidence-bundle",
+      "request": "/api/evidence-bundle?obligation=article-50&bundle=1",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:47:53.528785+00:00",
+      "http_status": 402,
+      "response_sha256": "106bb2c15f28f45c3cf9abcb74eb66ea94fa75e764f1fa77239ae0fffc96e6cc",
+      "response_bytes": 12130,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 823.37,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-evidence-github",
+      "request": "/api/evidence/github",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        400
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:52.809111+00:00",
+      "http_status": 400,
+      "response_sha256": "125ef7fa644014f8e6d62d47cba13b171f9ca7b8db3b099ce7ca144576dbff44",
+      "response_bytes": 39,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 103.48,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-evidence-pack",
+      "request": "/api/evidence-pack",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:52.820094+00:00",
+      "http_status": 200,
+      "response_sha256": "41b3d5e31e1fb6a89eecbe5bd646aaa6ba2c8742dd31ca034f93a3ea9314728a",
+      "response_bytes": 3923,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 114.35,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-gspc",
+      "request": "/api/gspc",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:54.044798+00:00",
+      "http_status": 200,
+      "response_sha256": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+      "response_bytes": 183163,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 155.65,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-interop-bulk",
+      "request": "/api/interop-bulk",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        400
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:53.987477+00:00",
+      "http_status": 400,
+      "response_sha256": "6a6fd304c0940d6bb74b2a26641c67156bb4399ec229f11b97700a3aa5c54239",
+      "response_bytes": 664,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 98.07,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-measurement-fresh-capsule",
+      "request": "/api/measurement/fresh-capsule",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:47:54.044630+00:00",
+      "http_status": 402,
+      "response_sha256": "fea89cf8bc49a5a1a497c5eb918989274caebae48d05f65431494f96ee0dd7d0",
+      "response_bytes": 5712,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 155.13,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-model-lifecycle",
+      "request": "/api/model-lifecycle",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:54.802867+00:00",
+      "http_status": 200,
+      "response_sha256": "13d8446a5f6f89a3958cbce0205338fb813dcb81e31a3253eaa00047978ba779",
+      "response_bytes": 11231,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 405.58,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-receipt-status",
+      "request": "/api/receipt-status",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:55.201516+00:00",
+      "http_status": 200,
+      "response_sha256": "ba824aa7416917fbb42a02c93ad2c191d6e3006080af259d1699bb7cc035d791",
+      "response_bytes": 977,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 803.98,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-receipts",
+      "request": "/api/receipts",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        400
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:54.526334+00:00",
+      "http_status": 400,
+      "response_sha256": "46a1b1109855bc21ffd8dc29304b1e1e85635a7c4f429b1c23c76bd3cf5bef64",
+      "response_bytes": 1814,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 128.66,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-receipts-batch",
+      "request": "/api/receipts/batch?from=2026-01-01T00:00:00Z",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:47:56.224234+00:00",
+      "http_status": 402,
+      "response_sha256": "0e9e455950370377d6a8d2c0315c379d36e057d365884f0b59588bf63294ac1d",
+      "response_bytes": 7826,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 665.7,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-receipts-latest",
+      "request": "/api/receipts/latest",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:55.780786+00:00",
+      "http_status": 200,
+      "response_sha256": "a2a1f1b5ebe0895deafe470669f102b142a521a45b2dce14c313ddef489d6bdc",
+      "response_bytes": 530,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 222.03,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-receipts-verify",
+      "request": "/api/receipts/verify",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:55.663044+00:00",
+      "http_status": 200,
+      "response_sha256": "e427ff76000a7c0122d60cdf91b964d67d6a97e664ae62a432f5f5a269013306",
+      "response_bytes": 737,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 104.22,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-regulation",
+      "request": "/api/regulation",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:56.710709+00:00",
+      "http_status": 200,
+      "response_sha256": "7a3cbc2e4742f50ea1d0b9c35a499748dffdcbea70a728f923da674664208581",
+      "response_bytes": 9829,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 135.7,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-regulator-findings",
+      "request": "/api/regulator-findings",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:56.714602+00:00",
+      "http_status": 200,
+      "response_sha256": "7e3c23e90646338d66011158e3ce06f9569fec91403e01e86369910b9dbe843b",
+      "response_bytes": 4616,
+      "body_truncated": false,
+      "content_type": "application/json",
+      "transport_error": null,
+      "elapsed_ms": 139.34,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-root",
+      "request": "/api/root",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:57.007606+00:00",
+      "http_status": 200,
+      "response_sha256": "a15cd5566ea015badfc9ec7e284595fb7da29468e3fdd819cba24fe625a82fee",
+      "response_bytes": 35089,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 432.21,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-rwa-evidence",
+      "request": "/api/rwa/evidence?asset=RLUSD",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:47:57.575081+00:00",
+      "http_status": 402,
+      "response_sha256": "727cdfeed148e8ab6d6fd5f9e48c3a71cdc5a1da114138a6e6459cdc9485afc3",
+      "response_bytes": 5544,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 213.86,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-watchdog-sources",
+      "request": "/api/watchdog-sources",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:47:57.468699+00:00",
+      "http_status": 200,
+      "response_sha256": "1007ef4002dbaf831ad3a6c5796976810df6e9f32144c9fe3e526cb4a91947d2",
+      "response_bytes": 6998,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 107.19,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-wrapper",
+      "request": "/api/wrapper?id=usdc.e:arbitrum",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200,
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:01.522648+00:00",
+      "http_status": 402,
+      "response_sha256": "e53821534392b28cf5b4e5faa26c6aa7c3774476d61108264709e266d8b85804",
+      "response_bytes": 5976,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 4160.97,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-wrapper-asset-dai",
+      "request": "/api/wrapper/asset/dai",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:02.572685+00:00",
+      "http_status": 402,
+      "response_sha256": "959e539ae565fa1f5bf5281355e87e13c4b4035e188e0343516a805d6435ad12",
+      "response_bytes": 5661,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 696.29,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-wrapper-asset-usdc",
+      "request": "/api/wrapper/asset/usdc",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:03.599510+00:00",
+      "http_status": 402,
+      "response_sha256": "267bb9f25ab99872fb8ba14eecb916bbd1a32703ae5d511d419bb6d09ca7e42a",
+      "response_bytes": 5962,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 1722.77,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-wrapper-asset-usdt",
+      "request": "/api/wrapper/asset/usdt",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:03.599638+00:00",
+      "http_status": 402,
+      "response_sha256": "f2bc2ebdfce5ea0da255a0edebaf815e8856f82811e2c81402503e0b35081857",
+      "response_bytes": 5931,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 1722.68,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-wrapper-changes",
+      "request": "/api/wrapper/changes?id=usdc.e:arbitrum",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:04.061197+00:00",
+      "http_status": 402,
+      "response_sha256": "1739b793a8332643842a2222d7db91684ace2e9798a0bd2e2d816ad3cd7bbf37",
+      "response_bytes": 5171,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 102.17,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-wrapper-index-json",
+      "request": "/api/wrapper/index.json",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        200
+      ],
+      "payment": "free",
+      "observed_at": "2026-12-04T05:48:04.092553+00:00",
+      "http_status": 200,
+      "response_sha256": "1c29c6d4c33bd92ac48a62ed2e13c3abbc0a20e726ab0a4f7307d52a2c0e80dc",
+      "response_bytes": 51693,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 133.3,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-pop-a2a",
+      "request": "/api/pop/a2a",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:04.109603+00:00",
+      "http_status": 402,
+      "response_sha256": "f21fb84c90af967c9aa05380ccfbe970fb6e310d2df6422df97788b6f69c13fe",
+      "response_bytes": 6289,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 150.25,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-pop-claim-watch",
+      "request": "/api/pop/claim-watch",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:04.927046+00:00",
+      "http_status": 402,
+      "response_sha256": "1559af843ba44eab40307553af0557af51bacd02f6996915c75e3afbf7cf7a73",
+      "response_bytes": 7331,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 463.26,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    },
+    {
+      "id": "api-pop-corrections",
+      "request": "/api/pop/corrections",
+      "declared_lifecycle": "LIVE",
+      "expected_status": [
+        402
+      ],
+      "payment": "free_preview_then_x402",
+      "observed_at": "2026-12-04T05:48:04.579376+00:00",
+      "http_status": 402,
+      "response_sha256": "9a1fef4b00878e1399977ae1140cc21e69f62fe3272311467bff03dff6b5aa15",
+      "response_bytes": 6226,
+      "body_truncated": false,
+      "content_type": "application/json; charset=utf-8",
+      "transport_error": null,
+      "elapsed_ms": 115.34,
+      "state": "STATUS_MATCH",
+      "semantic_verification": "NOT_PERFORMED",
+      "settlement": "NOT_ATTEMPTED"
+    }
+  ],
+  "scope": "HTTP_STATUS_CONTRACT_ONLY_NO_SEMANTIC_VERIFICATION_OR_PAYMENT",
+  "production_authority": false
+}

@@ -1,0 +1,17 @@
+{
+  "schema": "csoai.self-parity-recovery-replay/0.1",
+  "files_verified": 18,
+  "index_records": 14,
+  "catalogue_offerings": 54,
+  "cell_rows_recomputed": 167,
+  "comparison_counts": {
+    "CONSISTENT": 24,
+    "INCONSISTENT": 15,
+    "NOT_LISTED": 7,
+    "UNCHECKABLE": 121
+  },
+  "partial_not_listed_rejections": true,
+  "source_sha256": "c056ea331d8899aeada62d44aaeff8839d5cc29e59384f95cc5998830dcb6452",
+  "scope": "REPLAY_FROM_SAVED_PUBLIC_PROJECTIONS_NOT_ORIGINAL_HTTP_BODY_RECONSTRUCTION",
+  "production_authority": false
+}

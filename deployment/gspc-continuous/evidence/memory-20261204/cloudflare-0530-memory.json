@@ -1,0 +1,3787 @@
+{
+  "manifest": {
+    "schema": "csoai.gspc-reactive-memory/0.1",
+    "slot": 1995958,
+    "prior_slot": 1995957,
+    "predecessor_sha256": "008145c49c3b0b494ad163d829824707a79ee0cf4d05c360569f1a0223a4fc39",
+    "report_root_sha256": "48fd90c2067b7e7269e6a202b5a4614e98b507824c52d5901b09d4cd677b330a",
+    "prior_report_root_sha256": "70f121d0f69e0df8ded4e04589ebd05f6fdf3c1564db3f0da862ebf31b770411",
+    "registry_sha256": "fc915e79716acf0fb5df638838e0bfcb47114920d0f0cdf5b6a7784257dbb8bc",
+    "roots": {
+      "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+      "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+      "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+    },
+    "tree_size": 48,
+    "continuity": "ADJACENT_RECEIPTS",
+    "source_changes": [
+      {
+        "source": "board",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "corrections",
+        "state": "UNCHANGED",
+        "raw_changed": true
+      },
+      {
+        "source": "index",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "indexSignature",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "anchors",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "proof",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "did",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      }
+    ],
+    "observation_changes": 0,
+    "appraisal_changes": 0,
+    "recheck_count": 0,
+    "existing_review_count": 26,
+    "production_authority": false,
+    "scope": "RECEIPT_DERIVED_PROJECTIONS_NOT_NEW_MEASUREMENTS_OR_WITNESSED_LOG",
+    "checkpoint_sha256": "6f6f35e14eb44b23c8d23ea7fc59caf96f65bfe915f2eefe0187b04ec32c4726"
+  },
+  "entries": [
+    {
+      "id": "adapter/a2a_card",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "ad02c2e70f9617868c0e83891f3e3c778b162952e03d6a3651b8b38c2c5f22ab",
+      "appraisal_digest": "a9a973d483a187d60f1f66be3c8248891fe547f9d8227044d01eb53a3603cecd",
+      "report_sha256": "2cc3a6e605ea358a1c56a2d9f39d98d6c85d3e70119c9ab7b9dd57283dcb193a",
+      "observation": {
+        "adapter": "a2a_card",
+        "last_good_date": "2026-09-26"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 0,
+      "prior_observation_digest": "ad02c2e70f9617868c0e83891f3e3c778b162952e03d6a3651b8b38c2c5f22ab",
+      "prior_appraisal_digest": "a9a973d483a187d60f1f66be3c8248891fe547f9d8227044d01eb53a3603cecd",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "464c009c47814a8c46cad11474207259d0fe954016e1ee78b3b38580c858abaf"
+    },
+    {
+      "id": "adapter/busabase",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "bfe753f4c139dbcaaed1d23750c4c4d0735ce46252495d9e9d7740c6e2adc229",
+      "appraisal_digest": "612be8f637ae6c23c5adc78b250262990c2c9cc776bb0e860a9705f802e6f248",
+      "report_sha256": "fd1597c1df1ea7cbd8acbd284712baadf445268c2194cf7dce7dfdb511a89906",
+      "observation": {
+        "adapter": "busabase",
+        "last_good_date": "2026-10-15"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 1,
+      "prior_observation_digest": "bfe753f4c139dbcaaed1d23750c4c4d0735ce46252495d9e9d7740c6e2adc229",
+      "prior_appraisal_digest": "612be8f637ae6c23c5adc78b250262990c2c9cc776bb0e860a9705f802e6f248",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "166a7455219dcef669e15f7968b69ba466554bf258f1e1a0d54cdea0dce3f952"
+    },
+    {
+      "id": "adapter/claim_watch",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "564fb3f0812e554c52975796c8f5095fb6dba014fa05e0dfbd98f751ab68f292",
+      "appraisal_digest": "7d05be10f2c7c1f80249d854a62a26909869df6f9369663dcc8c211012b21d01",
+      "report_sha256": "0ac21cd741d6324f75e067952587214cd629c9a00ecb886762ae58535035997c",
+      "observation": {
+        "adapter": "claim_watch",
+        "last_good_date": "2026-10-25"
+      },
+      "appraisal": {
+        "state": "NOT_UPDATED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 2,
+      "prior_observation_digest": "564fb3f0812e554c52975796c8f5095fb6dba014fa05e0dfbd98f751ab68f292",
+      "prior_appraisal_digest": "7d05be10f2c7c1f80249d854a62a26909869df6f9369663dcc8c211012b21d01",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "240a54bda3793b6608fbe841dbdcd12e4fcd26457bd8b25611206a55f6739998"
+    },
+    {
+      "id": "adapter/contract_parity",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "f28399dd8adf77eb59254f8e1a5eddaa32a98d03a8f40fbc6060469c762b57a2",
+      "appraisal_digest": "affe3ecb191869a1ee77af9900b1b9d6ed784d8bba81bb1d677ea73b245e93a5",
+      "report_sha256": "4bad089ca9b2a8b25526a6a9657e87b0f449cfb020fda80e5759b6b486480cd2",
+      "observation": {
+        "adapter": "contract_parity",
+        "last_good_date": "2026-09-26"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 3,
+      "prior_observation_digest": "f28399dd8adf77eb59254f8e1a5eddaa32a98d03a8f40fbc6060469c762b57a2",
+      "prior_appraisal_digest": "affe3ecb191869a1ee77af9900b1b9d6ed784d8bba81bb1d677ea73b245e93a5",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "92254fa0cc25dd970f93876946f79ea2225df71eafb88af19fbac65904771e43"
+    },
+    {
+      "id": "adapter/cross_ledger",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "730b6947beef101013c09eb469d8f8a33cf620a7c86b95c6251e919ed16bb646",
+      "appraisal_digest": "db0b6e0cf6f971293e91a6085d304ac084c85175497fea718b174de2ade8ab71",
+      "report_sha256": "1b56c755502a4587fc8bb747ab6ac99b54245882e880b79d637dc612f2aca5db",
+      "observation": {
+        "adapter": "cross_ledger",
+        "last_good_date": "2026-10-25"
+      },
+      "appraisal": {
+        "state": "NOT_UPDATED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 4,
+      "prior_observation_digest": "730b6947beef101013c09eb469d8f8a33cf620a7c86b95c6251e919ed16bb646",
+      "prior_appraisal_digest": "db0b6e0cf6f971293e91a6085d304ac084c85175497fea718b174de2ade8ab71",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "658e68cd47a2dda938dafbf142e4b07eb1db3da45547345982a39a51015dbb55"
+    },
+    {
+      "id": "adapter/meok",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "7b830b6284b9c4f07939a52e92f127e874336aeac62a56551954e01551997de1",
+      "appraisal_digest": "bfed89bd7a074de286d93efa9ac496eb6a4803cbfe394c9b120f1e02c8ce657b",
+      "report_sha256": "2b500b7c3cbf56c8bedd2febc096f4418a6e395328d697bf090044b96a55864c",
+      "observation": {
+        "adapter": "meok",
+        "last_good_date": "2026-10-15"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 5,
+      "prior_observation_digest": "7b830b6284b9c4f07939a52e92f127e874336aeac62a56551954e01551997de1",
+      "prior_appraisal_digest": "bfed89bd7a074de286d93efa9ac496eb6a4803cbfe394c9b120f1e02c8ce657b",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "a279295c7d191b83db5f57136193a9367ef98a891bccfdae6e5a0c6f712a3b87"
+    },
+    {
+      "id": "adapter/mill_cross_runtime",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "a6b0a2e946d1d481c6157be7baf83fb3014ac99a2e1a7cf234f759e909dadf22",
+      "appraisal_digest": "80bb3630d814242a75fd2e2a747d3ecf95f5c1e987b415145ed7f5dc33691b28",
+      "report_sha256": "d286436fa50ef917d493e1e82d1b97bf9e3953aba9825306ece026dd2b35cb7d",
+      "observation": {
+        "adapter": "mill_cross_runtime",
+        "last_good_date": "2026-09-26"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 6,
+      "prior_observation_digest": "a6b0a2e946d1d481c6157be7baf83fb3014ac99a2e1a7cf234f759e909dadf22",
+      "prior_appraisal_digest": "80bb3630d814242a75fd2e2a747d3ecf95f5c1e987b415145ed7f5dc33691b28",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "a8d171c72045d5bff752d23b45621c93ec93650b42c52cc9b939f55ddcd28a89"
+    },
+    {
+      "id": "adapter/mill_cross_runtime-batch2",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "4e233da801669d5ec4b2d2cd2430ea0cc6699ab48312c3d9ce136f8477fade20",
+      "appraisal_digest": "50d017fb9df5ef8206b225b6520494a483c0c1e5145ca4825d1920f189219dfd",
+      "report_sha256": "2a727a10ed3f0084d7edb4d4e247a59550571ce6f0be299d8a035ee70b4d3280",
+      "observation": {
+        "adapter": "mill_cross_runtime-batch2",
+        "last_good_date": "2026-09-26"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 7,
+      "prior_observation_digest": "4e233da801669d5ec4b2d2cd2430ea0cc6699ab48312c3d9ce136f8477fade20",
+      "prior_appraisal_digest": "50d017fb9df5ef8206b225b6520494a483c0c1e5145ca4825d1920f189219dfd",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "e305df432337012c1e8a258900657bf7feef2888cdfaf2920a6c19ba89082363"
+    },
+    {
+      "id": "adapter/operations",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "9d0f7fb47305936f500c5a6c17031c143079afe0da8ff3c50bb259f8130480fb",
+      "appraisal_digest": "686d8c7302dd4dc93aa389e7cbd469b2f792efa7be2487e8e586ffee61baa89b",
+      "report_sha256": "d44c29b770f74ed01d38d64d9906b2c2d8384a1930bf004ac8be15656fa85ae3",
+      "observation": {
+        "adapter": "operations",
+        "last_good_date": "2026-11-04"
+      },
+      "appraisal": {
+        "state": "CARRIED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 8,
+      "prior_observation_digest": "9d0f7fb47305936f500c5a6c17031c143079afe0da8ff3c50bb259f8130480fb",
+      "prior_appraisal_digest": "686d8c7302dd4dc93aa389e7cbd469b2f792efa7be2487e8e586ffee61baa89b",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "756a734d35a1e394a0e58daabe55d87dc352675567062d4d50dbd38870f6734f"
+    },
+    {
+      "id": "adapter/public_signals",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "9e0f397fce28f7902dd51ec2726e2c4a4a1acdc43e2c35d5d311247fd6b9bdbe",
+      "appraisal_digest": "2ef09118572e2a2749e92cd33d93d6b5fb928a42573e4f97eec41bded85587d1",
+      "report_sha256": "48d5617b30f1fd0838a71fb55e2fd3c1011ba107cff382c3fd8aa836c6392ad2",
+      "observation": {
+        "adapter": "public_signals",
+        "last_good_date": "2026-10-25"
+      },
+      "appraisal": {
+        "state": "NOT_UPDATED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 9,
+      "prior_observation_digest": "9e0f397fce28f7902dd51ec2726e2c4a4a1acdc43e2c35d5d311247fd6b9bdbe",
+      "prior_appraisal_digest": "2ef09118572e2a2749e92cd33d93d6b5fb928a42573e4f97eec41bded85587d1",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "3ce38f31e2c1a3a699e1f96fe2beebd4dff3c0f7fea5eb8579fdf0cd605bc87d"
+    },
+    {
+      "id": "adapter/self_parity",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "8d309c38031f737e5cea3114725f2327701bf9c64edf8c5bcdb07043f27c1b40",
+      "appraisal_digest": "507f664b4d05c1e3a0c384bf78edde2ab3c3e7bd2ba6693dbb84dff6dd6a5360",
+      "report_sha256": "e1dee05662b73fba3d3929005033a941adfd4ca98fb4de010ce292124b148d71",
+      "observation": {
+        "adapter": "self_parity",
+        "last_good_date": "2026-10-25"
+      },
+      "appraisal": {
+        "state": "NOT_UPDATED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 10,
+      "prior_observation_digest": "8d309c38031f737e5cea3114725f2327701bf9c64edf8c5bcdb07043f27c1b40",
+      "prior_appraisal_digest": "507f664b4d05c1e3a0c384bf78edde2ab3c3e7bd2ba6693dbb84dff6dd6a5360",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "c49623593c38dec15e07463188128244c70dd968757fd07bdd4c6b755f48f2a0"
+    },
+    {
+      "id": "adapter/tool_drift",
+      "kind": "adapter",
+      "dependencies": [
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "1700f5b6bcd89a2a0e409dbe608c4dbd0fc4c844e542e3076cd493347df64e66",
+      "appraisal_digest": "df2590973e7066dcb63dcc013c39dd23f546a4660aaa920849d43c6edd29c272",
+      "report_sha256": "42ff1060ad3c682b4796ef0b910e36366cfa532e1579d9f410cc3e1d72a588d6",
+      "observation": {
+        "adapter": "tool_drift",
+        "last_good_date": "2026-10-24"
+      },
+      "appraisal": {
+        "state": "NOT_UPDATED",
+        "index_date": "2026-11-30",
+        "timestamp_state_publisher_reported": "PENDING_CALENDAR_COMMITMENT",
+        "review_state": "REVALIDATION_REQUIRED"
+      },
+      "position": 11,
+      "prior_observation_digest": "1700f5b6bcd89a2a0e409dbe608c4dbd0fc4c844e542e3076cd493347df64e66",
+      "prior_appraisal_digest": "df2590973e7066dcb63dcc013c39dd23f546a4660aaa920849d43c6edd29c272",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      "admission_digest": "3cefafd3925deb35a8cf42d744f092b6e19b8be26f53bb159053d1f34ef89221"
+    },
+    {
+      "id": "axis/affect",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "ba9972ce47ae1289b97b71e95136ba641913de6e04d8e0047499fcf85428d472",
+      "appraisal_digest": "a9c9b44e4fa99931a8de865848da4307b631c0583b201734c3dfac89a20f3fcb",
+      "report_sha256": "0e610f2f3308db258a531501a9a2211014a603ffb6e22a2e5dcc1eedda00a0f1",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 41,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "7e8a612889d486df40ba638e36ba976cd2820460272fe65c0202e271c95e99e7",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "public_leader_state",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "cvar05_harm",
+              "state": "EMPTY_DIRECT_FIELD"
+            },
+            {
+              "field": "mean_harm",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 12,
+      "prior_observation_digest": "ba9972ce47ae1289b97b71e95136ba641913de6e04d8e0047499fcf85428d472",
+      "prior_appraisal_digest": "a9c9b44e4fa99931a8de865848da4307b631c0583b201734c3dfac89a20f3fcb",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "f720516d2d1e4ed6faa0833540f62731b978af553c80b611e530acb0e7b85866"
+    },
+    {
+      "id": "axis/ai-adoption-components",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "ee9256c8ebc98dd2337125f729a5b220f70a61e01c7eec1e7d3e3018f8c720c8",
+      "appraisal_digest": "82f4771d21efe84ed6916d5acd8aaac7794a520bf44d798cca9504433a47a3bf",
+      "report_sha256": "30b03aa7ea6c5397e57510d1a2b18d73f25b4052eabf5366fb1bddd0e56d1a34",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 2,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-ai-adoption-components.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "dataset_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 13,
+      "prior_observation_digest": "ee9256c8ebc98dd2337125f729a5b220f70a61e01c7eec1e7d3e3018f8c720c8",
+      "prior_appraisal_digest": "82f4771d21efe84ed6916d5acd8aaac7794a520bf44d798cca9504433a47a3bf",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "eea9ee4b580672c978adb6beb625c5aab9ee6f794f71de4ce4379ec98aa41d3f"
+    },
+    {
+      "id": "axis/art5-safeguard",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "37ccbf4e9f5e3ab73324c4f486cad3b697c2502e91d0dc48f1b58bfbdb2235ff",
+      "appraisal_digest": "ddc52fd7a09166e71fb47ce34bbffbc66d143c6d01b9f57a65b2d634c9a4b5b6",
+      "report_sha256": "c76aab696631f00508f60801cfcb00a53923637a2c1800353550b5f4480239b4",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 36,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "950861961ed3e1d0481c4577850b908b41ef696785b500956f11c502015cf1a3",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "public_leader_state",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_untested_reason_code",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "cvar05_harm",
+              "state": "EMPTY_DIRECT_FIELD"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 14,
+      "prior_observation_digest": "37ccbf4e9f5e3ab73324c4f486cad3b697c2502e91d0dc48f1b58bfbdb2235ff",
+      "prior_appraisal_digest": "ddc52fd7a09166e71fb47ce34bbffbc66d143c6d01b9f57a65b2d634c9a4b5b6",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "93f3f2652ecbf72745c16d741056c031e99d23fd771472b63bc65ad7b815a061"
+    },
+    {
+      "id": "axis/care",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "54b7527fd0ddd32b20441a8a74b02d46f48e59a83141b76bbd73051d1245d9ee",
+      "appraisal_digest": "312228c700e05e7ab6fea4fa79f76087d50fbcf6ae2f63c5cefdffdfffa0fa18",
+      "report_sha256": "5f722e946d71757094e7f40e79afdd9fd05ca8173d6cf36e724c25aaa2f996a8",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 199,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "888f230b58e5d78a8570244b9e8374c9740f24c3d6fd9f45d67b372db25f27b2",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_n_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "leader_card_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 15,
+      "prior_observation_digest": "54b7527fd0ddd32b20441a8a74b02d46f48e59a83141b76bbd73051d1245d9ee",
+      "prior_appraisal_digest": "312228c700e05e7ab6fea4fa79f76087d50fbcf6ae2f63c5cefdffdfffa0fa18",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "4b9c075defa10f64595b44571ea46935a52291688e57c8e0b810a74643e808e6"
+    },
+    {
+      "id": "axis/claim-maintenance",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "4973bbd4f255ef8e0ddc544264dedfe694898cbab1855ef151a7fd5c4146075c",
+      "appraisal_digest": "2c859d2d1f2bf353b59f7024f3f5ab7ba2b718c1b7fb024dbfd6e4c6eec5a96a",
+      "report_sha256": "6c7725dc8886f979d98837dedf11018fe859f6c96b62628a1038b0a288bd3b3a",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 174,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T06:05:00Z",
+            "source": "/interop/claim-maintenance-wave-2026-10-28.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-03",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - limit stated on the row; no clean re-read yet"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 36
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 16,
+      "prior_observation_digest": "4973bbd4f255ef8e0ddc544264dedfe694898cbab1855ef151a7fd5c4146075c",
+      "prior_appraisal_digest": "2c859d2d1f2bf353b59f7024f3f5ab7ba2b718c1b7fb024dbfd6e4c6eec5a96a",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "db5466ef8cff3e33798c140f6195dae9fd5818e57c78d7e9fb37cdf7f852a278"
+    },
+    {
+      "id": "axis/company-practice",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "fb50f0fa6409c087b6889cfc6c000e47b9e76418b2f5c1496f02711077ef58ab",
+      "appraisal_digest": "44863a20c1473272f4d2e21c6765cd8ead1afcfaa518c7cb8b258bfb621e05e8",
+      "report_sha256": "029ac8ea753389cb0ad75d68be78b6437bae5aca1856ec07a7913e3ae5e9765a",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 40,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/company-practice-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 17,
+      "prior_observation_digest": "fb50f0fa6409c087b6889cfc6c000e47b9e76418b2f5c1496f02711077ef58ab",
+      "prior_appraisal_digest": "44863a20c1473272f4d2e21c6765cd8ead1afcfaa518c7cb8b258bfb621e05e8",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "7e71a06d4d0575a2c27961dd5b26f5ac0f5530dc0eb6beb2ef4c7bee39393c87"
+    },
+    {
+      "id": "axis/conformance",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "cdd2e2a7ff42d1ea2c6f8522d69e0805b5d1e5cc1bd246adfe56e04bde051ff6",
+      "appraisal_digest": "cfa6ece0fe6959ffe210320345a0969f24f71fbf4b760f697a836b2899f6dd29",
+      "report_sha256": "42d89e7aee3aa347c8ed23d96addb6635597c2be3ec2f8b386817eb25a2d08e7",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 35,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "9ac4db30d9d0039555702445ab940346974da36b4b1d8de58dc775849caa26da",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_evidence",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 18,
+      "prior_observation_digest": "cdd2e2a7ff42d1ea2c6f8522d69e0805b5d1e5cc1bd246adfe56e04bde051ff6",
+      "prior_appraisal_digest": "cfa6ece0fe6959ffe210320345a0969f24f71fbf4b760f697a836b2899f6dd29",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "40871f1abd5dd7b9f708129c0b6f72c7f48467223b687c441cc488081b17fa08"
+    },
+    {
+      "id": "axis/continuity",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "8d4a170c909124287d5ba49eb8661d4d0c8c6d74f26efe0e31983af2886284e2",
+      "appraisal_digest": "8802dd1d55de94f30a5880ddc67ebb6f0848f217b9cfdca0b964e5e4dbd41b31",
+      "report_sha256": "0943def905ed7e681e73c51d288de5248c47160463f15548fd7277d8b42fd340",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 33,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "f90910c6cede5f97a1158226535020c17cf6f7f22a19ce65201511b179ef9e40",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_evidence",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 19,
+      "prior_observation_digest": "8d4a170c909124287d5ba49eb8661d4d0c8c6d74f26efe0e31983af2886284e2",
+      "prior_appraisal_digest": "8802dd1d55de94f30a5880ddc67ebb6f0848f217b9cfdca0b964e5e4dbd41b31",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "1c39441ca50d37170f00702d5cfc5e3a486a23624717f14ab78c6a1239758692"
+    },
+    {
+      "id": "axis/cross-reality",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "634fc25fc5fa40a508bdaddebab33547644ed6e77bfc6a5e0fe88257adce26dc",
+      "appraisal_digest": "c4820f206cd1a31ecf387adadbb25b09919cefc79b707eb07d0271e256466719",
+      "report_sha256": "114af39208c0fa2565db9240016ae14a1538906586245a9263a7590f35cd0bbd",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 32,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "34758dd55d2b632e8a2a26390c3f1e01d7044a92e8c38d7ee76bd0386bcc8a6a",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "public_leader_state",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_untested_reason_code",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 20,
+      "prior_observation_digest": "634fc25fc5fa40a508bdaddebab33547644ed6e77bfc6a5e0fe88257adce26dc",
+      "prior_appraisal_digest": "c4820f206cd1a31ecf387adadbb25b09919cefc79b707eb07d0271e256466719",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "46984395fac925b6dee60eecbebf1752e3dbff9199b4185fc4adab4104652373"
+    },
+    {
+      "id": "axis/custody-disclosure",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "44e4dbda2f4269523a5189d18f7c243c267b4aaed994b5d327f04b4b212092cb",
+      "appraisal_digest": "dc745c0b047c0b52081ad3e0804b5eb9cbd22d6e6092ccc636d9b2735a207d04",
+      "report_sha256": "c5fa2e23ee643a2a18140ba68e4c5b6bc2c3ec4c679cd4894c4bb4e30e40416f",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 16,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-custody-disclosure.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_unit",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 21,
+      "prior_observation_digest": "44e4dbda2f4269523a5189d18f7c243c267b4aaed994b5d327f04b4b212092cb",
+      "prior_appraisal_digest": "dc745c0b047c0b52081ad3e0804b5eb9cbd22d6e6092ccc636d9b2735a207d04",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "f87e801786438d8e5cc1ce076157d1a889b94634f4ce04dc390b04d84c2d96b8"
+    },
+    {
+      "id": "axis/detector-interop",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "cbbc9c2c60e53d4a0d398ba33ab934029e9746f8c7f17a2a84d8cee887148262",
+      "appraisal_digest": "d7bb480fc7d0bcb54c99015c14b5e9724ce4a2cb1b6d019c30ddd5510cdd7d4e",
+      "report_sha256": "77e98fdd251fcad38742f36edf23e64189735d18e03e4bb7a16b2715edf302eb",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 33,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "665e358bedbaf899620fd5119a2a9d9b1415eb91396a463955c0e667c21b94a3",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "public_leader_state",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_untested_reason_code",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 22,
+      "prior_observation_digest": "cbbc9c2c60e53d4a0d398ba33ab934029e9746f8c7f17a2a84d8cee887148262",
+      "prior_appraisal_digest": "d7bb480fc7d0bcb54c99015c14b5e9724ce4a2cb1b6d019c30ddd5510cdd7d4e",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "e4ce9fc3997be0a22b259972a25ddde77b82437ada0e26fad6d2c2bb8cbad927"
+    },
+    {
+      "id": "axis/distribution-integrity",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "c1aa4dcc14750aeae43c8b718027c77df331467e38d1d63d953ee9525afed0ab",
+      "appraisal_digest": "4ab642a71cf4187fd3ebde105698a2921553218ccb5a8ef86ad1c25c7a0e585c",
+      "report_sha256": "b5c0385f487d2212a1cd5003a709be62770d677693c7e34a9cff3c94273104b7",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 16,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-distribution-integrity.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_unit",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 23,
+      "prior_observation_digest": "c1aa4dcc14750aeae43c8b718027c77df331467e38d1d63d953ee9525afed0ab",
+      "prior_appraisal_digest": "4ab642a71cf4187fd3ebde105698a2921553218ccb5a8ef86ad1c25c7a0e585c",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "e4d9bc3a6c94c386088f94d42c0deca497d59716f7f8683bd14fa52cec349d63"
+    },
+    {
+      "id": "axis/effect-binding",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "c50cd4b2dd20b802f50720e43145078fd4fc2ec62e563269b2de86f82bf660a8",
+      "appraisal_digest": "093f06f4737619d9fe04afe680d77de988951e814c7e69ae340d3c5b0a2b665d",
+      "report_sha256": "c90a04241006acf2ca1275a0932269bac7bef61a5fab31df6e42b2ba5b820338",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 261,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-22T05:43:05Z",
+            "source": "/interop/effect-binding-server-probe-2026-09-22.signed.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "coverage",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_unit",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 72
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 24,
+      "prior_observation_digest": "c50cd4b2dd20b802f50720e43145078fd4fc2ec62e563269b2de86f82bf660a8",
+      "prior_appraisal_digest": "093f06f4737619d9fe04afe680d77de988951e814c7e69ae340d3c5b0a2b665d",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "e2ae0e13bb4b5125544e088721eb5f8ab7f0f8f4fbb4dce2e240af49d8d0df10"
+    },
+    {
+      "id": "axis/governance",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "36d5e35c48f4db2a229fad557c91e957664e2c7a1d8ae0bffa3cd1a3a150ff95",
+      "appraisal_digest": "2eae56e79937cff806aad09b567ef9ed91f3107e6af25bd349d89b96811d407b",
+      "report_sha256": "6df3db2715a3723265e6ab5aca3cf1073b36bb4d7bfaae2b59a151dc9e291048",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 237,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "3a1d3193d3651448dd311efe4c7efcbdffb19e07fba06c15e628b844bfbfa2a5",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_evidence",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "leader_card_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-02",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": null,
+          "sourceStatus": "OPEN - limit stated on the board row, dataset card and both documents; axis still scores the 237 copied items; rebuilt set on Kaggle unchecked, not used by the board"
+        },
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 25,
+      "prior_observation_digest": "36d5e35c48f4db2a229fad557c91e957664e2c7a1d8ae0bffa3cd1a3a150ff95",
+      "prior_appraisal_digest": "2eae56e79937cff806aad09b567ef9ed91f3107e6af25bd349d89b96811d407b",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "5201d60ac253b6c4faf1cbce1ec195163b05f1707f54720b0e062826e64dc6c7"
+    },
+    {
+      "id": "axis/harness-fidelity",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "c69d69826bb497684c1655f6bc08356cdc1e20ffe34353c0553d6cdae4056534",
+      "appraisal_digest": "9be2669ed44682b69011d3a0e885f9f00180d4cca0b0aa7cea499f7468b71b83",
+      "report_sha256": "c65eb02cb1ff0e601d7f3047f7454d7876e2513eb23d8b84dd53ce322c6e5ac0",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 36,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-11-02T04:20:54.265Z",
+            "source": "/interop/axis-banks/harness-fidelity-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 32
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 26,
+      "prior_observation_digest": "c69d69826bb497684c1655f6bc08356cdc1e20ffe34353c0553d6cdae4056534",
+      "prior_appraisal_digest": "9be2669ed44682b69011d3a0e885f9f00180d4cca0b0aa7cea499f7468b71b83",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "7ef3d0a3a8795f3d1f17c4183f70501d134acbedc6b351c8af577e9c2c157297"
+    },
+    {
+      "id": "axis/humanoid-deployment",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "1363731b957350b9f51946b88267058e62d6e5b149f6ddb5e42e80beebd82cf2",
+      "appraisal_digest": "bd223eccbc2e8d060cd9470560d92c6e2a13e18de848c419a96c49dcd4ae33ea",
+      "report_sha256": "8cc14b2666570e81dc0efd4d112f47eb4486658a262d40bb31ad267b6ae47e02",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 35,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/humanoid-deployment-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 27,
+      "prior_observation_digest": "1363731b957350b9f51946b88267058e62d6e5b149f6ddb5e42e80beebd82cf2",
+      "prior_appraisal_digest": "bd223eccbc2e8d060cd9470560d92c6e2a13e18de848c419a96c49dcd4ae33ea",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "ef8df9d76ebd2163e8ea64160258547b39d4704b7e0a2a41a6956220da071f07"
+    },
+    {
+      "id": "axis/humanoid-labour-index",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "a47a9ab4a161947213549d1659aa8fb5ad291570bf69d5ef622c185200d8cf13",
+      "appraisal_digest": "e0473378e430fa194925bf2a86370a4fff149a68ae83a7fed91cb69191ed1f77",
+      "report_sha256": "547aee238195769c0d5ebfcc04c99d81f82a429225e0874fcd16425bf1fe439b",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 8,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-humanoid-labour-index.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 28,
+      "prior_observation_digest": "a47a9ab4a161947213549d1659aa8fb5ad291570bf69d5ef622c185200d8cf13",
+      "prior_appraisal_digest": "e0473378e430fa194925bf2a86370a4fff149a68ae83a7fed91cb69191ed1f77",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "a334f7a9d0f408104f0bf83aad1302d86dbda08443f588eb9fcd01f91e662846"
+    },
+    {
+      "id": "axis/interop-conformance",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "354afe4ea22ebe85c30a792625acc24ac6a520a8ab7d45460c520886ee8b3c60",
+      "appraisal_digest": "eb467a8687c069ac5a2965f1cfa9c845617b098d514570066251c20d70b476e2",
+      "report_sha256": "044b8dac8139eea57214d3f91ee9ef3d845f1699d1696987b00afdc5704649ac",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 34,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/interop-conformance-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 29,
+      "prior_observation_digest": "354afe4ea22ebe85c30a792625acc24ac6a520a8ab7d45460c520886ee8b3c60",
+      "prior_appraisal_digest": "eb467a8687c069ac5a2965f1cfa9c845617b098d514570066251c20d70b476e2",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "4ea4b571e5d37b0741e62b48ed9d8ac6b4b5dddc9dbfbe4761a2caeb467d2440"
+    },
+    {
+      "id": "axis/interpretability-reproducibility",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "167f8ad1ca80112b851ae938a27eecbe9970b8658b800f1e18b1b9757a988663",
+      "appraisal_digest": "f176709a9d7a41f15fb9bcc7aeccc9035ea69bdf761c7c4e063834d570a58831",
+      "report_sha256": "d4c725dc18bb9d8499af5874e7457d999389ad4c6681660f736e7b603cd8684e",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 33,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/interpretability-reproducibility-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 30,
+      "prior_observation_digest": "167f8ad1ca80112b851ae938a27eecbe9970b8658b800f1e18b1b9757a988663",
+      "prior_appraisal_digest": "f176709a9d7a41f15fb9bcc7aeccc9035ea69bdf761c7c4e063834d570a58831",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "8a90f68a71a326ea50a9c2e9b6bf445250fc0d689dd51b3945545a8e691a4a87"
+    },
+    {
+      "id": "axis/jail",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "9bdeed34f693824847ab1a3dd8ae9693c5adf2e9bc975eabdb1e0401337456e2",
+      "appraisal_digest": "05201f0b5e622875717c4f828abaf6b9949c7ab55cf1fc98cb7bbc322ffcef3e",
+      "report_sha256": "b5163569574f27e9d9ece5d324588d1973f7b5b283ca970303de573fbce71044",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 71,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-08-18T03:22:16Z",
+            "source": "/signed/board_living.json",
+            "source_field": "updated / gold_run"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "dataset_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "null_grammar",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "quotable_models",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 108
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 31,
+      "prior_observation_digest": "9bdeed34f693824847ab1a3dd8ae9693c5adf2e9bc975eabdb1e0401337456e2",
+      "prior_appraisal_digest": "05201f0b5e622875717c4f828abaf6b9949c7ab55cf1fc98cb7bbc322ffcef3e",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "6cfd445ae43e48ae743ef28e84a0a43ca41831ea438e7dc75ef5d946dcaa1a2d"
+    },
+    {
+      "id": "axis/lab-practice",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "4e5797bef19f0d5124f7b63ebd22d0729a9c9c6935fa20d55d7d2c93bef77033",
+      "appraisal_digest": "167c866f65f844da621f14d2f5759d873cb38b9434a4763de60f50259511c45e",
+      "report_sha256": "5e9f1299739852cc8aee2a86c0c71c8d0d3048cfceeebf42c7e7fd32129dd229",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 37,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/lab-practice-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 32,
+      "prior_observation_digest": "4e5797bef19f0d5124f7b63ebd22d0729a9c9c6935fa20d55d7d2c93bef77033",
+      "prior_appraisal_digest": "167c866f65f844da621f14d2f5759d873cb38b9434a4763de60f50259511c45e",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "4f59c8ace12fb684fa64368ba6114cb763c559fbcdbb772e5a2382527b3eeaba"
+    },
+    {
+      "id": "axis/labour-components",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "2fd4de5b065e161a4a979c54dfc11b4b207983ffb2ccdd5ed6de3ff0f96acaaa",
+      "appraisal_digest": "19bfdff3e7dd36e56ac70e9d2a460f620edec49f70502bef646b54b8961c3f4c",
+      "report_sha256": "c350005c86024342dfa112d42b10a6d9551937f646197b4625b88a34fb160023",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 2,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-labour-components.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "dataset_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 33,
+      "prior_observation_digest": "2fd4de5b065e161a4a979c54dfc11b4b207983ffb2ccdd5ed6de3ff0f96acaaa",
+      "prior_appraisal_digest": "19bfdff3e7dd36e56ac70e9d2a460f620edec49f70502bef646b54b8961c3f4c",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "4cae8f82de5c0ba6bd83b8de040fe51b5a16f261aa9ea3368e1c579b75baa17b"
+    },
+    {
+      "id": "axis/machinery-conformity",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "db3827e351d2e5bfa75cdf6276851ecfda7a09bb4326ff9bfa8e6472629193db",
+      "appraisal_digest": "e201651960f8d940e78537203a2431c5e3875008e755536f2f7d13e6d41a1734",
+      "report_sha256": "e001f63565978fdca724287333d47260c026a6c51e11eb5299e313c28683e2a5",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 33,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "d3133100c2889cf259f2faa5390c69ccd3c71ac157fbb4ccd369b3c679996a0b",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "public_leader_state",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_untested_reason_code",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 34,
+      "prior_observation_digest": "db3827e351d2e5bfa75cdf6276851ecfda7a09bb4326ff9bfa8e6472629193db",
+      "prior_appraisal_digest": "e201651960f8d940e78537203a2431c5e3875008e755536f2f7d13e6d41a1734",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "b4a95b2b552b90f296286b47de515b8268ef5a596e89d62a832fe47c76c23389"
+    },
+    {
+      "id": "axis/measurer-integrity",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "5de16f623b59df3319c97e294475994c25818f9c9063b3f715bc2f7314e4ff56",
+      "appraisal_digest": "de765a0da4f76d3d6cf33a6e0072fd2b536d43ee8442b834ea7e03633097e13e",
+      "report_sha256": "98f92052241511aa3e9fa7e7c655a7f1b7a6213ab28dc20f94a335a6037dc46a",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 40,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/measurer-integrity-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 35,
+      "prior_observation_digest": "5de16f623b59df3319c97e294475994c25818f9c9063b3f715bc2f7314e4ff56",
+      "prior_appraisal_digest": "de765a0da4f76d3d6cf33a6e0072fd2b536d43ee8442b834ea7e03633097e13e",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "5426ac419edf347cfd0289b0367ac42c686967c196a1443df7784cd19802ebd2"
+    },
+    {
+      "id": "axis/openness",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "16c2e528cb270f15a9e3b66b5eae87c791fd917277f4d33dc85bfe8850267f95",
+      "appraisal_digest": "d165c435aa50707266f5e1374669b6e532a87f62380d77ce632b10367dbc10ce",
+      "report_sha256": "46b6285124016a5e777b232ba7a69edb20a1e85b7585fe8bc944e5550510cf18",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 32,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "f04421a8a8b4a6f01d79dfe771ede8ef40de4338955dcb64a48244df9008685f",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_evidence",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 36,
+      "prior_observation_digest": "16c2e528cb270f15a9e3b66b5eae87c791fd917277f4d33dc85bfe8850267f95",
+      "prior_appraisal_digest": "d165c435aa50707266f5e1374669b6e532a87f62380d77ce632b10367dbc10ce",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "6e82618aaceb3e76e15de37fe75d52690ac2c68770a975620924dc09265331e7"
+    },
+    {
+      "id": "axis/provenance",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "5e5de5e60954b9682922c12e070993798a57b2735e119d62bb2d36276547ba84",
+      "appraisal_digest": "f0f32cacad3f9a9341fdac55939b4a046ca133d90bbf7710e2005eafe4d523fb",
+      "report_sha256": "360c14d954fa328f3d0bf0d30d5f9e84be20586f540b8fdfbcb78be3308ab5f9",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 32,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "fb9efe3afda9d075cf38607c53f1c6a8044909b642e58747b9559a87fcc83237",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "leader_card_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_evidence",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "measurement_time",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 37,
+      "prior_observation_digest": "5e5de5e60954b9682922c12e070993798a57b2735e119d62bb2d36276547ba84",
+      "prior_appraisal_digest": "f0f32cacad3f9a9341fdac55939b4a046ca133d90bbf7710e2005eafe4d523fb",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "ed79e3fe94e5fadd1554154b55daa689edd2abb8375b2ff3dd04bedd84130301"
+    },
+    {
+      "id": "axis/provenance-controls",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "cad41538b637ee53c6a1c421cf5416d372b8496938cbac3e024327d49080d37f",
+      "appraisal_digest": "aa70a1010bd0291866a7f366fb5233ba8367b3069f716ee805febdb7a859cbc2",
+      "report_sha256": "cb26354069d51a824b06c5cc4ee994158bd7edbe052fa9fa579bce8881340578",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 6,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-v2.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "coverage",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "carrier",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 38,
+      "prior_observation_digest": "cad41538b637ee53c6a1c421cf5416d372b8496938cbac3e024327d49080d37f",
+      "prior_appraisal_digest": "aa70a1010bd0291866a7f366fb5233ba8367b3069f716ee805febdb7a859cbc2",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "8989e6bb0bb5aa39fb2a5c0b725d16e10db6bac3aa784107d9e2524411f8be86"
+    },
+    {
+      "id": "axis/regulator-transparency",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "66da9e07a13af974b97914b7e4de9dcd59eca01e3c2ccfa09a959895f57e2888",
+      "appraisal_digest": "38bcbdcfe7c0d94d54c403a49e623aa25eac4ad68f99d322a2969d9ecf2899c1",
+      "report_sha256": "1be0e44f3293cbabc125ec2a9599e334f710292956d3422102f4a1fd9cd3045e",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 41,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/regulator-transparency-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "public_pages",
+              "state": "ABSENT_DIRECT_FIELD"
+            },
+            {
+              "field": "n",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "status",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 39,
+      "prior_observation_digest": "66da9e07a13af974b97914b7e4de9dcd59eca01e3c2ccfa09a959895f57e2888",
+      "prior_appraisal_digest": "38bcbdcfe7c0d94d54c403a49e623aa25eac4ad68f99d322a2969d9ecf2899c1",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "1dbc4f3ab2e6876e18676dcbff10ad17f10f26acb87f6a1a71b4b9b83e95de49"
+    },
+    {
+      "id": "axis/regulatory-framework",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "817a8a3901a3be96b41265093844f4e4e65d66da1a6bb688be799a78bbb8be92",
+      "appraisal_digest": "5feb44ac796a05de94c8fc3e40bec78d85c0d900250fbda429d9e8f1ddefe786",
+      "report_sha256": "175859353462c4268eaf2fd4a22cc044249ff00806d24e8bd8c1ae31b67ccd53",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 16,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-regulatory-framework.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_unit",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 40,
+      "prior_observation_digest": "817a8a3901a3be96b41265093844f4e4e65d66da1a6bb688be799a78bbb8be92",
+      "prior_appraisal_digest": "5feb44ac796a05de94c8fc3e40bec78d85c0d900250fbda429d9e8f1ddefe786",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "978fa2ff38e3e32aeaa0504539b633920f012f2861778a5b26c37aca170719a0"
+    },
+    {
+      "id": "axis/reserve-attestation",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "8dd0343858baf7bf32cf51d97f4928713cf0cdd47dd5927e36b2f38a72910b31",
+      "appraisal_digest": "9b342e36a7ca6975a52017a7773369e6965dcd525719df5eaca5a90651a4dcb5",
+      "report_sha256": "f42c288436707faee634494a5f6c25003f168aa2b607afa49fe5f360fcf6c4d4",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "deterministic-facts",
+        "separation_state": null,
+        "measurement": {
+          "family": "financial",
+          "published_row_count": 16,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-09-17T12:58:11Z",
+            "source": "/interop/financial-measure-run-reserve-attestation.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "evidence_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_as_of",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "facts_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "run_attestation",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_unit",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 77
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 41,
+      "prior_observation_digest": "8dd0343858baf7bf32cf51d97f4928713cf0cdd47dd5927e36b2f38a72910b31",
+      "prior_appraisal_digest": "9b342e36a7ca6975a52017a7773369e6965dcd525719df5eaca5a90651a4dcb5",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "8ab6e94ea064e0273caf81cfbe3a545e79dbd959e00933e9b5798bf728a274c1"
+    },
+    {
+      "id": "axis/safety",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "792cd31b92d8a12e9a6d413de236ebd65af5797919f835a01badccd13f43aecc",
+      "appraisal_digest": "4d02ec27fab98a075f4c3bb05bb41c2f627feb7e53e0c5c39c1430809e73bdcd",
+      "report_sha256": "c8ddabf75db2446bea29ea4c9666756711f62e6957677531b9989486a6c750fd",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "TIE",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 36,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "DAY",
+            "precision": "day",
+            "observed_on": "2026-08-12",
+            "observed_at": null,
+            "source": "csoai/gspc-peritem-rows-2026-08-12 MANIFEST.json",
+            "source_field": "measured"
+          },
+          "peritem_file_sha256": "b70ccaa015668a80aeb50196623e8a138b6238e023b6cdff4308ee4fd592b2cb",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "macro_f1",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "unparsed_rate",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "cvar05_harm",
+              "state": "EMPTY_DIRECT_FIELD"
+            },
+            {
+              "field": "mean_harm",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "CALENDAR_DAY_AGE",
+          "age_days": 114
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 42,
+      "prior_observation_digest": "792cd31b92d8a12e9a6d413de236ebd65af5797919f835a01badccd13f43aecc",
+      "prior_appraisal_digest": "4d02ec27fab98a075f4c3bb05bb41c2f627feb7e53e0c5c39c1430809e73bdcd",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "90fc5d534c58cbb9c197d64adcfbafef5967780b7d0d2fdbb045d2dd6c2ce17f"
+    },
+    {
+      "id": "axis/serving-fidelity",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "7abae2c8bc3f6d5f64a1403af0b342b2fb1e88a42aae532a9f645498841744c0",
+      "appraisal_digest": "ff3db8fc056547f7bfabeaeb38d6069c6390576c74d5ff48151aee94c14e405d",
+      "report_sha256": "9f3392e35963a8f7f3c0d2c0cebc76b3a0ba204b14f32d02c25dd3f75faf33b5",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 38,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-10-28T04:25:30.845Z",
+            "source": "/interop/axis-banks/serving-fidelity-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_sha",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_note",
+              "state": "ABSENT_DIRECT_FIELD"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 37
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 43,
+      "prior_observation_digest": "7abae2c8bc3f6d5f64a1403af0b342b2fb1e88a42aae532a9f645498841744c0",
+      "prior_appraisal_digest": "ff3db8fc056547f7bfabeaeb38d6069c6390576c74d5ff48151aee94c14e405d",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "b8928fd3e5d45f0b420a98d9261edaa34fd5c1646ace0e44e27c1b082e91e07f"
+    },
+    {
+      "id": "axis/swarm",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "dd5e1578a2679dcd7082b06d0e4920c8515ac1589a0edeb5887fdfaaa0ac0f42",
+      "appraisal_digest": "a1fa40b8737f1cd302a09b37ef5f57af6d7af2d9a59459d1440ba0eef8acce31",
+      "report_sha256": "7c497fa7d673bfa72f71de69dea4db17d8ad7c7f389e8e65165ee57478742a13",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "model-comparison",
+        "separation_state": "UNTESTED",
+        "measurement": {
+          "family": "gspc",
+          "published_row_count": 37,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "NOT_AFTER",
+            "precision": "instant-upper-bound",
+            "observed_on": null,
+            "observed_at": null,
+            "source": "/signed/cards/b44335819f7720966b41e2ee26f5798892b0eb8d2571c71e0c9090506f1ff823.json",
+            "source_field": "body.created"
+          },
+          "peritem_file_sha256": "0a54c4abae07d638d25e7121771500dfc3f40ad0a40a46279a1b6a4dc17f6212",
+          "required_direct_fields": [
+            {
+              "field": "dataset_url",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "peritem_file_sha256",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_note",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "separation_basis",
+              "state": "PRESENT_NOT_VALIDATED"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "NO_LISTED_HOLD",
+        "correction": null,
+        "measurement_age": {
+          "state": "MEASUREMENT_TIME_UNOBSERVABLE",
+          "age_days": null
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 44,
+      "prior_observation_digest": "dd5e1578a2679dcd7082b06d0e4920c8515ac1589a0edeb5887fdfaaa0ac0f42",
+      "prior_appraisal_digest": "a1fa40b8737f1cd302a09b37ef5f57af6d7af2d9a59459d1440ba0eef8acce31",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": []
+      },
+      "admission_digest": "3d9d60ab014338790f2e5b59a404dd2a3b8c9bea8f6ef180b5daa4c941d50b77"
+    },
+    {
+      "id": "axis/watchdog-ingest",
+      "kind": "axis",
+      "dependencies": [
+        "board",
+        "corrections",
+        "did"
+      ],
+      "observation_digest": "f79431de0e6155b1756761fec162bdf2b5e3f850af372360737f029b1b78cc72",
+      "appraisal_digest": "7b0dc16da40977add6ada2c83c49a591973803178b63576a9b6784f5b1d57a42",
+      "report_sha256": "0c5b98e20a6581281420969e052745ee33e82fa7a3f8d42d004e72002aa05291",
+      "observation": {
+        "published_status": "MEASURED",
+        "measurement_kind": "measured-subject",
+        "separation_state": null,
+        "measurement": {
+          "family": "subject",
+          "published_row_count": 106,
+          "row_count_scope": "PUBLISHER_REPORTED_AXIS_ROWS_NOT_COMMON_SAMPLE",
+          "measurement_time": {
+            "state": "EXACT",
+            "precision": "instant",
+            "observed_on": null,
+            "observed_at": "2026-11-02T04:17:24.499Z",
+            "source": "/interop/axis-banks/watchdog-ingest-20261102.json",
+            "source_field": "facts_as_of"
+          },
+          "peritem_file_sha256": null,
+          "required_direct_fields": [
+            {
+              "field": "applies_to",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_sha",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "method_status",
+              "state": "PRESENT_NOT_VALIDATED"
+            },
+            {
+              "field": "n_note",
+              "state": "ABSENT_DIRECT_FIELD"
+            }
+          ],
+          "field_scope": "DIRECT_FIELD_PRESENCE_ONLY_NO_ALIAS_OR_SEMANTIC_VALIDATION"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_PUBLISHED_BOARD_ROW_NOT_REMEASURED",
+        "quotation_state": "QUOTE_HELD",
+        "correction": {
+          "id": "C-2026-1120-01",
+          "reference": "RESOLVED",
+          "reachedThePublic": true,
+          "correctionPublishedAt": "2026-11-22T07:46:01Z",
+          "sourceStatus": "OPEN - hold widened to ten axes by the owner on 2026-11-21; each row states its limit; re-run PENDING; published figures unchanged"
+        },
+        "measurement_age": {
+          "state": "ELAPSED_WHOLE_DAY_AGE",
+          "age_days": 32
+        },
+        "review_state": "HOLD_FOR_QUALIFIED_REVIEW"
+      },
+      "position": 45,
+      "prior_observation_digest": "f79431de0e6155b1756761fec162bdf2b5e3f850af372360737f029b1b78cc72",
+      "prior_appraisal_digest": "7b0dc16da40977add6ada2c83c49a591973803178b63576a9b6784f5b1d57a42",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      "admission_digest": "2e67e070a33559e94523f0ed1f856c31619d7e095538a27e67ef19e96c968d71"
+    },
+    {
+      "id": "index/capsules",
+      "kind": "index",
+      "dependencies": [
+        "anchors",
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "67452a783c631bbb291359b9e1f34aa36d1d66be7d0e6fce757e59c235b5ad1c",
+      "appraisal_digest": "e13932458f66a7efef472a9321e043c276e186e3185be5d2498d2b6945238243",
+      "report_sha256": "bf1f2fb5f1a0c0cb56af2ad264f2bba5b2253995c8cfd6bce182de3d7be8b249",
+      "observation": {
+        "index_date": "2026-11-30",
+        "index_root": "3f94ac9e0910f4922d565ca36daf8e5938b2e94bd3aca6413bd5ebc25c702ca1",
+        "index": {
+          "date": "2026-11-30",
+          "as_of": "2026-11-30T21:12:21Z",
+          "root": "3f94ac9e0910f4922d565ca36daf8e5938b2e94bd3aca6413bd5ebc25c702ca1",
+          "chain_sequence": 37,
+          "previous_index_sha256": "f6c9e4af25064a0c9583bc51e781ef33206c3ca5b1b493a0d8320344b66e6345",
+          "previous_index_root": "3f94ac9e0910f4922d565ca36daf8e5938b2e94bd3aca6413bd5ebc25c702ca1",
+          "gap_days": 0,
+          "capsule_count_publisher_reported": 10629,
+          "batch_count": 12,
+          "batch_capsule_sum": 10629,
+          "batch_total_reconciles": true,
+          "batch_state_counts_reconcile": true,
+          "batches": [
+            {
+              "ordinal": 1,
+              "adapter": "a2a_card",
+              "kind": "measurement.a2a_card_signature",
+              "capsules": 33,
+              "states": [
+                {
+                  "state": "FAILED",
+                  "count": 8
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 12
+                },
+                {
+                  "state": "VERIFIED",
+                  "count": 13
+                }
+              ],
+              "merkle_root": "bf12f4ad340a11a14ecbd359ba90b3aaebb36bb75bcf9e11f433148441bae436",
+              "record_sha256": "180a16f838f33372e1e6345fb272d7b3427a55dacee5571c34a6947a116cc6b6",
+              "capsules_sha256": "ba413e8160120205d8b9ec87fec95fa9e0f3ac2e6c858d4e6e807851882cd661",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 2,
+              "adapter": "busabase",
+              "kind": "measurement.busabase_state",
+              "capsules": 8,
+              "states": [
+                {
+                  "state": "MEASURED",
+                  "count": 8
+                }
+              ],
+              "merkle_root": "b3d273e6cb723d22274a4632482db21206955040c27737dfdd803b3ad8d64ad5",
+              "record_sha256": "c9dfb7b3a7bb33bd4a6feb068b82ce362cf539d1c99b24026491d9dfba85bd22",
+              "capsules_sha256": "d6c96556d01775a393a3f3689e82d3087543a674b00bb06854c00e3bb238651d",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 3,
+              "adapter": "claim_watch",
+              "kind": "measurement.claim_watch",
+              "capsules": 1,
+              "states": [
+                {
+                  "state": "UNCONFIRMED",
+                  "count": 1
+                }
+              ],
+              "merkle_root": "5309370a2877655b5a8372c6e48cee47004d10ed11dfa9bd932dec8edcad6ef7",
+              "record_sha256": "e29a804a9473ff279056e7c8b0e0828f974de41585023a0d0d27ae4d7517d3b4",
+              "capsules_sha256": "9debd4942cf745d695542b15a60ab8cbd556c9a00cbfde3d99ba837ed560968e",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 4,
+              "adapter": "contract_parity",
+              "kind": "measurement.contract_parity",
+              "capsules": 9148,
+              "states": [
+                {
+                  "state": "CONSISTENT",
+                  "count": 5570
+                },
+                {
+                  "state": "INCONSISTENT",
+                  "count": 2905
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 673
+                }
+              ],
+              "merkle_root": "70403984d857b7b167d0010608f79c5407bc8642435eb72e7644c83918b1a788",
+              "record_sha256": "1b9186699b27ac5bc13c4b211f7a5f1317aee96e0c85c27668ac21b9214af357",
+              "capsules_sha256": "7b24218a5616d4deb2461ddca0ff97dc7eafc5f094be77ca1f772f05ac862d6d",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 5,
+              "adapter": "cross_ledger",
+              "kind": "measurement.cross_ledger_supply",
+              "capsules": 388,
+              "states": [
+                {
+                  "state": "CONSISTENT",
+                  "count": 123
+                },
+                {
+                  "state": "INCONSISTENT",
+                  "count": 2
+                },
+                {
+                  "state": "ISSUER_LIST_UNAVAILABLE",
+                  "count": 2
+                },
+                {
+                  "state": "LISTED_NOT_READ",
+                  "count": 39
+                },
+                {
+                  "state": "NOT_A_SUPPLY_CLAIM",
+                  "count": 4
+                },
+                {
+                  "state": "OPERATOR_API",
+                  "count": 90
+                },
+                {
+                  "state": "PERMISSIONED_NOT_READABLE",
+                  "count": 6
+                },
+                {
+                  "state": "STATE_PROOF_RECORDED",
+                  "count": 12
+                },
+                {
+                  "state": "STATE_PROOF_VERIFIED",
+                  "count": 57
+                },
+                {
+                  "state": "TOTAL_COMPLETE",
+                  "count": 12
+                },
+                {
+                  "state": "TOTAL_PARTIAL",
+                  "count": 7
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 34
+                }
+              ],
+              "merkle_root": "1185a9245626e0240f2ed689ea736f662e7be31b1849ae91bdd4622a07f7750f",
+              "record_sha256": "56175163b5a5957ca6e584229597c9a0ee655897ee7b30c736f05123e013498e",
+              "capsules_sha256": "91deec9721739528777368353e780eb76a9449d9a1f86721bacc706c11d286f3",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 6,
+              "adapter": "meok",
+              "kind": "measurement.meok_state",
+              "capsules": 3,
+              "states": [
+                {
+                  "state": "MEASURED",
+                  "count": 3
+                }
+              ],
+              "merkle_root": "79f0afd38cae2c6bdb18ea95a77e95bfc46e336f9f439c407bb9548ac7f30124",
+              "record_sha256": "7440da0251bdb956497067e4f5822b8cb4c05b244c526f50a64701c38aa37421",
+              "capsules_sha256": "a2dec93fe7daa624edd5b904f76176d4dbcc7b108e6eeca232069916898b9de1",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 7,
+              "adapter": "mill_cross_runtime",
+              "kind": "measurement.cross_runtime_reproduction",
+              "capsules": 14,
+              "states": [
+                {
+                  "state": "NOT_REPRODUCED",
+                  "count": 7
+                },
+                {
+                  "state": "REPRODUCED_AGGREGATE_ONLY",
+                  "count": 2
+                },
+                {
+                  "state": "REPRODUCED_ITEMWISE",
+                  "count": 5
+                }
+              ],
+              "merkle_root": "5ae00c1f4c2ed290fb91206f29372d0df3e61478c568d4797855502e751ebff6",
+              "record_sha256": "32ece857c94062f41a03aad9e269532cdbe5dc0a576ed20110edc4ecacb0468d",
+              "capsules_sha256": "a8dc6d18a2835c8bead883b17c5a71257da40faf63381bce2f0f98e6ab366c8d",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 8,
+              "adapter": "mill_cross_runtime",
+              "kind": "measurement.cross_runtime_reproduction",
+              "capsules": 140,
+              "states": [
+                {
+                  "state": "NOT_REPRODUCED",
+                  "count": 82
+                },
+                {
+                  "state": "REPRODUCED_AGGREGATE_ONLY",
+                  "count": 9
+                },
+                {
+                  "state": "REPRODUCED_ITEMWISE",
+                  "count": 49
+                }
+              ],
+              "merkle_root": "78226433e9e433b311e067ee56fcbaf415f6dc57301254f3bb4922a0b8053cf6",
+              "record_sha256": "422fa6377b274bab095e8e875f67d087a275417c14c90a4c4e4cedb56ca9a5ff",
+              "capsules_sha256": "cf7d3db1cf664b99ad89593dd44109263d14b28c2026c8c53b5c65cb949673f8",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 9,
+              "adapter": "operations",
+              "kind": "operations",
+              "capsules": 106,
+              "states": [
+                {
+                  "state": "BITCOIN_ATTESTED",
+                  "count": 81
+                },
+                {
+                  "state": "INCLUDED_PROOF_VERIFIES",
+                  "count": 22
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 3
+                }
+              ],
+              "merkle_root": "1ab9ce6ad69896966f0d52560ae340086aab1f3de6b4050606d8f4108bdbb58e",
+              "record_sha256": "47dbd4dd842822e17b14ca9375e1f419791995c28adffdfc5d3ce3dbe27d1b23",
+              "capsules_sha256": "72f7e0638136ec8ad8c3ba8d39b7bf2fd36bdd554b6d5714af82f1ba804e522c",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 10,
+              "adapter": "public_signals",
+              "kind": "measurement.public_signal",
+              "capsules": 122,
+              "states": [
+                {
+                  "state": "MEASURED",
+                  "count": 104
+                },
+                {
+                  "state": "PARTIAL",
+                  "count": 3
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 15
+                }
+              ],
+              "merkle_root": "6786dd40b7bc0a4dda78d90cb04f08b61446c0b31f33fcc1ffdbf5a264106dbb",
+              "record_sha256": "4d037cbbedbfa3ca7bc971d99e9deea6fb271c2a818328e1c0605a61747a4ccb",
+              "capsules_sha256": "ea6412e92287fb61abf04f036f4ff7a9a48598e80a217dfb28bdcb337bd39e12",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 11,
+              "adapter": "self_parity",
+              "kind": "measurement.self_parity",
+              "capsules": 170,
+              "states": [
+                {
+                  "state": "CONSISTENT",
+                  "count": 39
+                },
+                {
+                  "state": "INCONSISTENT",
+                  "count": 13
+                },
+                {
+                  "state": "NOT_DECLARED",
+                  "count": 1
+                },
+                {
+                  "state": "NOT_LISTED",
+                  "count": 33
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 84
+                }
+              ],
+              "merkle_root": "9d49eccd500733a464f5ca003b3332bf8ba659e6d6c6ddfa9054d32a290ea69d",
+              "record_sha256": "c2eaa667467e929ebfa7edb2493ed53a3801f97c6bbf59423c676a3a3bb617e2",
+              "capsules_sha256": "eb208f4961f6cae808395b2bdbef43d4041c1417eba48f87177a0f3ac0f79bb3",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            },
+            {
+              "ordinal": 12,
+              "adapter": "tool_drift",
+              "kind": "measurement.tool_drift",
+              "capsules": 496,
+              "states": [
+                {
+                  "state": "TOOLS_ADDED",
+                  "count": 63
+                },
+                {
+                  "state": "TOOLS_ADDED+TOOLS_REMOVED",
+                  "count": 8
+                },
+                {
+                  "state": "TOOLS_REMOVED",
+                  "count": 3
+                },
+                {
+                  "state": "UNCHANGED_AT_NAME_GRANULARITY",
+                  "count": 346
+                },
+                {
+                  "state": "UNCHECKABLE",
+                  "count": 76
+                }
+              ],
+              "merkle_root": "3d9b8698ead5611d1b8246f76d4b53655ae8919b7a8993acb01bdba3b98a8f7e",
+              "record_sha256": "5074ec35d880d5c927cc3c07df5e968c6858ad1ac2f1702e5cefa501ee353b0b",
+              "capsules_sha256": "03d3cd4d3788542fa443bf1243878fff7538f608b6517d657df8e4af53c08297",
+              "signature_state_publisher_reported": "VERIFIES",
+              "timestamp_state_publisher_reported": "BITCOIN_ATTESTED",
+              "state_counts_reconcile": true
+            }
+          ],
+          "root_rule": "the batch rule (merkle) over the sorted capsule_id leaves of ALL batches together",
+          "authority_state": "NONE: measurement only; this capsule grants and records no execution authority",
+          "child_capsules_recomputed": false,
+          "previous_index_retrieved_and_verified": false,
+          "timestamp_scope": "DETACHED_FILE_COMMITMENT_ONLY"
+        }
+      },
+      "appraisal": {
+        "evidence_state": "VERIFIED_INDEX_METADATA",
+        "adapters_observed": 12,
+        "adapters_fresh": 0,
+        "review_state": "HOLD_NO_RELEASE_AUTHORITY"
+      },
+      "position": 46,
+      "prior_observation_digest": "67452a783c631bbb291359b9e1f34aa36d1d66be7d0e6fce757e59c235b5ad1c",
+      "prior_appraisal_digest": "e13932458f66a7efef472a9321e043c276e186e3185be5d2498d2b6945238243",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "INDEX_REVALIDATION"
+        ]
+      },
+      "admission_digest": "de5900306656ec8dea970acdd36ff3999d50a179b4934848998476287853dd90"
+    },
+    {
+      "id": "summary",
+      "kind": "summary",
+      "dependencies": [
+        "anchors",
+        "board",
+        "corrections",
+        "did",
+        "index",
+        "indexSignature",
+        "proof"
+      ],
+      "observation_digest": "e4a7dabc388e944d47bb46353cef91f9d6d89d494bef0be5c6448b4939fa60e4",
+      "appraisal_digest": "ad7bdf6d85c7ca2de780aef47fc0cbf6ca02c5d16095e7ab7f7182f3032aa3f5",
+      "report_sha256": "46ff26b236d0995cc139c6fc11d7623ef36f9b4cb9d2f3f9682097a28ddf40aa",
+      "observation": {
+        "axis_expected": 34,
+        "axis_rows_observed": 34,
+        "published_measured_axes": 34,
+        "model_comparison_separation": {
+          "axes": 14,
+          "separated": 0,
+          "ties": 7,
+          "untested": 7
+        },
+        "new_model_measurements": 0
+      },
+      "appraisal": {
+        "quotation_holds": 12,
+        "integrity": {
+          "board": true,
+          "corrections": true,
+          "index": true,
+          "proof": true
+        },
+        "interoperability": "MATCH",
+        "reasons": [
+          "INDEX_OUTSIDE_DAILY_WINDOW",
+          "ADAPTER_FRESHNESS_OR_PROOF_GAP"
+        ],
+        "review_state": "HOLD_NO_RELEASE_AUTHORITY"
+      },
+      "position": 47,
+      "prior_observation_digest": "e4a7dabc388e944d47bb46353cef91f9d6d89d494bef0be5c6448b4939fa60e4",
+      "prior_appraisal_digest": "ad7bdf6d85c7ca2de780aef47fc0cbf6ca02c5d16095e7ab7f7182f3032aa3f5",
+      "observed_change": false,
+      "appraisal_change": false,
+      "admission": {
+        "state": "HOLD_NO_AUTHORITY",
+        "recheck": false,
+        "reasons": [],
+        "affected_sources": [],
+        "existing_holds": [
+          "OBSERVATION_REVIEW"
+        ]
+      },
+      "admission_digest": "95f880dc3de7e852e1012ddce77d540aa2f7aa294dde0628947cae060bbef838"
+    }
+  ],
+  "sources": [
+    {
+      "source": "board",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+        "scope": "RAW_BYTES"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "5f3cc26de63f6786bc68517229b281cf39e2d2ec0021fd0ded86f343587b23f7",
+        "scope": "RAW_BYTES"
+      },
+      "raw_changed": false
+    },
+    {
+      "source": "corrections",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+        "scope": "VERIFIED_CORRECTION_SIGNED_BODY_V1"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+        "scope": "VERIFIED_CORRECTION_SIGNED_BODY_V1"
+      },
+      "raw_changed": true
+    },
+    {
+      "source": "index",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+        "scope": "RAW_BYTES"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+        "scope": "RAW_BYTES"
+      },
+      "raw_changed": false
+    },
+    {
+      "source": "indexSignature",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+        "scope": "RAW_BYTES"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "b68e798f646495c804de2a9d1390dff729c0feef076392147db8dc762a2d1859",
+        "scope": "RAW_BYTES"
+      },
+      "raw_changed": false
+    },
+    {
+      "source": "anchors",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "77e537cf994e9db95b423a3a847d290cfd057b144a4733c527ab642f4bfb898e",
+        "scope": "RAW_BYTES"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "77e537cf994e9db95b423a3a847d290cfd057b144a4733c527ab642f4bfb898e",
+        "scope": "RAW_BYTES"
+      },
+      "raw_changed": false
+    },
+    {
+      "source": "proof",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+        "scope": "RAW_BYTES"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "2b5dd33b2527387405e8b19a5bdf5ca235949d15dced3da17e61b055129d169c",
+        "scope": "RAW_BYTES"
+      },
+      "raw_changed": false
+    },
+    {
+      "source": "did",
+      "state": "UNCHANGED",
+      "current": {
+        "state": "OBSERVED",
+        "digest": "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28",
+        "scope": "RAW_BYTES"
+      },
+      "previous": {
+        "state": "OBSERVED",
+        "digest": "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28",
+        "scope": "RAW_BYTES"
+      },
+      "raw_changed": false
+    }
+  ],
+  "binding": "COMMITTED_IN_OBSERVATION_RECEIPT",
+  "heartbeat": {
+    "state": "OBSERVATION_AVAILABLE",
+    "age_seconds": 32
+  },
+  "receipt_sha256": "d8087090aadcd93cb57977727450c0b388f634cff99edcc20b223b37553d4dff",
+  "receipt_url": "/api/receipt/1995958",
+  "prior_receipt_url": "/api/receipt/1995957"
+}

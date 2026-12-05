@@ -1,0 +1,45 @@
+{
+  "schema": "csoai.claim-watch-bounded-first-pass/0.1",
+  "observed_at": "2026-12-04T06:19:49Z",
+  "scope": "FIRST_PASS_ONLY_NOT_ADMITTED_NO_SECOND_READ_NO_PUBLISHED_LEDGER_CHANGE",
+  "source_revision": "8f4dc8bdd74bfe47fde8a372d665ba01e095afec",
+  "results": [
+    {
+      "registry_id": "claimreg-hiring-platforms-2026-09-24-rev2",
+      "read_at": "2026-12-04T06:19:49Z",
+      "claims_read": 29,
+      "http_counts": {
+        "200": 23,
+        "None": 1,
+        "302": 1,
+        "404": 4
+      },
+      "unchanged_comparable": 4,
+      "changed_once": 19,
+      "failed_reads": 6,
+      "not_comparable": 0,
+      "candidate_state": "FETCH_FAILED",
+      "confirmed_changes": 0,
+      "readings_sha256": "f6ad0d0cc1bc31aa24e24399b114e16f9c68c8edceee0d5261383d42d927d7a3",
+      "second_read": "NOT_RUN"
+    },
+    {
+      "registry_id": "claimreg-ondo-chainlink-maintenance-20260928T023900Z",
+      "read_at": "2026-12-04T06:19:35Z",
+      "claims_read": 8,
+      "http_counts": {
+        "200": 7,
+        "402": 1
+      },
+      "unchanged_comparable": 0,
+      "changed_once": 0,
+      "failed_reads": 1,
+      "not_comparable": 7,
+      "candidate_state": "FETCH_FAILED",
+      "confirmed_changes": 0,
+      "readings_sha256": "34a76ee2352cad933835538b59fed72bb8ef5a86842c4a880342bc7bc62d8b05",
+      "second_read": "NOT_RUN"
+    }
+  ],
+  "production_authority": false
+}

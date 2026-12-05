@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-12-04T05:31:44.958781+00:00",
+  "archive_sha256": "ac2921ada1871facf138cf1e7a855ee93b9355842b8cbfff0d1ba1a9b233d3e3",
+  "archive_bytes": 256785,
+  "oracle_restore_replay_byte_identical": true,
+  "archive_return_byte_identical": true,
+  "receipt_count": 24,
+  "linked_pairs": 23,
+  "committed_memory_manifests": 1,
+  "scope": "PUBLIC_RECEIPT_WINDOW_AND_VERIFIER_ONLY_NOT_FULL_SYSTEM_OR_KEY_BACKUP"
+}

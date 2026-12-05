@@ -1,0 +1,32 @@
+{
+  "schema": "csoai.openshift-recovery-artifacts/0.1",
+  "files": {
+    "candidate-index-leaf-audit.json": "339674fdb5be10d0df9ec5bd6a4a6eec478506e83f221c3a8932e13b53dacce2",
+    "candidate-index-signature-readback.json": "825a3862bf6f7c7eeecdee60ff656142706d4e049c2b0e7e268291a0555001ed",
+    "facts-readback.json": "ff29f539d9935679e795082873f074a833bc863631f4243801b891252021ab72",
+    "index-fixture/2026-11-30.json": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+    "index-fixture/2026-12-02.json": "079f1154c798bd996e7b16d8915d871402e208fe97aee9165506bc222c9e389f",
+    "index-fixture/2026-12-03.json": "8d4ee068490d774d24898d90cab5daa7bbd5de6a01e78b472155a1c6bf596827",
+    "index-fixture/anchors.json": "7879fb94780a8aeb8f2dbad764cb271e2b7ae86b491a63ab35545c9594bcf0d1",
+    "index-fixture/batches/a2a_card.json": "d509c87797581f871dfcca872c55449623f862e9a7058c51d7a5a2abbc4446fe",
+    "index-fixture/batches/busabase.json": "a99c177d4a00e91a0cb8c13906b25c7bc254091d88a29f60bac4cb16b194e3fd",
+    "index-fixture/batches/claim_watch.json": "5a1b17e4f7ce88fd3e26e58bbc84dae851d772aa14658bc6d0dbc1816042d564",
+    "index-fixture/batches/contract_parity.json": "4f0903244ae0aa20b9cd569de5dd7fcdfa572d4038c1b5a6d4d370618d295ee2",
+    "index-fixture/batches/cross_ledger.json": "02c5f9e5b042f77d5413522ccc30afeb2e7cc7f8aef0f1438d8ab75deedf42ae",
+    "index-fixture/batches/meok.json": "14786d8ac0a586878384dfefb88f8ae9a4ea2ddbf32240d9fd8ee2f59c920b6f",
+    "index-fixture/batches/mill_cross_runtime-5ae00c1f4c2e.json": "00111f3e8fa28132c6a2d8bfea15149a017291bf54f64cddc54e353e3d50ef30",
+    "index-fixture/batches/mill_cross_runtime-78226433e9e4.json": "20f5ba19f13643bb6905f1e6693761b5c3a72dd41c77e92399758c8ffce8b2ff",
+    "index-fixture/batches/operations.json": "de729d48dc0a5f26cb0f9e637e818ea6bd9af78a1c8a24250224bd45e86a91ca",
+    "index-fixture/batches/public_signals.json": "7899086faefdf3597c978e1b8b4b76d201ae4bc37ec22e93e9c49e053b3baffc",
+    "index-fixture/batches/self_parity.json": "ab7ba215fab5f9b6cd2df8c1b728fbf3b3fd48522a96fe6aa0fe39c54f3a8724",
+    "index-fixture/batches/tool_drift.json": "9982a0a02eadf2ffdb638f70216771cf9ae8995ce7da8081416a92510d7082cb",
+    "index-fixture/index.json": "6e70e0d1157f77ac6b1ef300e73dbcf3a3886481810024aa8deae51c543afa7e",
+    "index-fixture/index.json.ots": "4b93460351c8b0ef02d8650c48fe8edef38208f90cf99177a2695ac14b29f86f",
+    "index-fixture/index.signed.json": "241b4d39285fedbc1097dec78f0a2a9247e8cc33a5165c81a8675c6bd5c99583",
+    "model-readback.json": "82e5c05748889491f8dd9caf52daaeeed86dcde1bd447a16c9d99696f0bee7d9",
+    "receiver-bootstrap-row.json": "2671e9124f1d63fe3c352afbf3c8d0c7e3ab6670b81e7e5220ded96131fc8863",
+    "receiver-readback.json": "5fef0c3b8e67df4845aaa2c24a276cabd67c80b6b7ee86406125d24e8274a6d9",
+    "rollout.json": "797d2446131a4aab83e98365112d01de317aebad9be40c74ddb4350e16d14f09"
+  },
+  "production_authority": false
+}

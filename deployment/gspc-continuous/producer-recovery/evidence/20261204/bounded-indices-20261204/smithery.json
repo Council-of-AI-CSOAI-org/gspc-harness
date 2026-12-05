@@ -1,0 +1,249 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:38Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:31Z",
+      "method": "GET",
+      "n_bytes": 1326,
+      "note": "smithery list",
+      "sha256": "b0fa0c610e247056e274d969a2cb477df7f70a8ae430169f60517f1b1d9a82da",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers?q=namespace:csoai&pageSize=100&page=1"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:32Z",
+      "method": "GET",
+      "n_bytes": 2551,
+      "note": "smithery list",
+      "sha256": "8aa669995f2cbee831abfd5d067a756cf6fc4f598534b55c60849c1a8899f1c1",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers?q=namespace:csgaglobal&pageSize=100&page=1"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:33Z",
+      "method": "GET",
+      "n_bytes": 8071,
+      "note": "smithery detail",
+      "sha256": "27d8f62aa88d7d9860885c2d5ab4f3ee4a0b6f6b168c00494dafeba1864f4e53",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers/csgaglobal/cobol-bridge"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:34Z",
+      "method": "GET",
+      "n_bytes": 1204,
+      "note": "smithery detail",
+      "sha256": "6cd849104f0bc08ad728f055ac62ebb63d2fbd08bf2c4881db021945db981610",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers/csgaglobal/csoai-compliance-council"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:35Z",
+      "method": "GET",
+      "n_bytes": 32001,
+      "note": "smithery detail",
+      "sha256": "1245edd08fab3a7b4dd46749eda4b0c5a2cb44234d5d3cab1a40fa82f8ccbfef",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers/csgaglobal/gspc"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:36Z",
+      "method": "GET",
+      "n_bytes": 32021,
+      "note": "smithery detail",
+      "sha256": "4652ca378c6feea97429d84f24f3bf186ff51a0bf4e33f5e6a4f08c08123fbb2",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers/csgaglobal/gspc-free"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:37Z",
+      "method": "GET",
+      "n_bytes": 32069,
+      "note": "smithery detail",
+      "sha256": "83a46cbeee7babe3bd4be5d22b28d79ab97c1a22457576814878bfedc204dd9a",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers/csoai/gspc-mcp"
+    }
+  ],
+  "id": "smithery",
+  "index": {
+    "applies_to_kinds": [
+      "mcp-server"
+    ],
+    "frame": "namespace:csoai and namespace:csgaglobal, every page to totalPages; each server read in detail",
+    "id": "smithery",
+    "listings": [
+      {
+        "fields": {
+          "description": "Independent AI-governance measurement MCP over streamable HTTP (https://councilof.ai/mcp, no auth for the free tools). Free read tools: the live GSPC board totals and axes, signed measurement cards, the public Merkle root and inclusion proofs, card verification under the published Ed25519 key. x402-metered evidence tools: commission a card for a subject, Article 50 marking evidence, RWA evidence, receipt batches — each returns its payment challenge when called without payment. Call tools/list for the current set; https://councilof.ai/.well-known/x402.json lists every door. Measurement, never certification; a grade is never sold; verification stays free. Keywords: AI governance, model safety, EU AI Act, agent verification.",
+          "name": "Council of AI GSPC (HTTP)",
+          "remote": true,
+          "tools": [
+            "art50_marking_evidence",
+            "board_totals",
+            "commission_card",
+            "evidence_bundle",
+            "evidence_bundle_preview",
+            "get_axis",
+            "get_card",
+            "get_root",
+            "list_cards",
+            "mcp_trust",
+            "measurement_index",
+            "receipts_batch",
+            "route",
+            "rwa_evidence",
+            "server_evidence",
+            "verify_capsule",
+            "verify_card",
+            "verify_inclusion",
+            "x402_trust"
+          ],
+          "url": [
+            "https://gspc-mcp--csoai.run.tools"
+          ]
+        },
+        "key": "csoai/gspc-mcp",
+        "maps_to": [
+          "mcp:councilof.ai/mcp"
+        ]
+      }
+    ],
+    "n_read": 5,
+    "name": "Smithery (registry.smithery.ai)",
+    "notes": [],
+    "openness": "OPEN_DIRECTORY",
+    "openness_evidence": {
+      "error": null,
+      "reason": "keyless JSON API answered",
+      "sha256": "b0fa0c610e247056e274d969a2cb477df7f70a8ae430169f60517f1b1d9a82da",
+      "status": 200,
+      "url": "https://registry.smithery.ai/servers?q=namespace:csoai&pageSize=100&page=1"
+    },
+    "orphan_listings": [
+      {
+        "fields": {
+          "description": "AI-powered COBOL mainframe modernization platform with 11 MCP tools, 3 resources, and 3 prompts. Parse copybooks, assess CICS integrations, scan JCL batch jobs, map VSAM files, translate EBCDIC, bridge ISO 20022 payments, run post-quantum cryptography assessments, fingerprint regulatory compliance (SOC 2, GDPR, HIPAA), discover COBOL codebases, generate REST APIs from COBOL, and automate test suites. Includes migration guides, API references, and modernization assessment prompts for enterprise mainframe-to-cloud transitions.",
+          "name": "COBOL Bridge",
+          "remote": true,
+          "tools": [
+            "bridge.output.interface",
+            "bridge.output.payments",
+            "bridge.output.tests",
+            "bridge.validate.compliance",
+            "bridge.validate.encryption",
+            "cobol.analyze.jobs",
+            "cobol.analyze.transactions",
+            "cobol.discover.copybooks",
+            "cobol.discover.programs",
+            "cobol.transform.encoding",
+            "cobol.transform.records"
+          ],
+          "url": [
+            "https://cobol-bridge.run.tools"
+          ]
+        },
+        "key": "csgaglobal/cobol-bridge",
+        "maps_to": []
+      },
+      {
+        "fields": {
+          "description": "",
+          "name": "csoai-compliance-council",
+          "remote": true,
+          "tools": [
+            "classify_ai_risk",
+            "crosswalk_frameworks",
+            "issue_watchdog_certification",
+            "validate_agent_card"
+          ],
+          "url": [
+            "https://csoai-compliance-council--csgaglobal.run.tools"
+          ]
+        },
+        "key": "csgaglobal/csoai-compliance-council",
+        "maps_to": []
+      },
+      {
+        "fields": {
+          "description": "",
+          "name": "gspc",
+          "remote": true,
+          "tools": [
+            "art50_marking_evidence",
+            "board_totals",
+            "commission_card",
+            "evidence_bundle",
+            "evidence_bundle_preview",
+            "get_axis",
+            "get_card",
+            "get_root",
+            "list_cards",
+            "mcp_trust",
+            "measurement_index",
+            "receipts_batch",
+            "route",
+            "rwa_evidence",
+            "server_evidence",
+            "verify_capsule",
+            "verify_card",
+            "verify_inclusion",
+            "x402_trust"
+          ],
+          "url": [
+            "https://gspc--csgaglobal.run.tools"
+          ]
+        },
+        "key": "csgaglobal/gspc",
+        "maps_to": []
+      },
+      {
+        "fields": {
+          "description": "",
+          "name": "gspc-free",
+          "remote": true,
+          "tools": [
+            "art50_marking_evidence",
+            "board_totals",
+            "commission_card",
+            "evidence_bundle",
+            "evidence_bundle_preview",
+            "get_axis",
+            "get_card",
+            "get_root",
+            "list_cards",
+            "mcp_trust",
+            "measurement_index",
+            "receipts_batch",
+            "route",
+            "rwa_evidence",
+            "server_evidence",
+            "verify_capsule",
+            "verify_card",
+            "verify_inclusion",
+            "x402_trust"
+          ],
+          "url": [
+            "https://gspc-free--csgaglobal.run.tools"
+          ]
+        },
+        "key": "csgaglobal/gspc-free",
+        "maps_to": []
+      }
+    ],
+    "read_state": "COMPLETE"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:31Z",
+  "wire_attempts": 7
+}

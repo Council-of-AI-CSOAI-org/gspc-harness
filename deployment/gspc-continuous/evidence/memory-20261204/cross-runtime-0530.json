@@ -1,0 +1,422 @@
+{
+  "slot": 1995958,
+  "cloudflare": {
+    "receipt": "d8087090aadcd93cb57977727450c0b388f634cff99edcc20b223b37553d4dff",
+    "schema": "csoai.gspc-reactive-memory/0.1",
+    "slot": 1995958,
+    "prior_slot": 1995957,
+    "predecessor_sha256": "008145c49c3b0b494ad163d829824707a79ee0cf4d05c360569f1a0223a4fc39",
+    "report_root_sha256": "48fd90c2067b7e7269e6a202b5a4614e98b507824c52d5901b09d4cd677b330a",
+    "prior_report_root_sha256": "70f121d0f69e0df8ded4e04589ebd05f6fdf3c1564db3f0da862ebf31b770411",
+    "registry_sha256": "fc915e79716acf0fb5df638838e0bfcb47114920d0f0cdf5b6a7784257dbb8bc",
+    "roots": {
+      "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+      "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+      "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+    },
+    "tree_size": 48,
+    "continuity": "ADJACENT_RECEIPTS",
+    "source_changes": [
+      {
+        "source": "board",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "corrections",
+        "state": "UNCHANGED",
+        "raw_changed": true
+      },
+      {
+        "source": "index",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "indexSignature",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "anchors",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "proof",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "did",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      }
+    ],
+    "observation_changes": 0,
+    "appraisal_changes": 0,
+    "recheck_count": 0,
+    "existing_review_count": 26,
+    "production_authority": false,
+    "scope": "RECEIPT_DERIVED_PROJECTIONS_NOT_NEW_MEASUREMENTS_OR_WITNESSED_LOG",
+    "checkpoint_sha256": "6f6f35e14eb44b23c8d23ea7fc59caf96f65bfe915f2eefe0187b04ec32c4726"
+  },
+  "oracle": {
+    "receipt": "0446e51de2c1d6bdb6473bca459178bb72458b5aa4c3875fae056b115f93c676",
+    "schema": "csoai.gspc-reactive-memory/0.1",
+    "slot": 1995958,
+    "prior_slot": 1995957,
+    "predecessor_sha256": "4d2d29e92bf861354e2edf1fb47e37a76af0ee13602672fa7298f71b2c3ae9a6",
+    "report_root_sha256": "c3eec9fb0f81c2beeca3cdd2d74bef3cef85b9de05ac52cec404e372d4cbddcc",
+    "prior_report_root_sha256": "8ea11c7482be61f4293483bd9f191dc990f00ce4c98a4c4fbbcf99d88934c6a2",
+    "registry_sha256": "fc915e79716acf0fb5df638838e0bfcb47114920d0f0cdf5b6a7784257dbb8bc",
+    "roots": {
+      "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+      "appraisal": "f265f81f3e42fd0c8c38aa5d049c6b1c16c79548b8c9b34ed5cec05e89cfd690",
+      "admission": "db67950d3b64c22a35e403c5619b4c8da1e9c7ef77aa39d6805f16b8141ab1a7"
+    },
+    "tree_size": 48,
+    "continuity": "ADJACENT_RECEIPTS",
+    "source_changes": [
+      {
+        "source": "board",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "corrections",
+        "state": "UNCHANGED",
+        "raw_changed": true
+      },
+      {
+        "source": "index",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "indexSignature",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "anchors",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "proof",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      },
+      {
+        "source": "did",
+        "state": "UNCHANGED",
+        "raw_changed": false
+      }
+    ],
+    "observation_changes": 0,
+    "appraisal_changes": 0,
+    "recheck_count": 0,
+    "existing_review_count": 26,
+    "production_authority": false,
+    "scope": "RECEIPT_DERIVED_PROJECTIONS_NOT_NEW_MEASUREMENTS_OR_WITNESSED_LOG",
+    "checkpoint_sha256": "b8b0f6634af55ae22f1f8d659e8ac95cb0eb690e0896430a1f4bf9d66c021400"
+  },
+  "projection_matches": 48,
+  "root_matches": [
+    "observation",
+    "appraisal",
+    "admission"
+  ],
+  "scope": "SAME_OWNER_RUNTIME_REPLAY_NOT_INDEPENDENT_WITNESS",
+  "rows": [
+    {
+      "id": "adapter/a2a_card",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/busabase",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/claim_watch",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/contract_parity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/cross_ledger",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/meok",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/mill_cross_runtime",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/mill_cross_runtime-batch2",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/operations",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/public_signals",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/self_parity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "adapter/tool_drift",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/affect",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/ai-adoption-components",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/art5-safeguard",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/care",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/claim-maintenance",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/company-practice",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/conformance",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/continuity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/cross-reality",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/custody-disclosure",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/detector-interop",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/distribution-integrity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/effect-binding",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/governance",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/harness-fidelity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/humanoid-deployment",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/humanoid-labour-index",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/interop-conformance",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/interpretability-reproducibility",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/jail",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/lab-practice",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/labour-components",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/machinery-conformity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/measurer-integrity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/openness",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/provenance",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/provenance-controls",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/regulator-transparency",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/regulatory-framework",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/reserve-attestation",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/safety",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/serving-fidelity",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/swarm",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "axis/watchdog-ingest",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "index/capsules",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    },
+    {
+      "id": "summary",
+      "observation_match": true,
+      "appraisal_match": true,
+      "admission_match": true
+    }
+  ]
+}

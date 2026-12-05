@@ -3,6 +3,8 @@ import {join} from 'node:path';
 import {randomUUID} from 'node:crypto';
 import {observe,slotFor,sha,verifyStoredRow,deriveChanges,describeChanges} from './edge/reconcile.mjs';
 import {buildReports} from './edge/reports.mjs';
+import {buildMemory} from './edge/memory.mjs';
+import {attachReview} from './edge/review.mjs';
 const dir=process.argv[2];
 const trigger=process.argv[3]??'BOOTSTRAP';
 if(!dir||!['BOOTSTRAP','SCHEDULED'].includes(trigger))throw Error('Usage: run-once.mjs <private-receipt-directory> [BOOTSTRAP|SCHEDULED]');
@@ -26,9 +28,12 @@ const body={...observation,scheduled_at:new Date(now).toISOString(),trigger_kind
  last_observed_sources:{...priorSources,...Object.fromEntries(Object.entries(observation.sources).filter(([,v])=>v.state==='OBSERVED'))},
  missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
 body.report_manifest=buildReports(body).manifest;
+let memory=null;
+try{memory=buildMemory(body,prior);body.memory_manifest=memory.manifest;body.memory_status='COMMITTED'}catch{body.memory_status='HOLD_MEMORY_COMPUTATION_FAILED'}
+attachReview(body,prior,memory);
 const encoded=JSON.stringify(body);
 const row={slot,observed_at:body.observed_at,state:body.state,body:encoded,body_sha256:sha(encoded),predecessor_sha256:body.predecessor_sha256,trigger_kind:trigger};
 if(!verifyStoredRow(row))throw Error('GENERATED_RECEIPT_INVALID');
 const tmp=join(dir,'.tmp-'+randomUUID());
 try{await writeFile(tmp,JSON.stringify(row)+'\n',{flag:'wx',mode:0o600});await link(tmp,join(dir,slot+'.json'))}finally{await unlink(tmp).catch(()=>{})}
-console.log(JSON.stringify({status:'RECORDED',slot,state:body.state,integrity:body.integrity,interoperability:body.interoperability,body_sha256:row.body_sha256,report_count:body.report_manifest.report_count,report_root_sha256:body.report_manifest.root_sha256,trigger_kind:trigger}));
+console.log(JSON.stringify({status:'RECORDED',slot,state:body.state,integrity:body.integrity,interoperability:body.interoperability,body_sha256:row.body_sha256,report_count:body.report_manifest.report_count,report_root_sha256:body.report_manifest.root_sha256,memory_status:body.memory_status,memory_checkpoint:body.memory_manifest?.checkpoint_sha256??null,review_status:body.review_status,review_open_cases:body.review_ledger?.open_cases??null,review_ledger_sha256:body.review_ledger?.ledger_sha256??null,trigger_kind:trigger}));

@@ -1,0 +1,40 @@
+{
+  "schema": "csoai.batch-0630-runtime-readback/0.1",
+  "slot": 1995962,
+  "cloudflare_receipt_sha256": "6fb1cc16068a777b9552d3f78f2632dd923f192eb67313e64331c7a5535a9485",
+  "oracle_receipt_sha256": "35d469ccfa835dea5a065007f56ed01892b8938726317a7ffa8ac4adbed877a2",
+  "verified_board_signed_body_sha256": "a861de14168d41637599f6aa26f36968ccf7b7952584e5903d9e3bfee27e7008",
+  "comparison_scope_migration": "REVIEW_REQUIRED",
+  "integrity_checks": [
+    4,
+    4
+  ],
+  "probe_matches": [
+    3,
+    3
+  ],
+  "report_counts": [
+    48,
+    48
+  ],
+  "matching_memory_roots": [
+    "observation",
+    "appraisal",
+    "admission"
+  ],
+  "matching_case_ids": 48,
+  "open_case_counts": [
+    48,
+    48
+  ],
+  "active_case_counts": [
+    48,
+    48
+  ],
+  "quiet_pending_counts": [
+    0,
+    0
+  ],
+  "production_authority": false,
+  "scope": "SAME_OWNER_RUNTIME_RECEIPT_REPLAY_NOT_INDEPENDENT_WITNESSES"
+}

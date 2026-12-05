@@ -1,0 +1,292 @@
+{
+  "as_of": "2026-12-04T05:43:52Z",
+  "baseline_as_of": "2026-12-03T04:51:23Z",
+  "baseline_catalogue_sha256": "e7680b06f073d11d8cedc9f4774c56339e2f4cef9a913b1c6ac3b19cd208a8e8",
+  "catalogue_current": false,
+  "comparison_counts_historical_reference": {
+    "by_index": {
+      "402index": {
+        "CONSISTENT": 23,
+        "INCONSISTENT": 10,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 0
+      },
+      "a2aregistry": {
+        "CONSISTENT": 1,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 1
+      },
+      "agentindex": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 2,
+        "UNCHECKABLE": 0
+      },
+      "cdp-bazaar": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 33
+      },
+      "glama": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "mcp-registry": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 4,
+        "NOT_LISTED": 1,
+        "UNCHECKABLE": 0
+      },
+      "mcp.so": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "mcpizy": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "payai-bazaar": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 33
+      },
+      "pulsemcp": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "smithery": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 1,
+        "NOT_LISTED": 4,
+        "UNCHECKABLE": 0
+      },
+      "x402-ecosystem": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 1
+      },
+      "x402scan": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 33
+      }
+    },
+    "by_state": {
+      "CONSISTENT": 24,
+      "INCONSISTENT": 15,
+      "NOT_LISTED": 7,
+      "UNCHECKABLE": 121
+    },
+    "n_cells": 167
+  },
+  "files": {
+    "402index.json": {
+      "bytes": 38199,
+      "sha256": "b167309532c7ff5a0ea45d072fb13bdaf28e0770525bd113c297639e19dbe6f8"
+    },
+    "a2aregistry.json": {
+      "bytes": 5405,
+      "sha256": "d38498525270a3958163a76e3560523710dd07fe602d90d2e7b01adcbb0b0fd7"
+    },
+    "agentindex.json": {
+      "bytes": 2707,
+      "sha256": "ab9816d210ea12c25c9ffe50bf074e2f7b07e05b996598bb8d1b72536138617a"
+    },
+    "baseline.json": {
+      "bytes": 183,
+      "sha256": "d391fdfcc8f480403883a4e65b3ea74431373d08536749c02fae4ad401ba294c"
+    },
+    "cdp-bazaar.json": {
+      "bytes": 4408,
+      "sha256": "adb20de9f0f04246775b13c58f0faf57df3db7a494ecc2785953435d3ea56c7b"
+    },
+    "circle.json": {
+      "bytes": 1450,
+      "sha256": "89e5d61d98ada66c27cd8e0ef587b6e0352014f1ec1db0b73ef13d2b41d42489"
+    },
+    "glama.json": {
+      "bytes": 1087,
+      "sha256": "c6630d0b3369599bca9b97e48e6debecaa1d6fb3743a6559aa9904bc2ad376b3"
+    },
+    "mcp-registry.json": {
+      "bytes": 26616,
+      "sha256": "bf72b10432bb487aff96508fcef808dc1f86d0fca6becbac0cc88fa3cf3be36d"
+    },
+    "mcp.so.json": {
+      "bytes": 4017,
+      "sha256": "b628c2f3cac9e251fbedbd24aab7d7eeef3f7ede317f213de5e74b51d511a666"
+    },
+    "mcpizy.json": {
+      "bytes": 2354,
+      "sha256": "91605859998e5c5da5a1b59bc27e2165b1b84988576f5ea45c50808d619c4c84"
+    },
+    "payai-bazaar.json": {
+      "bytes": 4340,
+      "sha256": "bed00d864cbc45bce63c84d486364f0d906f351f754cfc03b6b6086a109da92c"
+    },
+    "pulsemcp.json": {
+      "bytes": 1104,
+      "sha256": "615820a553924486cd5ceeea05b4c19a822f2026ac93d471c566e372e9278f28"
+    },
+    "smithery.json": {
+      "bytes": 8455,
+      "sha256": "f7f881b72382ce9623002ee3e51c490487c07e87894bf2936793c4552fa394ec"
+    },
+    "x402-ecosystem.json": {
+      "bytes": 1841,
+      "sha256": "30dd2243eb47974ce5e75473ab3437bd9952dbffebe68c352361e8d374f96690"
+    },
+    "x402scan.json": {
+      "bytes": 1190,
+      "sha256": "7b24f87e764bb354541b9d81c7739801c16deddec888216a0c7a7b017acbbf60"
+    }
+  },
+  "index_states": [
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "mcp-registry",
+      "n_our_listings": 4,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 5
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "smithery",
+      "n_our_listings": 1,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 7
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "glama",
+      "n_our_listings": 0,
+      "openness": "AUTH_REQUIRED",
+      "read_state": "NOT_READ",
+      "wire_attempts": 1
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "pulsemcp",
+      "n_our_listings": 0,
+      "openness": "AUTH_REQUIRED",
+      "read_state": "NOT_READ",
+      "wire_attempts": 1
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "mcp.so",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "mcpizy",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 3
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "cdp-bazaar",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "payai-bazaar",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "402index",
+      "n_our_listings": 36,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 2
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "x402scan",
+      "n_our_listings": 0,
+      "openness": "AUTH_REQUIRED",
+      "read_state": "NOT_READ",
+      "wire_attempts": 1
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "x402-ecosystem",
+      "n_our_listings": 0,
+      "openness": "UNREACHABLE",
+      "read_state": "NOT_READ",
+      "wire_attempts": 3
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "agentindex",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 5
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "a2aregistry",
+      "n_our_listings": 1,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "circle",
+      "n_our_listings": 0,
+      "openness": "PAYMENT_INFRA_NOT_DIRECTORY",
+      "read_state": "NOT_READ",
+      "wire_attempts": 2
+    }
+  ],
+  "indices_observed": 14,
+  "official_index_admission": "NOT_OBTAINED",
+  "production_authority": false,
+  "schema": "csoai.self-parity-bounded-recovery/0.1",
+  "scope": "LIVE_EXTERNAL_INDEX_OBSERVATIONS_AGAINST_HISTORICAL_OWN_CATALOGUE",
+  "signing": "NOT_RUN",
+  "source_sha256": "c056ea331d8899aeada62d44aaeff8839d5cc29e59384f95cc5998830dcb6452"
+}

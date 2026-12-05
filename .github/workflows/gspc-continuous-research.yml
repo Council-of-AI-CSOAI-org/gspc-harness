@@ -1,7 +1,7 @@
 name: GSPC Continuous research checks
 on:
   pull_request:
-    branches: [main, research/sovos-merkle-growth-20261203]
+    branches: [main, research/sovos-merkle-growth-20261203, research/gspc-continuous-80-20-20261203]
     paths:
       - 'deployment/gspc-continuous/**'
       - '.github/workflows/gspc-continuous-research.yml'

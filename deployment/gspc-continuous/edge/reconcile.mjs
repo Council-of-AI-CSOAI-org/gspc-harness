@@ -1,8 +1,10 @@
 import {createHash} from 'node:crypto';
 import {Buffer} from 'node:buffer';
-import {checkIntegrity,describeAxis,describeSource,correctionBodyDigest} from './receiver-core.mjs';
+import {checkIntegrity,describeAxis,describeSource,correctionBodyDigest,boardBodyDigest} from './receiver-core.mjs';
 import {variants,growth} from './manifest.mjs';
 import {axisDetails,indexDetails,buildReports} from './reports.mjs';
+import {buildMemory} from './memory.mjs';
+import {attachReview} from './review.mjs';
 const base='https://councilof.ai';
 export const SOURCES={
  board:base+'/api/gspc',corrections:base+'/api/corrections',
@@ -14,10 +16,12 @@ export const SOURCES={
 };
 export const sha=b=>createHash('sha256').update(b).digest('hex');
 export const VERIFIED_CORRECTION_SCOPE='VERIFIED_CORRECTION_SIGNED_BODY_V1';
-// Only the already verified correction body gets a stable content digest.
-// The byte digest and all source failures remain recorded separately.
+export const VERIFIED_BOARD_SCOPE='VERIFIED_BOARD_SIGNED_BODY_V1';
+// Stable comparison only after the pinned signature verifier passes; preserve exact raw hashes.
 export function stableDigest(source,doc,integrity){
- if(source!=='corrections'||integrity?.corrections!==true||!doc||Array.isArray(doc)||typeof doc!=='object')return null;
+ if(!doc||Array.isArray(doc)||typeof doc!=='object')return null;
+ if(source==='board'&&integrity?.board===true&&doc.site_attestation?.signer==='did:web:csoai.org#board-attestation-1'&&doc.site_attestation?.alg==='Ed25519')return boardBodyDigest(doc);
+ if(source!=='corrections'||integrity?.corrections!==true)return null;
  const id=doc.signature?.id;
  return typeof id==='string'&&/^[a-f0-9]{64}$/.test(id)&&id===correctionBodyDigest(doc)?id:null;
 }
@@ -79,6 +83,8 @@ export async function observe(slot,at,fetcher=fetch){
    try{integrity=checkIntegrity(input);projection=project(input,integrity,at);
     const stable=stableDigest('corrections',input.corrections,integrity);
     if(stable)Object.assign(sources.corrections,{stable_sha256:stable,stable_scope:VERIFIED_CORRECTION_SCOPE});
+    const boardStable=stableDigest('board',input.board,integrity);
+    if(boardStable)Object.assign(sources.board,{stable_sha256:boardStable,stable_scope:VERIFIED_BOARD_SCOPE});
    }
    catch{projection={state:'INTEGRITY_FAILED',reasons:['PINNED_VERIFIER_REJECTED'],board:null,axes:[],adapters:[]}}
   }
@@ -143,6 +149,9 @@ export async function reconcile(db,scheduledTime,triggerKind,fetcher=fetch){
   predecessor_sha256:prev?.body_sha256??null,changed_sources:deriveChanges(observation.sources,previousDigests),
   source_change_events:describeChanges(observation.sources,previousDigests),last_observed_sources,missed_slots:prev?Math.max(0,slot-prev.slot-1):null};
  body.report_manifest=buildReports(body).manifest;
+ let memory=null;
+ try{memory=buildMemory(body,prior);body.memory_manifest=memory.manifest;body.memory_status='COMMITTED'}catch{body.memory_status='HOLD_MEMORY_COMPUTATION_FAILED'}
+ attachReview(body,prior,memory);
  const encoded=JSON.stringify(body),digest=sha(encoded);
  const result=await db.prepare("INSERT INTO observations(slot,observed_at,state,body,body_sha256,predecessor_sha256,trigger_kind) SELECT ?,?,?,?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM observations WHERE slot>=?) AND COALESCE((SELECT body_sha256 FROM observations ORDER BY slot DESC LIMIT 1),'')=?")
  .bind(slot,body.observed_at,body.state,encoded,digest,body.predecessor_sha256,triggerKind,slot,body.predecessor_sha256??'').run();

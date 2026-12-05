@@ -1,0 +1,42 @@
+{
+  "schema": "csoai.openshift-updated-receiver-readback/0.1",
+  "archived_receipts_verified": 67,
+  "archived_bytes": 4101385,
+  "archive_tail_slot": 1996038,
+  "archive_tail_sha256": "8fbbaa035bb3ad52f2ac4510919ee1350105703d6394f9cf9b16c5c3869cebad",
+  "validation_slot": 1996038,
+  "validation_receipt_sha256": "b95f56fa1a9600204cf3cb027da736547154cfd817ea4fd9bd7850136c1cf454",
+  "predecessor": "3ee222c1e18c48c157734f3f4c8555b65a0c771a4535f92496b3befd422445f7",
+  "report_count": 48,
+  "integrity": {
+    "board": true,
+    "corrections": true,
+    "index": true,
+    "proof": true
+  },
+  "interoperability": "HOLD",
+  "probe_states": [
+    {
+      "name": "cloudflare_js",
+      "state": "UNOBSERVABLE"
+    },
+    {
+      "name": "cloudflare_rust",
+      "state": "UNOBSERVABLE"
+    },
+    {
+      "name": "huggingface_python",
+      "state": "UNOBSERVABLE"
+    }
+  ],
+  "memory_status": "COMMITTED",
+  "review_status": "COMMITTED",
+  "review_open": 48,
+  "roots": {
+    "observation": "a87741674d2cb5ad614015df3212274e48dbb5f175c634d353031c45175d582b",
+    "appraisal": "dc421e1a9cc79edf4e441af04c99086d4ffd541aa2921193b970d27af03a7f70",
+    "admission": "8abdbd32563be0c36504bb66c1c2b42bcf6899757127a57acd295d06b028a203"
+  },
+  "scope": "READONLY_PVC_PLUS_EPHEMERAL_BOOTSTRAP_NOT_SCHEDULED",
+  "production_authority": false
+}

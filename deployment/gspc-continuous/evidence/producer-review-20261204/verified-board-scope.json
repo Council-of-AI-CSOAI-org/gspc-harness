@@ -1,0 +1,24 @@
+{
+  "schema": "csoai.verified-board-body-scope-study/0.1",
+  "observed_at": "2026-12-04T06:21:15.767Z",
+  "integrity": {
+    "board": true,
+    "corrections": true,
+    "index": true,
+    "proof": true
+  },
+  "live_board_raw_sha256": "eaef7e01fb026fb84f93cc6dc7699420c0a00fa4f297e01189a99973c5baa0c0",
+  "reordered_serialization_sha256": "572bf93479da687820de75b6598005a8cd7f422e90a7bd9472889d30d483af99",
+  "verified_board_body_sha256": "a861de14168d41637599f6aa26f36968ccf7b7952584e5903d9e3bfee27e7008",
+  "valid_reserialization_matches": true,
+  "signed_body_mutation_rejected": true,
+  "comparison": [
+    {
+      "source": "board",
+      "state": "SIGNED_BODY_UNCHANGED_RAW_CHANGED",
+      "raw_changed": true
+    }
+  ],
+  "scope": "ACTUAL_PUBLIC_SIGNATURE_REPLAY_WITH_SYNTHETIC_RESERIALIZATION_CONTROL_NOT_PRIOR_BOARD_RAW_BODY_RECOVERY",
+  "production_authority": false
+}

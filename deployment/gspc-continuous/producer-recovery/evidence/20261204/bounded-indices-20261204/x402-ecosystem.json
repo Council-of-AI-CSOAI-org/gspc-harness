@@ -1,0 +1,62 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:44Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:42Z",
+      "method": "GET",
+      "n_bytes": 2840,
+      "note": "robots.txt",
+      "sha256": "73b1ff5ae5b4edcf384a02f573e28d480d9633475355c335a309b6dc784f44cb",
+      "status": 200,
+      "url": "https://x402.org/robots.txt"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:43Z",
+      "method": "GET",
+      "n_bytes": 56324,
+      "note": "x402.org ecosystem",
+      "sha256": "12754d196f47db50ae5753cb0cc6bcbf9cf5a8f3a3d77c4ec97f4a6884ee6b4e",
+      "status": 404,
+      "url": "https://x402.org/ecosystem"
+    },
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:44Z",
+      "method": "GET",
+      "n_bytes": 127,
+      "note": "x402 partners-data (secondary)",
+      "sha256": "e45906ce02e79f16fb87a838d86bb4e497e37a9591f97608fa013bbcd8b9cbc2",
+      "status": 404,
+      "url": "https://api.github.com/repos/coinbase/x402/contents/typescript/site/app/ecosystem/partners-data"
+    }
+  ],
+  "id": "x402-ecosystem",
+  "index": {
+    "applies_to_kinds": [
+      "x402-manifest"
+    ],
+    "frame": null,
+    "id": "x402-ecosystem",
+    "listings": [],
+    "name": "x402.org ecosystem page",
+    "notes": [],
+    "openness": "UNREACHABLE",
+    "openness_evidence": {
+      "error": null,
+      "reason": "https://x402.org/ecosystem does not serve a list today (x402.org is now a different site)",
+      "sha256": "12754d196f47db50ae5753cb0cc6bcbf9cf5a8f3a3d77c4ec97f4a6884ee6b4e",
+      "status": 404,
+      "url": "https://x402.org/ecosystem"
+    },
+    "orphan_listings": [],
+    "read_state": "NOT_READ"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:42Z",
+  "wire_attempts": 3
+}

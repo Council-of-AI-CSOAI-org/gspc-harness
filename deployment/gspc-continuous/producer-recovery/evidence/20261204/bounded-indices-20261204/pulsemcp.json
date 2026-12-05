@@ -1,0 +1,42 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:31Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:31Z",
+      "method": "GET",
+      "n_bytes": 93,
+      "note": "pulsemcp",
+      "sha256": "5b1cce62418b2ef6900f8619c77cfd67a1a9fab487c6be5b998d8c035a6c00d7",
+      "status": 401,
+      "url": "https://api.pulsemcp.com/v0.1/servers?search=csoai"
+    }
+  ],
+  "id": "pulsemcp",
+  "index": {
+    "applies_to_kinds": [
+      "mcp-server"
+    ],
+    "frame": null,
+    "id": "pulsemcp",
+    "listings": [],
+    "name": "PulseMCP",
+    "notes": [],
+    "openness": "AUTH_REQUIRED",
+    "openness_evidence": {
+      "error": null,
+      "reason": "HTTP 401: the API requires a key",
+      "sha256": "5b1cce62418b2ef6900f8619c77cfd67a1a9fab487c6be5b998d8c035a6c00d7",
+      "status": 401,
+      "url": "https://api.pulsemcp.com/v0.1/servers?search=csoai"
+    },
+    "orphan_listings": [],
+    "read_state": "NOT_READ"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:31Z",
+  "wire_attempts": 1
+}

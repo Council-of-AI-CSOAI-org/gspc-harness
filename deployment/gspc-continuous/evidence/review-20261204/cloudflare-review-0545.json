@@ -1,0 +1,483 @@
+{
+  "ledger": {
+    "schema": "csoai.reactive-review-ledger/0.1",
+    "slot": 1995959,
+    "previous_ledger_sha256": null,
+    "memory_checkpoint_sha256": "fb2e91b70d2fed3eceb2e40f62a8c9229556c9e6b826be9d43b2fe2a8ef1145d",
+    "open_cases": 27,
+    "active_cases": 27,
+    "quiet_pending_cases": 0,
+    "unobservable_pending_cases": 0,
+    "cases": [
+      {
+        "case_id": "3cc69705701dc3e9bc4224d668f5fe9afca441c12b7eecdab0367df875c56f27",
+        "report_id": "adapter/a2a_card",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "f9e849649380e3e2f11d6a989f5c94b8b0e2975b36e3e702b242da65367635b0",
+        "report_id": "adapter/busabase",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "e7416140831953bc4e78b4fc4e2066e6c48a650f185c0b561fc4d88e7533b204",
+        "report_id": "adapter/claim_watch",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "afb70c052b766710f6cc608408b93678e06b4c4afd9f5b0897049f9b39d7d818",
+        "report_id": "adapter/contract_parity",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "56a341cd2f7958586afb4e6b5742ffe0780a1d6d798be4de40365242002d8edf",
+        "report_id": "adapter/cross_ledger",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "d6a24f8b44f8d0d5c7e1bd25342280f0db24ac221e25adfac5f731831fac9962",
+        "report_id": "adapter/meok",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "6915f63530fb51a4eca1a7b3f752a64e6770e394509138a5180f434901304920",
+        "report_id": "adapter/mill_cross_runtime",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "ecb1a8056578fdc42f3aba1218ce1d395afe7626e60d793bd571aafce586378d",
+        "report_id": "adapter/mill_cross_runtime-batch2",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "39c69d1586152a4229dfac7043a1b36654ab38623fba8eeb9de6e064aba16dcb",
+        "report_id": "adapter/operations",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "eca5458ae80212a5dd5ca36041463775039cee1f10f14f6fe494c28d7e841d27",
+        "report_id": "adapter/public_signals",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "f2f346cb37dc1f656b53a0a8c1e21745064a32320215d745dcfe925531705f7b",
+        "report_id": "adapter/self_parity",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "69061f948c076f2ac4e30ca69dda9204ffa8da14c0e5048374d57d2b6a1e6a04",
+        "report_id": "adapter/tool_drift",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "ADAPTER_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "ADAPTER_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "2ad160b75faed8a5e38392e5d8b8b96e4d742020b8105690ae8829947cab69fe",
+        "report_id": "axis/claim-maintenance",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "53954ff7bf702bb461249d87623e6cd5578736b838ec9a8733e8f735c62b5e1d",
+        "report_id": "axis/company-practice",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "92fb86b72edf0dba69558187558db05c104870b4ec1937bac79fe8c9f821dc93",
+        "report_id": "axis/effect-binding",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "APPRAISAL_CHANGED"
+        ],
+        "sources": [],
+        "current_causes": [
+          "APPRAISAL_CHANGED"
+        ]
+      },
+      {
+        "case_id": "6f9328b4121ccc720dc68fb30132d2a153c26b0e65e82781e3d3454516968279",
+        "report_id": "axis/governance",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "f529b53a9e50a4d8dcfc5dbbccd9b72411adff242919c09770ee1a8b8011581d",
+        "report_id": "axis/harness-fidelity",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "3b02b95e60eb74a01507deda4b724e916f39b133eaa437de9e3880e82706e224",
+        "report_id": "axis/humanoid-deployment",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "fbce1980e56b1cb868c2ad80ecfa29bb19f47d281b60b54fd84d95627c954cb4",
+        "report_id": "axis/interop-conformance",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "2530745596091267bd633fb56267a37120ffaa1c2d90109716f08b9eef9a7e2a",
+        "report_id": "axis/interpretability-reproducibility",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "6d0b64d76ba1a8e73a294dfbdbeb4f1303ff5194e710f4c683fa2dedcc908774",
+        "report_id": "axis/lab-practice",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "be688c6a085c45f2bdfee332fd5b1ccd551e7c711c59546fb05cd247ff4efa2e",
+        "report_id": "axis/measurer-integrity",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "bb91eb23207b72ff1baa7d390e5afabbc320ee53eaa4bae5286b7558d9ef5d44",
+        "report_id": "axis/regulator-transparency",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "744cd0652cbda224cdb89f38802510e4ed7e4184ae21f610cfbee816f56a61ef",
+        "report_id": "axis/serving-fidelity",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "7bc990edf31874c97e879248a078bff98a308b5603e3089dfbedcf2429ee8b11",
+        "report_id": "axis/watchdog-ingest",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ],
+        "sources": [],
+        "current_causes": [
+          "QUOTATION_HOLD_OR_UNKNOWN"
+        ]
+      },
+      {
+        "case_id": "84cb703976291fe681b9e4b52649cdd7349dedd317fdb2ba6e2aa0a0bfb5528d",
+        "report_id": "index/capsules",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "INDEX_REVALIDATION"
+        ],
+        "sources": [],
+        "current_causes": [
+          "INDEX_REVALIDATION"
+        ]
+      },
+      {
+        "case_id": "fb40bc5dadb3f74818a039ecd2e7939a93181cbcf702b903cbdb212354551e3d",
+        "report_id": "summary",
+        "state": "PENDING_QUALIFIED_REVIEW",
+        "signal_state": "ACTIVE",
+        "first_seen_slot": 1995959,
+        "last_active_slot": 1995959,
+        "last_observed_slot": 1995959,
+        "active_observations": 1,
+        "causes": [
+          "OBSERVATION_REVIEW"
+        ],
+        "sources": [],
+        "current_causes": [
+          "OBSERVATION_REVIEW"
+        ]
+      }
+    ],
+    "production_authority": false,
+    "human_approval": "NOT_OBTAINED",
+    "scope": "PERSISTED_REVIEW_CANDIDATES_NO_CLOSURE_AUTHORITY",
+    "ledger_sha256": "4997d4a7d458ef44ac34017232d074f075d43bcdee3248104c367503384afe61"
+  },
+  "heartbeat": {
+    "state": "OBSERVATION_AVAILABLE",
+    "age_seconds": 38
+  },
+  "receipt_sha256": "b0602ef34b1b8011365a00b367379f9462c834a32f91d041cb6dbbe61662814e",
+  "receipt_url": "/api/receipt/1995959"
+}

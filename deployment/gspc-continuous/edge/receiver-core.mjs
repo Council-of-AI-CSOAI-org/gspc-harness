@@ -58,11 +58,18 @@ export function correctionBodyDigest(doc) {
   return sha(canonical(ledgerBody, true));
 }
 
+// Both signature verification and stable identity use exactly the same preimage.
+function boardBodyPreimage(doc) {
+  const {site_attestation, ...boardBody} = doc;
+  return canonical(boardBody);
+}
+export function boardBodyDigest(doc) { return sha(boardBodyPreimage(doc)); }
+
 export function checkIntegrity(input) {
   const key = pinnedKey(input.did);
-  const {site_attestation: boardSignature, ...boardBody} = input.board;
+  const boardSignature = input.board.site_attestation;
   const board = boardSignature?.signer === boardDid && boardSignature.alg === 'Ed25519' &&
-    verified(key, canonical(boardBody), boardSignature.sig);
+    verified(key, boardBodyPreimage(input.board), boardSignature.sig);
   const ledgerSignature = input.corrections.signature;
   const ledgerDigest = correctionBodyDigest(input.corrections);
   const corrections = ledgerSignature?.did === boardDid && ledgerSignature.id === ledgerDigest &&

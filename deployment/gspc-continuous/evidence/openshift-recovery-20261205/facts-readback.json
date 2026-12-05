@@ -1,0 +1,10 @@
+{
+  "receipts": 3,
+  "tail_sha256": "52809b4f65a1c65d2184096e82c15c2e61a1e6ce6e8423965950a65ae499495b",
+  "states": {
+    "financial:COMPLETED": 2,
+    "effect-binding:COMPLETED": 1
+  },
+  "outputs_checked": 42,
+  "problems": []
+}

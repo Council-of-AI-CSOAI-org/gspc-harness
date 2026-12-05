@@ -1,0 +1,282 @@
+[
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:39Z",
+    "method": "POST",
+    "n_bytes": 1018,
+    "note": "own MCP initialize",
+    "sha256": "274d7a89fde0839fa095bc52e70b08b364267f598b4c706f15493af0739737c6",
+    "status": 200,
+    "url": "https://councilof.ai/mcp/"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:40Z",
+    "method": "POST",
+    "n_bytes": 1018,
+    "note": "own MCP initialize",
+    "sha256": "d1c32ca4335347e6c121087256cff179b68bd2c925eada4ca833e28dd72b8538",
+    "status": 200,
+    "url": "https://councilof.ai/mcp/"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:42Z",
+    "method": "POST",
+    "n_bytes": 1018,
+    "note": "own MCP initialize",
+    "sha256": "208938da50efcfa1ff37a1055dd74853d2f172567ca0cb8b2f4635e18a6dcf38",
+    "status": 200,
+    "url": "https://councilof.ai/mcp/"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:43Z",
+    "method": "POST",
+    "n_bytes": 1018,
+    "note": "own MCP initialize",
+    "sha256": "5e0ffa27648ef200af17eda90e75d7cc37917550a6a7c564b66769411e511f14",
+    "status": 200,
+    "url": "https://councilof.ai/mcp/"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:44Z",
+    "method": "POST",
+    "n_bytes": 87058,
+    "note": "own MCP tools/list",
+    "sha256": "ffd8538ad6765568d9a2d3f921de348949c931738cfb3d0df0daca15e15bc72a",
+    "status": 200,
+    "url": "https://councilof.ai/mcp/"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:45Z",
+    "method": "GET",
+    "n_bytes": 13619,
+    "note": "robots.txt",
+    "sha256": "c3abbf75172bdb05ef591376a7e62e87f2a9dbbfcfcec894aed18297351c8248",
+    "status": 200,
+    "url": "https://councilof.ai/robots.txt"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:46Z",
+    "method": "GET",
+    "n_bytes": 22864,
+    "note": "own A2A card",
+    "sha256": "66b68b61ddc756eff67c6d3924fd7a058cc6576d9f7149cd0a9389e91552a54b",
+    "status": 200,
+    "url": "https://councilof.ai/.well-known/agent-card.json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:46Z",
+    "method": "GET",
+    "n_bytes": 0,
+    "note": "robots.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "status": 308,
+    "url": "https://csoai.org/robots.txt"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:47Z",
+    "method": "GET",
+    "n_bytes": 22864,
+    "note": "own A2A card",
+    "sha256": "66b68b61ddc756eff67c6d3924fd7a058cc6576d9f7149cd0a9389e91552a54b",
+    "status": 200,
+    "url": "https://csoai.org/.well-known/agent-card.json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:47Z",
+    "method": "GET",
+    "n_bytes": 151286,
+    "note": "own x402 manifest",
+    "sha256": "d7e629beda97b812539596bb562c5243c4dd4a72e3e569c7b8ccc6a5ef7866ad",
+    "status": 200,
+    "url": "https://councilof.ai/.well-known/x402.json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:48Z",
+    "method": "GET",
+    "n_bytes": 79791,
+    "note": "own well-known",
+    "sha256": "fa5f6d01f7978377276af52a88cf39ececfb2958611ad81d2115ce783c3a7a85",
+    "status": 200,
+    "url": "https://councilof.ai/llms.txt"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:49Z",
+    "method": "GET",
+    "n_bytes": 67,
+    "note": "own well-known",
+    "sha256": "50ad44e285eb59ff148a9e035b715675d7aad07e3733730560f8bf1f386ec659",
+    "status": 200,
+    "url": "https://councilof.ai/.well-known/mcp-registry-auth"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:49Z",
+    "method": "GET",
+    "n_bytes": 6420,
+    "note": "own well-known",
+    "sha256": "539ac2f563d139f8d5150ab3d31862fbbaacb2bd62106f03811e5d4181e86d28",
+    "status": 200,
+    "url": "https://csoai.org/.well-known/did.json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:50Z",
+    "method": "GET",
+    "n_bytes": 1915,
+    "note": "own well-known",
+    "sha256": "804f36280f389e91dce12eba6af74c7cba766526dc48519a7e5d0a5418842784",
+    "status": 200,
+    "url": "https://councilof.ai/.well-known/scitt-configuration"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:50Z",
+    "method": "GET",
+    "n_bytes": 1740,
+    "note": "own well-known",
+    "sha256": "a873ee8a107e3d501ec0850d7a5b61c60cc93833b281a9c5399e6513e0c65795",
+    "status": 200,
+    "url": "https://csoai.org/.well-known/scitt-configuration"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:51Z",
+    "method": "GET",
+    "n_bytes": 7539,
+    "note": "own well-known",
+    "sha256": "22e387fdde5c5cc1720a565e29b260c84dfab9b06a1fdece3021f2800e3f79cb",
+    "status": 200,
+    "url": "https://councilof.ai/.well-known/mcp.json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:52Z",
+    "method": "GET",
+    "n_bytes": 139668,
+    "note": "own well-known",
+    "sha256": "a0f245a2cdf2bb67c2a67045265e423ec93707f7d66c51f85ad504321ac1c4ab",
+    "status": 200,
+    "url": "https://councilof.ai/.well-known/mcp/server-card.json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:52Z",
+    "method": "GET",
+    "n_bytes": 11048,
+    "note": "pypi",
+    "sha256": "7e84711f230cc0881b5f19802298b8417a66b18a7fa12e2629171d787ca0c8d7",
+    "status": 200,
+    "url": "https://pypi.org/pypi/langchain-csoai/json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:54Z",
+    "method": "GET",
+    "n_bytes": 11203,
+    "note": "pypi",
+    "sha256": "0f2c87437ea7858dc48b0b2929076b702c5cea08f44e6be3f534253c98f58faa",
+    "status": 200,
+    "url": "https://pypi.org/pypi/llama-index-tools-csoai/json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:55Z",
+    "method": "GET",
+    "n_bytes": 10839,
+    "note": "pypi",
+    "sha256": "1e361914688ec740ad4da57bc929598cd875f93aec2b7fb1858114d9959b3604",
+    "status": 200,
+    "url": "https://pypi.org/pypi/crewai-csoai/json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:56Z",
+    "method": "GET",
+    "n_bytes": 60870,
+    "note": "pypi",
+    "sha256": "442eeb225e8e17ea7fe66033b2ab72f68cb6017f1553b05e39c932f24b58e399",
+    "status": 200,
+    "url": "https://pypi.org/pypi/csoai-gspc/json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:57Z",
+    "method": "GET",
+    "n_bytes": 11844,
+    "note": "pypi",
+    "sha256": "a4dece0898c8e187cbe82cd185fb1630028b01d42eeb23f68095fa4cc63c8335",
+    "status": 200,
+    "url": "https://pypi.org/pypi/council-signal-mcp/json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:58Z",
+    "method": "GET",
+    "n_bytes": 8564,
+    "note": "pypi",
+    "sha256": "80d561dd62125ede7a532fc9278881873eb822746d0519c933d2818295b0fe76",
+    "status": 200,
+    "url": "https://pypi.org/pypi/councilof-mcp/json"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:58Z",
+    "method": "GET",
+    "n_bytes": 45412,
+    "note": "npm",
+    "sha256": "532007865022cc4d15d876717ea55de6d436ef2e4e716b3b3d40e6a33d29f045",
+    "status": 200,
+    "url": "https://registry.npmjs.org/csoai-gspc-mcp"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:44:59Z",
+    "method": "GET",
+    "n_bytes": 21,
+    "note": "npm",
+    "sha256": "c8d3eae160a892e32837db3dcae515e843e5383fef52b8141940c8bcf8b6d59f",
+    "status": 404,
+    "url": "https://registry.npmjs.org/governance-mcp"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:45:00Z",
+    "method": "GET",
+    "n_bytes": 5357,
+    "note": "npm",
+    "sha256": "1d5e855f240d0948943a4697cc36cb90538ecf4d28898df622fb71e102f8cf45",
+    "status": 200,
+    "url": "https://registry.npmjs.org/csoai-governance-mcp"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:45:00Z",
+    "method": "GET",
+    "n_bytes": 41,
+    "note": "hf space",
+    "sha256": "65842e3d84e6b7f62a470c85204e80b953bb8f944e9b69813130a9d7f3eaa1d8",
+    "status": 401,
+    "url": "https://huggingface.co/api/spaces/csoai/csoai-gspc-mcp"
+  },
+  {
+    "error": null,
+    "fetched_at": "2026-12-04T05:45:01Z",
+    "method": "GET",
+    "n_bytes": 232558,
+    "note": "hf datasets",
+    "sha256": "d7d3d0117956b191287fac1d8dacf92817e8039deab1f1f5fa995c31f580fdc3",
+    "status": 200,
+    "url": "https://huggingface.co/api/datasets?author=csoai&limit=1000"
+  }
+]

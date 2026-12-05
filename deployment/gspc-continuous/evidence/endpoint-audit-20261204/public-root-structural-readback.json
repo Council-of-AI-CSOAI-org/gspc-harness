@@ -1,0 +1,38 @@
+{
+  "schema": "csoai.public-root-structural-readback/0.1",
+  "observed_at": "2026-12-04T05:48:26.907900+00:00",
+  "source": "https://councilof.ai/api/root",
+  "source_as_of": "2026-11-21T23:11:50Z",
+  "source_body_sha256": "a15cd5566ea015badfc9ec7e284595fb7da29468e3fdd819cba24fe625a82fee",
+  "published_count": 452,
+  "unique_commitments": 452,
+  "legacy_root": "bc4d3395054bad8ddc2b90d28d376f8b0e5200af05080b5d8affdfe566020672",
+  "legacy_replay_matches": true,
+  "declared_caveat": "Odd-node duplication makes this tree shape collidable in the sense of CVE-2012-2459: appending duplicates of the tail can yield a DIFFERENT leaf set with an IDENTICAL merkle_root (the three-leaf set [A,B,C] and four-leaf set [A,B,C,C] are the minimal deterministic example). The ambiguity is closed ONLY because card_count is inside the signed preimage. Therefore a verifier MUST reject any presentation where len(card_sha256) != card_count, and MUST reject any inclusion proof with index >= card_count. Checking the merkle_root alone is NOT sufficient. A future v2 should move to RFC 6962 domain separation (0x00 leaf / 0x01 node), which removes the collision by construction; that changes every root, so it is not a silent upgrade.",
+  "synthetic_tail_duplicate_count": 4,
+  "synthetic_alternate_count": 456,
+  "legacy_root_only_alias_reproduced": true,
+  "original_candidate": {
+    "profile": "csoai.public-card-occurrence-research/0.1",
+    "log_id": "https://councilof.ai/api/root",
+    "tree_size": 452,
+    "position_bound_root": "9453f4b6a8bce630bda6d028e2bd067ad1d3c9ecbb01f851545c4a7a9ac87a8d",
+    "source_body_sha256": "a15cd5566ea015badfc9ec7e284595fb7da29468e3fdd819cba24fe625a82fee",
+    "authority": "NONE"
+  },
+  "alternate_candidate": {
+    "profile": "csoai.public-card-occurrence-research/0.1",
+    "log_id": "https://councilof.ai/api/root",
+    "tree_size": 456,
+    "position_bound_root": "40639fcdab9dcd34401281a2b3c57da0394a0f62759bfb7fb1d8c1b9a47b799a",
+    "source_body_sha256": "a15cd5566ea015badfc9ec7e284595fb7da29468e3fdd819cba24fe625a82fee",
+    "authority": "NONE"
+  },
+  "candidate_roots_distinct": true,
+  "candidate_checkpoint_digests_distinct": true,
+  "candidate_checkpoint_sha256": "53daed7168b81c8911e4f3c940c2563b9951322909a96a3cbad1c298d54b0d19",
+  "signed_envelope_acceptance_tested": false,
+  "source_signature_verified": false,
+  "production_authority": false,
+  "scope": "PUBLIC_LEAF_DIGESTS_PLUS_SYNTHETIC_DUPLICATE_TAIL; NOT_A_HASH_COLLISION_OR_DEMONSTRATED_ACCEPTED_FORGERY"
+}

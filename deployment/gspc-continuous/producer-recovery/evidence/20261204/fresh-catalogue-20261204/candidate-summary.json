@@ -1,0 +1,241 @@
+{
+  "as_of": "2026-12-04T05:45:02Z",
+  "catalogue_as_of": "2026-12-04T05:45:02Z",
+  "catalogue_offerings": 54,
+  "catalogue_sha256": "bc90a7cf57bba08a7f2c155c733a34808d5c83942522e82813b5f1616343685a",
+  "catalogue_start": "2026-12-04T05:44:39Z",
+  "catalogue_states": {
+    "LIVE": 52,
+    "NOT_FOUND": 1,
+    "UNREACHABLE": 1
+  },
+  "comparison_counts": {
+    "by_index": {
+      "402index": {
+        "CONSISTENT": 23,
+        "INCONSISTENT": 10,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 0
+      },
+      "a2aregistry": {
+        "CONSISTENT": 1,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 1
+      },
+      "agentindex": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 2,
+        "UNCHECKABLE": 0
+      },
+      "cdp-bazaar": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 33
+      },
+      "glama": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "mcp-registry": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 4,
+        "NOT_LISTED": 1,
+        "UNCHECKABLE": 0
+      },
+      "mcp.so": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "mcpizy": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "payai-bazaar": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 33
+      },
+      "pulsemcp": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 5
+      },
+      "smithery": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 1,
+        "NOT_LISTED": 4,
+        "UNCHECKABLE": 0
+      },
+      "x402-ecosystem": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 1
+      },
+      "x402scan": {
+        "CONSISTENT": 0,
+        "INCONSISTENT": 0,
+        "NOT_LISTED": 0,
+        "UNCHECKABLE": 33
+      }
+    },
+    "by_state": {
+      "CONSISTENT": 24,
+      "INCONSISTENT": 15,
+      "NOT_LISTED": 7,
+      "UNCHECKABLE": 121
+    },
+    "n_cells": 167
+  },
+  "fetch_log_sha256": "655b49a8f261a29e83d5d60c783cc453b7f94ff7ece66aad8b220eb4f2397497",
+  "index_candidate_sha256": "929c7ccd4fca39e776b338d06f2972820fd350cded4db98b98775f984126920b",
+  "index_observations_as_of": "2026-12-04T05:43:52Z",
+  "index_states": [
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "mcp-registry",
+      "n_our_listings": 4,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 5
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "smithery",
+      "n_our_listings": 1,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 7
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "glama",
+      "n_our_listings": 0,
+      "openness": "AUTH_REQUIRED",
+      "read_state": "NOT_READ",
+      "wire_attempts": 1
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "pulsemcp",
+      "n_our_listings": 0,
+      "openness": "AUTH_REQUIRED",
+      "read_state": "NOT_READ",
+      "wire_attempts": 1
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "mcp.so",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "mcpizy",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 3
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "cdp-bazaar",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "payai-bazaar",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "402index",
+      "n_our_listings": 36,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 2
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "x402scan",
+      "n_our_listings": 0,
+      "openness": "AUTH_REQUIRED",
+      "read_state": "NOT_READ",
+      "wire_attempts": 1
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "x402-ecosystem",
+      "n_our_listings": 0,
+      "openness": "UNREACHABLE",
+      "read_state": "NOT_READ",
+      "wire_attempts": 3
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "agentindex",
+      "n_our_listings": 0,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "COMPLETE",
+      "wire_attempts": 5
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": true,
+      "id": "a2aregistry",
+      "n_our_listings": 1,
+      "openness": "OPEN_DIRECTORY",
+      "read_state": "PARTIAL",
+      "wire_attempts": 8
+    },
+    {
+      "blocked": 0,
+      "budget_exhausted": false,
+      "id": "circle",
+      "n_our_listings": 0,
+      "openness": "PAYMENT_INFRA_NOT_DIRECTORY",
+      "read_state": "NOT_READ",
+      "wire_attempts": 2
+    }
+  ],
+  "official_index_admission": "NOT_OBTAINED",
+  "production_authority": false,
+  "schema": "csoai.self-parity-recovery-candidate/0.2",
+  "scope": "LIVE_SEPARATELY_TIMED_PUBLIC_CATALOGUE_AND_DIRECTORY_OBSERVATIONS_NOT_ATOMIC_NOT_ADMITTED",
+  "scope_blocks": 0,
+  "signing": "NOT_RUN",
+  "source_sha256": "c056ea331d8899aeada62d44aaeff8839d5cc29e59384f95cc5998830dcb6452",
+  "transport_budget_exhausted": false,
+  "wire_attempts": 28
+}

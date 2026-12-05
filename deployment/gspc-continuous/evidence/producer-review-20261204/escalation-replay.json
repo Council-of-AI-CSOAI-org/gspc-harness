@@ -1,0 +1,117 @@
+{
+  "schema": "csoai.review-escalation-replay/0.1",
+  "rows": [
+    {
+      "slot": 1995960,
+      "receipt_sha256": "1e8efc0b30fb224a1f8e87507e5289960a98ce05edf4eb2c14e909491ab3e78c",
+      "ledger_sha256": "f4a33f91d7bdfca43236f81e160200660d34f7d88b2f91b8db4e383ecd0b55f5",
+      "review_open": 48,
+      "active": 48,
+      "quiet_pending": 0,
+      "observation_changes": 0,
+      "appraisal_changes": 0,
+      "new_rechecks": 35,
+      "source_changes": [
+        {
+          "source": "board",
+          "state": "CHANGED",
+          "raw_changed": true
+        },
+        {
+          "source": "corrections",
+          "state": "UNCHANGED",
+          "raw_changed": true
+        },
+        {
+          "source": "index",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "indexSignature",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "anchors",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "proof",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "did",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        }
+      ],
+      "integrity": {
+        "board": true,
+        "corrections": true,
+        "index": true,
+        "proof": true
+      },
+      "interoperability": "MATCH"
+    },
+    {
+      "slot": 1995961,
+      "receipt_sha256": "bba2a64577351177009b88a149c2e0193bdd07c36725a4d7193ae22d006f5837",
+      "ledger_sha256": "4581f00a325497c8b1987c0bc5153d852aba92f97a21a5bd3e6d8196de9fa177",
+      "review_open": 48,
+      "active": 26,
+      "quiet_pending": 22,
+      "observation_changes": 0,
+      "appraisal_changes": 1,
+      "new_rechecks": 1,
+      "source_changes": [
+        {
+          "source": "board",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "corrections",
+          "state": "UNCHANGED",
+          "raw_changed": true
+        },
+        {
+          "source": "index",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "indexSignature",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "anchors",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "proof",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        },
+        {
+          "source": "did",
+          "state": "UNCHANGED",
+          "raw_changed": false
+        }
+      ],
+      "integrity": {
+        "board": true,
+        "corrections": true,
+        "index": true,
+        "proof": true
+      },
+      "interoperability": "MATCH"
+    }
+  ],
+  "scope": "PERSISTED_RECEIPT_REPLAY_NOT_RAW_BOARD_HISTORY",
+  "production_authority": false
+}

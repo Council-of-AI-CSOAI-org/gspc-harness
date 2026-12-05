@@ -1,0 +1,43 @@
+{
+  "blocked": 0,
+  "budget_exhausted": false,
+  "ended_at": "2026-12-04T05:43:42Z",
+  "fetch_log": [
+    {
+      "error": null,
+      "fetched_at": "2026-12-04T05:43:42Z",
+      "method": "GET",
+      "n_bytes": 0,
+      "note": "x402scan",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 402,
+      "url": "https://www.x402scan.com/api/x402/registry/origin?origin=https%3A//councilof.ai"
+    }
+  ],
+  "id": "x402scan",
+  "index": {
+    "applies_to_kinds": [
+      "x402-door",
+      "x402-manifest"
+    ],
+    "frame": null,
+    "id": "x402scan",
+    "listings": [],
+    "name": "x402scan",
+    "notes": [],
+    "openness": "AUTH_REQUIRED",
+    "openness_evidence": {
+      "error": null,
+      "reason": "HTTP 402: reads are x402-metered (paid)",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": 402,
+      "url": "https://www.x402scan.com/api/x402/registry/origin?origin=https%3A//councilof.ai"
+    },
+    "orphan_listings": [],
+    "read_state": "NOT_READ"
+  },
+  "production_authority": false,
+  "result": "RETURNED",
+  "started_at": "2026-12-04T05:43:42Z",
+  "wire_attempts": 1
+}
