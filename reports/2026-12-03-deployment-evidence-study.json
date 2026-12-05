@@ -1,0 +1,119 @@
+{
+  "E01": {
+    "algorithms": {
+      "ED25519": {
+        "base64_bytes": 88,
+        "median_sign_ms_process_inclusive": 4.67,
+        "median_verify_ms_process_inclusive": 4.78,
+        "signature_bytes": 64,
+        "tamper_rejected_n": 2,
+        "valid_n": 5
+      },
+      "ML-DSA-44": {
+        "base64_bytes": 3228,
+        "median_sign_ms_process_inclusive": 5.097,
+        "median_verify_ms_process_inclusive": 4.681,
+        "signature_bytes": 2420,
+        "tamper_rejected_n": 2,
+        "valid_n": 5
+      },
+      "ML-DSA-65": {
+        "base64_bytes": 4412,
+        "median_sign_ms_process_inclusive": 5.19,
+        "median_verify_ms_process_inclusive": 4.76,
+        "signature_bytes": 3309,
+        "tamper_rejected_n": 2,
+        "valid_n": 5
+      },
+      "ML-DSA-87": {
+        "base64_bytes": 6172,
+        "median_sign_ms_process_inclusive": 5.094,
+        "median_verify_ms_process_inclusive": 4.845,
+        "signature_bytes": 4627,
+        "tamper_rejected_n": 2,
+        "valid_n": 5
+      },
+      "SLH-DSA-SHA2-128s": {
+        "base64_bytes": 10476,
+        "median_sign_ms_process_inclusive": 130.684,
+        "median_verify_ms_process_inclusive": 5.226,
+        "signature_bytes": 7856,
+        "tamper_rejected_n": 2,
+        "valid_n": 5
+      }
+    },
+    "controls": {
+      "altered_payload": true,
+      "missing_classical": true,
+      "missing_pq": true,
+      "policy_downgrade": true,
+      "swapped_signatures": true,
+      "unknown_algorithm": true,
+      "valid": true,
+      "wrong_trusted_key": true
+    },
+    "detached_envelope_bytes": 4628,
+    "detached_payload_with_digest_bytes": 372,
+    "fixture_payload_bytes": 276,
+    "inline_hybrid_json_bytes": 4925,
+    "key_lifecycle": "EPHEMERAL_TEST_KEYS_ONLY",
+    "openssl": "OpenSSL 3.6.5 29 Sep 2026 (Library: OpenSSL 3.6.5 29 Sep 2026)",
+    "production_issuer": "NOT_USED"
+  },
+  "E02": {
+    "FHE_inference": "NOT_RUN",
+    "discloses_length": true,
+    "inference_correctness": "NOT_MEASURED",
+    "openings_valid": 64,
+    "raw_marker_absent": 64,
+    "wrong_openings_rejected": 64
+  },
+  "E03": {
+    "fixtures": 128,
+    "gate_accepts": 1,
+    "gate_false_accepts": 0,
+    "gate_false_rejects": 0,
+    "objective_only_accepts": 64,
+    "objective_only_false_accepts": 63
+  },
+  "E04": {
+    "Lean": "NOT_RUN",
+    "allowed_release_attempts": 132,
+    "blocked_release_attempts": 6348,
+    "bound": 5,
+    "mutant_false_accepts": {
+      "skip_approval": 796,
+      "skip_failure_transition": 55,
+      "skip_freshness_transition": 34
+    },
+    "oracle_mismatches": 0,
+    "traces": 7776,
+    "transitions": 38880
+  },
+  "E05": {
+    "live_SAP_or_Cloudflare_access": "NOT_ATTEMPTED",
+    "verdicts": {
+      "extra": false,
+      "missing": false,
+      "original": true,
+      "recomputed_untrusted_manifest": false,
+      "tampered": false
+    }
+  },
+  "E06": {
+    "dropped_event_count": 116,
+    "event_plus_poll_max_delay_seconds": 59,
+    "event_plus_poll_mean_delay_seconds": 3.347,
+    "ideal_event_mean_delay_seconds": 0,
+    "poll_max_delay_seconds": 59,
+    "poll_mean_delay_seconds": 29.645,
+    "poll_period_seconds": 60,
+    "production_latency": "NOT_MEASURED",
+    "schedules": 1000
+  },
+  "evidence_class": "REAL_TEST_CRYPTO_PLUS_SYNTHETIC_CONTROL_FIXTURES",
+  "human_approval": "NOT_OBTAINED",
+  "release_authority": false,
+  "schema": "csoai.research.deployment-evidence/0.1",
+  "third_party_reproduction": "NOT_OBSERVED"
+}
