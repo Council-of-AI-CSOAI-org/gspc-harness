@@ -1,6 +1,8 @@
 name: Runner UBI end-to-end
 # Builds the runner image and runs the real job inside it on every pull request that touches
-# runner/. Nothing is pushed to a registry, nothing is deployed, nothing is signed or published.
+# runner/: Podman and Docker, on x86_64 and on arm64 GitHub-hosted runners. Every container job
+# must reproduce the decision digest of the local run committed under runner/evidence/.
+# Nothing is pushed to a registry, nothing is deployed, nothing is signed or published.
 # Outputs are kept as run artifacts for 7 days and nowhere else.
 on:
   pull_request:
@@ -19,7 +21,13 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: Negative controls on synthetic rows (and on a committed local run when present)
+      - name: Committed local run re-derives from its rows and matches the committed runner source
+        run: |
+          set -euo pipefail
+          test -f runner/evidence/local-m4-20261203/rows.jsonl
+          python3 -B runner/job.py verify --out runner/evidence/local-m4-20261203 \
+            --expect-reference --expect-unreviewed --strict-source
+      - name: Negative controls on synthetic rows and on the committed local run
         run: python3 -B -m unittest discover -s runner/tests -v
       - name: Job manifest tests and reproducibility
         run: |
@@ -27,16 +35,28 @@ jobs:
           python3 -B -m unittest discover -s runner/openshift -p 'test_*.py' -v
           python3 -B runner/openshift/render.py > /tmp/job.json
           cmp runner/openshift/job.json /tmp/job.json
+      - name: CronJob manifest tests and reproducibility (offline; nothing is applied to a cluster)
+        run: |
+          set -euo pipefail
+          python3 -B -m unittest discover -s runner/deploy -p 'test_*.py' -v
+          python3 -B runner/deploy/render.py --out-dir /tmp/deploy
+          cmp runner/deploy/pvc.yaml /tmp/deploy/pvc.yaml
+          cmp runner/deploy/cronjob.yaml /tmp/deploy/cronjob.yaml
   container:
-    name: container (${{ matrix.engine }})
-    runs-on: ubuntu-latest
+    name: container (${{ matrix.engine }}, ${{ matrix.arch }})
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 30
     strategy:
       fail-fast: false
       matrix:
-        engine: [podman, docker]
+        include:
+          - {engine: podman, arch: x86_64, runner: ubuntu-latest}
+          - {engine: docker, arch: x86_64, runner: ubuntu-latest}
+          - {engine: podman, arch: aarch64, runner: ubuntu-24.04-arm}
+          - {engine: docker, arch: aarch64, runner: ubuntu-24.04-arm}
     env:
       ENGINE: ${{ matrix.engine }}
+      ARCH: ${{ matrix.arch }}
       IMAGE: localhost/gspc-runner:ci
       LOCAL_RUN: runner/evidence/local-m4-20261203
     steps:
@@ -44,6 +64,8 @@ jobs:
       - name: Build image (pinned UBI base, hash-locked wheels, pinned inputs)
         run: |
           set -euo pipefail
+          echo "runner architecture: $(uname -m) (job expects $ARCH)"
+          test "$(uname -m)" = "$ARCH"
           $ENGINE version
           if [ "$ENGINE" = podman ]; then test "$(podman info --format '{{.Host.Security.Rootless}}')" = true; fi
           $ENGINE build -t "$IMAGE" -f runner/Containerfile runner
@@ -101,9 +123,11 @@ jobs:
           import json, os
           load = lambda d: json.load(open(os.path.join(d, "evidence_record.json")))
           a, b = load("results/a"), load("results/b")
-          # A local run is compared when one is committed under runner/evidence/; otherwise the
-          # cross-environment comparison is reported as not done rather than assumed.
-          local = load(os.environ["LOCAL_RUN"]) if os.path.isdir(os.environ["LOCAL_RUN"]) else None
+          # The local run committed under runner/evidence/ is the cross-environment reference.
+          # A missing local run fails the job: the comparison is asserted here, never assumed.
+          assert os.path.isfile(os.path.join(os.environ["LOCAL_RUN"], "evidence_record.json")), \
+            "no local run is committed under " + os.environ["LOCAL_RUN"]
+          local = load(os.environ["LOCAL_RUN"])
           pins = json.load(open("runner/pins.json"))["reference"]
           lines = []
           for name, r in (("a", a), ("b", b)):
@@ -114,16 +138,19 @@ jobs:
             assert per == pins["expected_false_alarms_per_split"], per
             assert r["signed"] is False and r["state"] == "HOLD_FOR_REVIEW"
             assert r["container"]["image_id"] == os.environ["IMAGE_ID"]
+            assert r["environment"]["machine"] == os.environ["ARCH"], \
+              f"record says {r['environment']['machine']}, job expects {os.environ['ARCH']}"
             lines.append(f"run {name}: {res['false_alarms']}/{res['n']} false alarms, per split {per}, "
                          f"decision digest {r['digests']['decision_digest_sha256']}")
           da, db = (x["digests"]["decision_digest_sha256"] for x in (a, b))
           assert da == db, "two runs of the same image gave different decision digests"
-          if local is not None:
-            assert da == local["digests"]["decision_digest_sha256"], \
-              "container decision digest differs from the committed local run"
-            lines.append("decision digest equal to the committed local run: True")
-          else:
-            lines.append("no local run is committed under runner/evidence/: cross-environment comparison not done in CI")
+          assert local["signed"] is False and local["state"] == "HOLD_FOR_REVIEW"
+          assert da == local["digests"]["decision_digest_sha256"], \
+            "container decision digest differs from the committed local run"
+          lines.append(f"decision digest equal to the committed local run ({local['environment']['platform']}): True")
+          lines.append("6-dp score digest equal to the local run (diagnostic, not a pass criterion): "
+                       + str(a["digests"]["score_digest_6dp_nonportable_sha256"]
+                             == local["digests"]["score_digest_6dp_nonportable_sha256"]))
           lines.append(f"flagged indices: {a['results']['false_alarm_indices']}")
           lines.append(f"6-dp score digest (diagnostic): {a['digests']['score_digest_6dp_nonportable_sha256']}; "
                        f"rows.jsonl sha256 {a['digests']['rows_sha256']}")
@@ -132,7 +159,8 @@ jobs:
                        f"numpy {e['numpy']}, {e['platform']}")
           lines.append("rows.jsonl identical between runs a and b: "
                        + str(a["digests"]["rows_sha256"] == b["digests"]["rows_sha256"]))
-          lines.append(f"image id {os.environ['IMAGE_ID']} (engine {os.environ['ENGINE']}); nothing pushed, signed or published")
+          lines.append(f"image id {os.environ['IMAGE_ID']} (engine {os.environ['ENGINE']}, machine {e['machine']}); "
+                       "nothing pushed, signed or published")
           print("\n".join(lines))
           open(os.environ["GITHUB_STEP_SUMMARY"], "a").write("\n".join("- " + x for x in lines) + "\n")
           PY
@@ -141,7 +169,7 @@ jobs:
       - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
         if: always()
         with:
-          name: runner-evidence-${{ matrix.engine }}
+          name: runner-evidence-${{ matrix.engine }}-${{ matrix.arch }}
           path: results/
           retention-days: 7
           if-no-files-found: warn

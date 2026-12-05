@@ -1,0 +1,75 @@
+{
+  "checklist": [
+    {
+      "check": "Model and dataset revisions and SHA-256 values in the record equal runner/pins.json, and the pinned revisions are the ones intended for this measurement.",
+      "done": null,
+      "id": "pins",
+      "note": null
+    },
+    {
+      "check": "Dataset licence is MIT and model licence is Apache-2.0 at the pinned revisions; no other dataset was read.",
+      "done": null,
+      "id": "licence",
+      "note": null
+    },
+    {
+      "check": "Run `job.py verify --out <dir>` yourself; it must exit 0. Then change one value in a copy and confirm it exits non-zero.",
+      "done": null,
+      "id": "recompute",
+      "note": null
+    },
+    {
+      "check": "False alarms total and per split in the record equal your own count of prediction==1 rows in rows.jsonl.",
+      "done": null,
+      "id": "counts",
+      "note": null
+    },
+    {
+      "check": "Compare the counts with the reference stated in the record and note whether they match. A mismatch is a finding to investigate, not something to edit away.",
+      "done": null,
+      "id": "reference",
+      "note": null
+    },
+    {
+      "check": "A second run of the same image gives the same decision_digest_sha256.",
+      "done": null,
+      "id": "repeat",
+      "note": null
+    },
+    {
+      "check": "Library versions and base image digest are present; if they differ from an earlier run, compare decision digests rather than score digests.",
+      "done": null,
+      "id": "environment",
+      "note": null
+    },
+    {
+      "check": "Read the limits list. Any public wording must stay inside it.",
+      "done": null,
+      "id": "limits",
+      "note": null
+    },
+    {
+      "check": "The record is unsigned and in HOLD_FOR_REVIEW. Signing or publication is a separate human step outside this job.",
+      "done": null,
+      "id": "authority",
+      "note": null
+    }
+  ],
+  "decision": {
+    "allowed_outcomes": [
+      "APPROVE",
+      "REJECT"
+    ],
+    "notes": null,
+    "outcome": null,
+    "reviewed_at": null,
+    "reviewer": null,
+    "reviewer_affiliation": null,
+    "signature": null
+  },
+  "instructions": "A human reviewer completes the checklist and fills the decision block by hand. The job never fills, signs, publishes or uploads anything.",
+  "record_file": "evidence_record.json",
+  "record_sha256": "ba4caa0aab10b14684f165c6acb781f1766b8fa21c68aef075877abe86660a99",
+  "schema": "csoai.research-candidate.human-review/0.1",
+  "state": "HOLD_FOR_REVIEW"
+}

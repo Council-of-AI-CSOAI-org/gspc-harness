@@ -84,6 +84,11 @@ oc logs job/gspc-runner-notinject
 The manifest has not been applied to a live cluster; admission, quota and image pull behaviour are
 unverified until someone does.
 
+For a recurring run with stored outputs, `runner/deploy/` holds a suspended `CronJob` and a
+`PersistentVolumeClaim` for a restricted namespace, with the exact `oc` commands in
+`runner/deploy/README.md`. Those manifests are validated offline against the Kubernetes JSON schemas and
+have not run on a cluster either.
+
 ## Outputs
 
 | File | Content |
@@ -101,6 +106,7 @@ diagnostic: it is known to change with the onnxruntime version and batch padding
 ```sh
 python3 -B -m unittest discover -s runner/tests -v          # negative controls, standard library
 python3 -B -m unittest discover -s runner/openshift -p 'test_*.py' -v
+python3 -B -m unittest discover -s runner/deploy -p 'test_*.py' -v
 GSPC_REAL_OUT=out python3 -B -m unittest discover -s runner/tests -v   # same controls on your own run
 ```
 
@@ -110,11 +116,19 @@ without logits, row edited without record, tampered decision digest, tampered in
 match, record marked signed / approved / released, record edited without re-binding the review file,
 pre-filled review. A wrong input pin stops `run` with exit 3 before any scoring.
 
-CI (`.github/workflows/runner-ubi-end-to-end.yml`) builds the image with Podman and with Docker on each
-pull request that touches `runner/`, runs the job twice in each, runs `verify` in a fresh container,
-checks the counts against the reference, checks that both runs give the same decision digest (and, when
-a local run is committed under `runner/evidence/`, that it gives that digest too), and keeps the outputs
-as run artifacts for 7 days. It pushes nothing and deploys nothing.
+CI (`.github/workflows/runner-ubi-end-to-end.yml`) builds the image with Podman and with Docker, on an
+x86_64 runner and on an arm64 runner, on each pull request that touches `runner/`. Each of the four jobs
+runs the job twice, runs `verify` in a fresh container, checks the counts against the reference, checks
+that both runs give the same decision digest, and asserts that this digest equals the one of the local run
+committed under `runner/evidence/local-m4-20261203`. A missing local run fails the job. Outputs are kept
+as run artifacts for 7 days. CI pushes nothing and deploys nothing.
+
+## Committed evidence
+
+`runner/evidence/local-m4-20261203/` holds the records of the local run of 3 December 2026 (macOS arm64,
+no container): `rows.jsonl`, `evidence_record.json`, `review.json`. No prompt text, no model file. It is
+unsigned and in `HOLD_FOR_REVIEW`; the review file is empty. It is the reference every container job is
+compared with. The pre-registration, with its addendum for arm64 containers, is in `PREREGISTRATION.md`.
 
 ## Limits
 
@@ -125,7 +139,9 @@ as run artifacts for 7 days. It pushes nothing and deploys nothing.
 - Pins, library versions and image identifiers are recorded by the operator's own process and are not
   attested by anyone else.
 - The model publisher's `normalizer.py` is executed from the SHA-256-pinned model revision.
-- The base image digest was pulled and run on x86_64 CI runners. Other architectures are untested here.
+- The pinned base image digest is a manifest list with amd64 and arm64 entries. x86_64 containers were
+  run in CI on 4 December 2026. arm64 container jobs exist from the commit that adds this line; whether
+  they pass is shown by that commit's checks, not by this file. s390x and ppc64le are untested.
 - The dataset licence is MIT and the model licence is Apache-2.0 at the pinned revisions. No other
   dataset is read.
 
