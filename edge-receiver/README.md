@@ -28,3 +28,18 @@ No production route, domain, cron, storage or binding is configured. Staging act
 The issuer's legacy JSON attestation is not RFC 8785 JCS, COSE or an RFC 9942/9943 SCITT Receipt. Issuer authenticity is not evidence of the truth or completeness of its claims, independent append-only history, actual human approval, GSPC science or on-chain settlement. No public compliance certificate is issued. Cloudflare WAF/rate limiting and billing limits need review before any high-traffic production release.
 
 See docs/EDGE_RECV_01_CROSS_RUNTIME_RECEIVER.md for methods, threat model, test results and qualifications.
+
+## Council evidence-acceptance product (staging only)
+
+This existing Worker also serves a free public **source/claim readiness** surface that other Council products can consume without another scheduler or signing key:
+
+- GET / : readable white/green evidence status page. HTTP 200 means the *page* loaded, not a successful assurance decision.
+- GET /v1/assurance/readiness : structured csoai.public-evidence-acceptance/0.1 JSON. **HTTP 409 is the intentionally correct status while new evidence signing, high-risk action execution and x402 paid claims are held.** A source verification failure returns 503 with no positive claim.
+- Existing GET /v1/verify/corrections : cryptographic verification of the published 97-entry signed corrections source.
+- GET /v1/health : code-health only.
+
+The readiness request fetches only fixed public source URLs. It reports separate cryptographic correction validity, root 72-hour and RSS feed 21-day freshness, publisher capsule count, 34 historical GSPC axes and daily report held-axis IDs, last verified regulatory source date, and the limitation of public HITL identity data. The full raw sources are **not** returned to consumers; only source URLs, source-body SHA-256 fingerprints and narrowly scoped derived data.
+
+**Consumer integration rule:** Never interpret HTTP 200/green correction signature as global approval. If the JSON status is not an independently authorised release verdict, deny consequential action, paid evidence delivery and new root/capsule publication; read-only monitoring can continue. This staging API itself has *no authority to emit a production release verdict*. Refer to docs/ASSURANCE_ACCEPTANCE_V1_REPORT.md for the research protocol, negative controls and still-open identity/issuer/recipient gates.
+
+Use the page and JSON freely for citizens, researchers, regulators and prospective evidence members. No paid x402 settlement, qualified human review, MEOK intervention or regulatory conformity has occurred merely because the status endpoint returns data.

@@ -1,8 +1,11 @@
 /** Staging-only, read-only public verification endpoint on Cloudflare Workers.
- * Only two fixed HTTPS Council source URLs may be fetched (no proxy/SSRF).
+ * All upstream HTTPS Council source URLs are fixed and bounded (no proxy/SSRF).
  * No credentials, mutable data storage, root signing, purchases or autopromotion.
  */
 import { PINNED, VerifyError, verifyCorrections } from "./verify.js";
+import { collectPublicSources } from "./public-sources.js";
+import { evaluateReadiness } from "./readiness.js";
+import { renderReadinessHtml, renderUnavailableHtml } from "./dashboard.js";
 
 const MAX_CORRECTIONS = 750_000;
 const MAX_DID = 20_000;
@@ -16,6 +19,21 @@ const HEADERS = {
 function respond(data, status = 200, method = "GET") {
   return new Response(method === "HEAD" ? null : JSON.stringify(data, null, 2) + "\n",
     { status, headers: HEADERS });
+}
+function respondHtml(html, status = 200, method = "GET") {
+  return new Response(method === "HEAD" ? null : html, { status, headers: {
+    ...HEADERS, "content-type": "text/html; charset=utf-8",
+    "content-security-policy": "default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+  }});
+}
+async function collectReadiness(fetcher) {
+  const [corrections, did] = await Promise.all([
+    readBoundedJson(PINNED.sourceUrl, MAX_CORRECTIONS, fetcher),
+    readBoundedJson(PINNED.keyUrl, MAX_DID, fetcher),
+  ]);
+  const signature = await verifyCorrections(corrections, did);
+  const sources = await collectPublicSources(fetcher);
+  return evaluateReadiness(sources, signature, new Date());
 }
 async function readBoundedJson(url, max, fetcher) {
   // Fixed call-site URLs only. Never derive remote URLs from query/body/headers.
@@ -83,6 +101,30 @@ export async function handleRequest(request, fetcher = fetch) {
       external_organisation_approval: "NOT_OBTAINED",
       scitt_transparency_service: "NOT_IMPLEMENTED",
     }, 200, request.method);
+  }
+  if (url.pathname === "/" || url.pathname === "/v1/assurance/readiness") {
+    const html = url.pathname === "/";
+    try {
+      const data = await collectReadiness(fetcher);
+      // HTML transport is useful for people; machine consumers must treat HTTP
+      // 409 plus explicit HOLD as a prohibition on new claims and payments.
+      return html ?
+        respondHtml(renderReadinessHtml(data), 200, request.method) :
+        respond(data, 409, request.method);
+    } catch (error) {
+      const code = error instanceof VerifyError ? error.code : "READINESS_INTERNAL_ERROR";
+      return html ?
+        respondHtml(renderUnavailableHtml(code), 503, request.method) :
+        respond({
+          schema: "csoai.public-evidence-acceptance/0.1",
+          status: "HOLD_UPSTREAM_OR_VERIFIER_FAILURE",
+          errorCode: code,
+          newRootSigning: "HOLD",
+          paidAssuranceDelivery: "HOLD",
+          humanApproval: "NOT_ESTABLISHED",
+          scope: "NO_POSITIVE_ASSURANCE_WHEN_RETRIEVAL_OR_CRYPTOGRAPHY_FAILS",
+        }, 503, request.method);
+    }
   }
   if (url.pathname !== "/v1/verify/corrections") {
     return respond({ status: "NOT_FOUND" }, 404, request.method);
