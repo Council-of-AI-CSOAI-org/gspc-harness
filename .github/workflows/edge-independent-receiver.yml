@@ -1,0 +1,30 @@
+name: Council independent WebCrypto edge receiver
+on:
+  pull_request:
+    paths:
+      - "edge-receiver/**"
+      - "docs/EDGE_RECV_01_CROSS_RUNTIME_RECEIVER.md"
+      - ".github/workflows/edge-independent-receiver.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-real-archived-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: ["22", "24"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "${{ matrix.node-version }}"
+      - name: Type check JS syntax
+        run: |
+          node --check edge-receiver/src/verify.js
+          node --check edge-receiver/src/worker.js
+      - name: Verify real archived Council body/signature and 21 negative controls
+        working-directory: edge-receiver
+        run: node --test test/*.test.js

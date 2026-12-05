@@ -1,0 +1,9 @@
+{
+  "name": "csoai-evidence-receiver-staging",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-05",
+  "workers_dev": true,
+  "observability": {
+    "enabled": false
+  }
+}
