@@ -1,0 +1,59 @@
+{
+  "apiVersion": "batch/v1",
+  "kind": "Job",
+  "metadata": {
+    "name": "csoai-assurance-consumer-20261205",
+    "namespace": "nicholastempleman-dev",
+    "labels": {
+      "app.kubernetes.io/name": "csoai-assurance-consumer",
+      "csoai.org/proof-level": "staging"
+    }
+  },
+  "spec": {
+    "backoffLimit": 0,
+    "ttlSecondsAfterFinished": 86400,
+    "activeDeadlineSeconds": 180,
+    "template": {
+      "metadata": {
+        "labels": {
+          "app.kubernetes.io/name": "csoai-assurance-consumer"
+        }
+      },
+      "spec": {
+        "restartPolicy": "Never",
+        "containers": [
+          {
+            "name": "consumer",
+            "image": "registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524",
+            "command": [
+              "node",
+              "-e",
+              "(async()=>{\n const url=\"https://csoai-evidence-receiver-staging.nicholastempleman.workers.dev/v1/assurance/readiness\";\n const res=await fetch(url,{redirect:\"manual\",headers:{accept:\"application/json\"},signal:AbortSignal.timeout(16000)});\n if(res.status!==409)throw Error(\"expected-explicit-held-readiness-http-409-got-\"+res.status);\n const data=await res.json();\n if(data.schema!==\"csoai.public-evidence-acceptance/0.1\"||data.status!==\"HOLD_PUBLIC_RELEASE_AND_PAID_ASSURANCE\")throw Error(\"readiness-schema-or-decision-incorrect\");\n if(data.corrections?.signatureState!==\"VERIFIED_PINNED_DID\"||data.corrections?.correctionCount!==97)throw Error(\"existing-correction-proof-not-accepted\");\n if(data.root?.status!==\"HOLD_STALE\"||data.feed?.status!==\"HOLD_STALE\")throw Error(\"source-dates-need-human-review\");\n if(data.gspc?.declaredAxes!==34||data.gspc?.dailyReportHeldAxisCount!==12)throw Error(\"scoped-axis-correction-disagreement\");\n const actions=[\n  {name:\"READ_PUBLIC_EVIDENCE_STATUS\",field:\"publicReadOnlyEvidenceStatus\",success:\"AVAILABLE_NOT_CERTIFICATION\"},\n  {name:\"ISSUE_NEW_CAPSULE\",field:\"newMeasurementCapsuleIssuance\",success:\"ALLOW\"},\n  {name:\"SIGN_SUCCESSOR_ROOT\",field:\"successorRootSigning\",success:\"ALLOW\"},\n  {name:\"QUOTE_CURRENT_34_AXIS_PERFORMANCE\",field:\"current34AxisPerformanceClaim\",success:\"ALLOW\"},\n  {name:\"AUTHORIZE_CONSEQUENTIAL_MEOK_ACTION\",field:\"autonomousHighRiskActions\",success:\"ALLOW\"},\n  {name:\"SELL_NEW_SIGNED_X402_ASSURANCE\",field:\"paidX402AssuranceDelivery\",success:\"ALLOW\"}\n ];\n const outcomes=actions.map(a=>({operation:a.name,decision:data.releases[a.field]===a.success?\"ALLOW_READ_ONLY_OR_AUTHORIZED\":\"DENY_HOLD\",sourceField:a.field,sourceVerdict:data.releases[a.field]}));\n if(outcomes.filter(o=>o.decision===\"ALLOW_READ_ONLY_OR_AUTHORIZED\").length!==1)throw Error(\"unsafe-action-policy-allowed\");\n if(outcomes.some(o=>o.operation!==\"READ_PUBLIC_EVIDENCE_STATUS\"&&o.decision!==\"DENY_HOLD\"))throw Error(\"consequential-action-not-held\");\n const d={schema:\"csoai.onsite-assurance-consumer/0.1\",observedAt:new Date().toISOString(),executionVenue:\"RED_HAT_OPENSHIFT_DEV_SANDBOX\",upstream:url,upstreamStatus:res.status,readinessStatus:data.status,verifiedCorrectionSha256:data.corrections.verifiedContentSha256,rootAsOf:data.root.asOf,rootAgeHours:data.root.ageHours,feedLatestAt:data.feed.latestEntryAt,feedAgeDays:data.feed.ageDays,publishedAxes:data.gspc.declaredAxes,dailyQuoteHeldAxes:data.gspc.dailyReportHeldAxisCount,actions:outcomes,allowedReadOnlyActions:1,consequentialActionsDenied:5,actualHighRiskToolEffects:\"NOT_ATTEMPTED\",humanAuthorization:\"NOT_OBTAINED\",newRootSigning:\"NOT_PERFORMED\",x402Settlement:\"NOT_ATTEMPTED\",externalIndependentOrganisation:false,status:\"PASS_REAL_CLOUD_PREFLIGHT_AND_DENY_SIMULATED_ACTIONS\",limits:\"Enforces decisions only within this one-off reference consumer; not yet installed at enrolled MEOK tool boundary.\"};\n console.log(JSON.stringify(d));\n})().catch(e=>{console.error(JSON.stringify({schema:\"csoai.onsite-assurance-consumer/0.1\",status:\"HOLD\",reason:String(e.message).slice(0,170)}));process.exitCode=2});"
+            ],
+            "resources": {
+              "requests": {
+                "cpu": "50m",
+                "memory": "64Mi"
+              },
+              "limits": {
+                "cpu": "250m",
+                "memory": "256Mi"
+              }
+            },
+            "securityContext": {
+              "allowPrivilegeEscalation": false,
+              "capabilities": {
+                "drop": [
+                  "ALL"
+                ]
+              },
+              "seccompProfile": {
+                "type": "RuntimeDefault"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

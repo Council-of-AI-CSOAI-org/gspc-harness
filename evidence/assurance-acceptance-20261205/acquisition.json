@@ -1,0 +1,46 @@
+{
+  "artefacts": {
+    "corrections.json": {
+      "content_type": "application/json; charset=utf-8",
+      "http_status": 200,
+      "raw_sha256": "cbb03d2239cb8ed697699fdac77ddf4b70c1ae82fee87922bf83c3f0e57d4012",
+      "source_bytes": 1548,
+      "url": "https://csoai-evidence-receiver-staging.nicholastempleman.workers.dev/v1/verify/corrections"
+    },
+    "dashboard.html": {
+      "content_type": "text/html; charset=utf-8",
+      "http_status": 200,
+      "raw_sha256": "00cb17802c66831fe95ac04fb721271c009e000d143804cf46ede175f36ef3a0",
+      "source_bytes": 5278,
+      "url": "https://csoai-evidence-receiver-staging.nicholastempleman.workers.dev/"
+    },
+    "readiness.json": {
+      "content_type": "application/json; charset=utf-8",
+      "http_status": 409,
+      "raw_sha256": "3ca409f06b62a1bb0ad861dd5817cdec66351aee499e2a3eca0c9dc43785e84e",
+      "source_bytes": 5238,
+      "url": "https://csoai-evidence-receiver-staging.nicholastempleman.workers.dev/v1/assurance/readiness"
+    }
+  },
+  "declared_scope": "STAGING_READONLY_CLOUD_HTTPS_AND_ONESHOT_OPENSHIFT_TEST",
+  "external_party_acknowledgement": "NOT_OBSERVED",
+  "human_approval": "NOT_OBTAINED",
+  "meok_enrolled_control": "NOT_INSTALLED",
+  "new_council_root": "NOT_SIGNED",
+  "observed_at_utc": "2026-12-05T02:34:07.953235+00:00",
+  "openshift_job": {
+    "completed": "2026-12-05T02:33:30Z",
+    "container_image": "registry.access.redhat.com/ubi9/nodejs-22@sha256:34fd500ecdf97c05416d23f85089e7b3ba55c6468ab3c97f54262a458c675524",
+    "definition_sha256": "c58d063c66ea6fc62530b0c1f9880c52548532c7bd0e4df0a9b42a75be75926f",
+    "failed": 0,
+    "log_sha256": "aad680f75ee08f96042527defbc62313d9f08f0ae67fdf9c151ff72d4a632789",
+    "name": "csoai-assurance-consumer-20261205",
+    "namespace": "nicholastempleman-dev",
+    "started": "2026-12-05T02:33:24Z",
+    "succeeded": 1,
+    "uid": "e970a0eb-9659-4579-b62b-e7d6794446f2"
+  },
+  "schema": "csoai.assurance-live-acquisition/0.1",
+  "source_git_sha": "f02bda5c0685235083c33a5ad8a6eec8cd46e6ce",
+  "x402_payment": "NOT_ATTEMPTED"
+}

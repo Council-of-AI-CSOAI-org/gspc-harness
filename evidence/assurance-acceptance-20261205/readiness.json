@@ -1,0 +1,140 @@
+{
+  "schema": "csoai.public-evidence-acceptance/0.1",
+  "observedAt": "2026-12-05T02:34:09.132Z",
+  "status": "HOLD_PUBLIC_RELEASE_AND_PAID_ASSURANCE",
+  "sourceTrust": "PUBLIC_PROVIDER_OBSERVATIONS_WITH_EXPLICIT_LIMITS",
+  "releases": {
+    "publicReadOnlyEvidenceStatus": "AVAILABLE_NOT_CERTIFICATION",
+    "correctionsAttestation": "PASS_PINNED_DID_SIGNATURE",
+    "newMeasurementCapsuleIssuance": "HOLD",
+    "successorRootSigning": "HOLD",
+    "current34AxisPerformanceClaim": "HOLD",
+    "globalRegulatoryComplianceClaim": "HOLD",
+    "autonomousHighRiskActions": "HOLD",
+    "paidX402AssuranceDelivery": "HOLD",
+    "independentThirdPartyAcceptance": "NOT_OBSERVED"
+  },
+  "root": {
+    "asOf": "2026-11-21T23:11:50Z",
+    "ageHours": 315.37,
+    "freshnessPolicyHours": 72,
+    "status": "HOLD_STALE",
+    "declaredCardCount": 452,
+    "merkleRoot": "bc4d3395054bad8ddc2b90d28d376f8b0e5200af05080b5d8affdfe566020672",
+    "rootSignatureIndependentlyVerified": false
+  },
+  "feed": {
+    "latestEntryAt": "2026-10-26T04:00:34.000Z",
+    "observedItemsWithDates": 51,
+    "ageDays": 39.94,
+    "freshnessPolicyDays": 21,
+    "status": "HOLD_STALE",
+    "transport": "PUBLIC_RSS_READ_ONLY"
+  },
+  "capsules": {
+    "indexAsOf": "2026-11-30T21:12:21Z",
+    "ageDays": 4.22,
+    "declaredTotal": 10629,
+    "declaredBatchCount": 12,
+    "capsuleIssuerAndMerkleInclusionIndependentlyVerified": false,
+    "status": "PUBLISHED_METADATA_NOT_PRODUCTION_SIGNOFF"
+  },
+  "gspc": {
+    "declaredAxes": 34,
+    "publisherHistoricallyMeasuredAxes": 34,
+    "dailyReportHeldAxisCount": 12,
+    "dailyReportHeldAxes": [
+      "claim-maintenance",
+      "company-practice",
+      "governance",
+      "harness-fidelity",
+      "humanoid-deployment",
+      "interop-conformance",
+      "interpretability-reproducibility",
+      "lab-practice",
+      "measurer-integrity",
+      "regulator-transparency",
+      "serving-fidelity",
+      "watchdog-ingest"
+    ],
+    "dailyReportPolicyAsOf": "2026-11-22",
+    "allCurrentModelsRerunByThisService": false,
+    "status": "HOLD_DAILY_REPORT_REQUIRES_CORRECTION_REVIEW"
+  },
+  "regulation": {
+    "publisherVerifiedAsOf": "2026-09-12",
+    "ageDays": 84.11,
+    "declaredDeadlineCount": 22,
+    "applicableJurisdictionsIndependentlyReviewed": false,
+    "status": "DATED_PUBLISHER_SOURCE_NOT_GLOBAL_COMPLIANCE"
+  },
+  "humanAuthority": {
+    "issuerPublicStatus": "NOT_VERIFIED",
+    "humanPresence": "NOT_ESTABLISHED",
+    "realAuthenticatedHumanApproval": false,
+    "executionAuthorityGranted": false,
+    "status": "HOLD_IDENTITY_AND_MANDATE_UNVERIFIED"
+  },
+  "corrections": {
+    "verifiedContentSha256": "5cd2f75a50c5396076e7eb09bd999e094b1f898fa3f76cf2512a15c660227574",
+    "correctionCount": 97,
+    "signatureState": "VERIFIED_PINNED_DID",
+    "selfReportedValidityNotUsedAsProof": true,
+    "appendOnlyHistoryExternallyWitnessed": false,
+    "rootCeremonyPerformedByThisService": false
+  },
+  "sourceManifest": {
+    "root": {
+      "sourceUrl": "https://councilof.ai/root.json",
+      "observedBodySha256": "a15cd5566ea015badfc9ec7e284595fb7da29468e3fdd819cba24fe625a82fee",
+      "fetchedBytes": 35089,
+      "httpStatus": 200
+    },
+    "feed": {
+      "sourceUrl": "https://councilof.ai/api/feed.xml",
+      "observedBodySha256": "afa89cd62265edb6dda3f724cfc381287aa488035df169f113552b4a4d2f7b7c",
+      "fetchedBytes": 44630,
+      "httpStatus": 200
+    },
+    "capsules": {
+      "sourceUrl": "https://councilof.ai/measurement-capsules/v0.2/index.json",
+      "observedBodySha256": "01791b4dacae92aac3ecb7cea74317156810b7a6bcd68dedfdb5a872d5e8af53",
+      "fetchedBytes": 47252,
+      "httpStatus": 200
+    },
+    "gspc": {
+      "sourceUrl": "https://councilof.ai/api/gspc",
+      "observedBodySha256": "c12728432640031948272cef9bf8d65951bc4275afb113cd48611f913cc9ade8",
+      "fetchedBytes": 184293,
+      "httpStatus": 200
+    },
+    "regulation": {
+      "sourceUrl": "https://councilof.ai/api/regulation",
+      "observedBodySha256": "7a3cbc2e4742f50ea1d0b9c35a499748dffdcbea70a728f923da674664208581",
+      "fetchedBytes": 9829,
+      "httpStatus": 200
+    },
+    "hitl": {
+      "sourceUrl": "https://councilof.ai/api/hitl",
+      "observedBodySha256": "aa81a7b99c35e087cd0df327d8c67184ba9a2b6a1b7ac3dc2f85871478724114",
+      "fetchedBytes": 45131,
+      "httpStatus": 200
+    }
+  },
+  "reasons": [
+    "ROOT_EXCEEDS_EXISTING_72H_POLICY",
+    "FEED_EXCEEDS_EXISTING_21D_POLICY",
+    "GSPC_DAILY_QUOTATION_WITHHOLDS_12_AXES",
+    "HUMAN_AUTHORITY_NOT_ESTABLISHED",
+    "NEW_ROOT_INDEPENDENT_SIGNATURE_NOT_CHECKED",
+    "CURRENT_MODEL_AND_REGULATORY_APPLICABILITY_NOT_PROVEN",
+    "RECIPIENT_ACCEPTANCE_AND_X402_SETTLEMENT_NOT_OBSERVED"
+  ],
+  "limitations": [
+    "This product exposes scoped evidence state; it cannot grant issuer or human authority",
+    "A publisher's root/index/axis counts are not independently verified benchmarks or regulatory coverage",
+    "Signed corrections authenticity is distinct from a witnessed append-only correction chain",
+    "Free source verification and public data access do not demonstrate paid membership or x402 settlement",
+    "Root and feed freshness use the existing local 72-hour and 21-day policies, not statutory deadlines"
+  ]
+}
