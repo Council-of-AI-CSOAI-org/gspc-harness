@@ -1,0 +1,29 @@
+{
+  "schema": "csoai.detached-staging-integration/0.1",
+  "base_revision": "4ecbb4553b797d5a47de408d03e257f47003c38a",
+  "deployed_baseline_merge": "f02bda5c0685235083c33a5ad8a6eec8cd46e6ce",
+  "council_research_revision": "ecb4dc3bf52c217f8881b868399da6a685882bcd",
+  "baseline_tests": 57,
+  "candidate_tests": 61,
+  "openshift_job": "gspc-mcd1-accept-213d7a57ea-v2",
+  "openshift_archive_sha256": "213d7a57eabf2a46373f35b93fd79043f6e811e54966c3385a82816c3d02936f",
+  "openshift_exact_outputs": {
+    "full_corpus": "d03cbb3dc3f46d36247f71a08dbbb069bfba0f254c7f82270edcbecfda69555d",
+    "webcrypto": "1989f9c5cdb060d618d6c68e40ce8bed61685bbc1ebfcd7527e88fd22cea7fa5",
+    "host_policy": "f577ad3590ddc14879969406681415cf7800a45fbc6a9da017c04884faccf78f"
+  },
+  "openshift_first_attempt": "MISSING_CMP_UTILITY_RETRIED_WITH_NODE_BYTE_EQUALITY",
+  "verified_samples": 2,
+  "source_files": {
+    "src/dashboard.js": "73185c472ca710e91bf1060c562d00ee970b8897b08b7acd6d519d48f523cae9",
+    "src/detached-fixture.mjs": "ef79257c5a4c928fe7a45cdb90dc679ed1259fa545d6d1292dfed1d21653a48a",
+    "src/detached-receiver.mjs": "9cba889e5f481253b230f9df75351b8f2be7646d53d17d5932e933fb7bfba454",
+    "src/detached-selftest.mjs": "f6498b141e3f3766c1788f1d6bf714e87b001c523332cf13d5bd85727ae8a46d",
+    "src/public-sources.js": "c97202780b760d2dc4afb7fda78e6756c5e92a36fe44e545a0c82df4c853573a",
+    "src/readiness.js": "db879db3d28329ba5961128452f085f813f34cf01d9cc3dbda291701f0528783",
+    "src/verify.js": "b8ad82fe80a13f2ecb4a58b91a6ca19797253f7945acb44aff6785c36aa261c2",
+    "src/worker.js": "98872f23f65efc21483efc13e7157e9d7adb446f7c28be1d30f6631620b9c906"
+  },
+  "scope": "STAGING_RESEARCH_FIXED_PUBLIC_VECTORS_NO_AUTHORITY",
+  "production_authority": false
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "csoai.detached-staging-selftest/0.1",
+  "status": "PASS_HISTORICAL_FIXED_VECTORS",
+  "checkpoint_sha256": "40724b682af9b8f052e60ba60c6630e7cb052b24c4acebaef5a6fbf3ba8a4d6d",
+  "checkpoint_sequence": 41,
+  "source_revision": "a1e41afcf39abed35cc53ecfee18994fb4fcd709",
+  "verified_samples": 2,
+  "largest_body_bytes": 54216,
+  "previous_checkpoint_proofs_rejected": 2,
+  "invalid_proof_resolver_calls": 0,
+  "rollback_rejected": true,
+  "aged_fixture_checkpoint": "HOLD",
+  "historical_fresh_adapters": 0,
+  "live_measurement_freshness": "NOT_ASSESSED",
+  "external_organisation_approval": "NOT_OBTAINED",
+  "scitt_external_registration": "NOT_OBTAINED",
+  "newRootSigning": "HOLD",
+  "paidAssuranceDelivery": "HOLD",
+  "production_authority": false,
+  "scope": "FIXED_PUBLIC_HISTORICAL_RESEARCH_VECTORS_ONLY_NOT_A_USER_SUPPLIED_PROOF_API_OR_CURRENT_ASSURANCE"
+}

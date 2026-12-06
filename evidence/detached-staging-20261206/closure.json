@@ -1,0 +1,28 @@
+{
+  "schema": "csoai.detached-staging-closure/0.1",
+  "deployment_id": "f45ad0d8-4c4a-4eff-9550-71859e4972cc",
+  "code_commit": "f405b66583cb4b34ccd1596c4d598f06c07ec2f8",
+  "code_ci": "3/3 SUCCESS at code commit",
+  "council_acceptance_commit": "ecb4dc3bf52c217f8881b868399da6a685882bcd",
+  "council_acceptance_ci": "5/5 SUCCESS",
+  "openshift_job": "gspc-mcd1-accept-213d7a57ea-v2",
+  "openshift_completed": true,
+  "full_corpus": 10629,
+  "staging_http": {
+    "detached": 200,
+    "corrections": 200,
+    "readiness": 409,
+    "health": 200,
+    "post": 405,
+    "head": 200,
+    "query": 400
+  },
+  "scope": "HISTORICAL_RESEARCH_DEPLOYED_TO_EXISTING_STAGING_ONLY",
+  "files": {
+    "deployment-result.json": "2ef6fe03a0537ffae6def43e9eca335cbc1a82f3191d1a15d275be1809fee151",
+    "detached-integration-evidence.json": "f8c0724ba0ff89e29cdc4865ddc898d32c0d887ba3dd8189eb0128092432116a",
+    "live-detached.json": "9e02e3b22bb2edf4220b5cd6e4e1b4fb43c9518c63d060cb1d66c8225e58ff23",
+    "openshift-execution.log": "3bfeb5d6d34380d6f3f8fe38120cdf9f2c1fafb0b652c45b87a5605e0f6bbc2e"
+  },
+  "production_authority": false
+}

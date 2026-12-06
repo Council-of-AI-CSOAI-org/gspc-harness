@@ -1,0 +1,66 @@
+archive.tar.gz: OK
+FULL_CORPUS_AND_WEBCRYPTO_AND_HOST_POLICY_MATCH
+d03cbb3dc3f46d36247f71a08dbbb069bfba0f254c7f82270edcbecfda69555d  replay/result.json
+1989f9c5cdb060d618d6c68e40ce8bed61685bbc1ebfcd7527e88fd22cea7fa5  webcrypto-result.json
+f577ad3590ddc14879969406681415cf7800a45fbc6a9da017c04884faccf78f  host-result.json
+{
+  "schema": "csoai.detached-webcrypto-replay/0.1",
+  "head": "40724b682af9b8f052e60ba60c6630e7cb052b24c4acebaef5a6fbf3ba8a4d6d",
+  "prior": "6e70e0d1157f77ac6b1ef300e73dbcf3a3886481810024aa8deae51c543afa7e",
+  "previous_membership_verified": 10629,
+  "old_checkpoint_rejected_before_retrieval": 10629,
+  "full_body_and_stream_verified": 10629,
+  "wrong_checkpoint_resolver_calls": 0,
+  "controls": {
+    "rollback": "REJECTED",
+    "forged_checkpoint_object": "REJECTED",
+    "unknown_checkpoint": "REJECTED",
+    "forged_signature": "REJECTED",
+    "forged_membership_object": "REJECTED",
+    "oversize_stream": "REJECTED",
+    "truncated_stream": "REJECTED",
+    "false_content_length": "REJECTED",
+    "redirect_status": "REJECTED",
+    "missing_object": "UNAVAILABLE"
+  },
+  "publication_date_controls": [
+    {
+      "checkpoint_publication": "FUTURE_DATE_HOLD",
+      "date_precision": "DAY",
+      "fresh_adapter_count": 0,
+      "measurement_applicability": "NOT_ASSESSED",
+      "production_authority": false
+    },
+    {
+      "checkpoint_publication": "AGED_HOLD",
+      "date_precision": "DAY",
+      "fresh_adapter_count": 0,
+      "measurement_applicability": "NOT_ASSESSED",
+      "production_authority": false
+    }
+  ],
+  "scope": "ACTUAL_SIGNED_HISTORICAL_BYTES_WITH_LAB_PIN_POLICY_NO_CURRENT_APPLICABILITY_OR_AUTHORITY",
+  "production_authority": false
+}
+{
+  "schema": "csoai.detached-host-policy-study/0.1",
+  "checkpoint_restart": "RECOVERED_HEAD_41",
+  "actual_body_bytes": 54216,
+  "loopback_verified": true,
+  "controls": {
+    "restart_rollback": "REJECTED",
+    "truncated_journal_with_external_floor": "REJECTED",
+    "corrupt_journal": "REJECTED",
+    "concurrent_writer": "REJECTED",
+    "http_redirect": "UNAVAILABLE",
+    "http_missing": "UNAVAILABLE",
+    "http_too-large": "UNAVAILABLE",
+    "http_short": "UNAVAILABLE",
+    "http_stall": "UNAVAILABLE",
+    "http_mutated": "REJECTED",
+    "arbitrary_object_url": "REJECTED",
+    "invalid_proof_no_http": "REJECTED"
+  },
+  "scope": "LOCAL_JOURNAL_WITH_EXTERNALLY_CONFIGURED_TRUSTED_FLOOR_AND_BOUNDED_LOOPBACK_TRANSPORT_NOT_DISTRIBUTED_NON_EQUIVOCATION",
+  "production_authority": false
+}

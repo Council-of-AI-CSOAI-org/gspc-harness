@@ -6,6 +6,7 @@ import { PINNED, VerifyError, verifyCorrections } from "./verify.js";
 import { collectPublicSources } from "./public-sources.js";
 import { evaluateReadiness } from "./readiness.js";
 import { renderReadinessHtml, renderUnavailableHtml } from "./dashboard.js";
+import { detachedSelftest } from "./detached-selftest.mjs";
 
 const MAX_CORRECTIONS = 750_000;
 const MAX_DID = 20_000;
@@ -92,6 +93,13 @@ export async function handleRequest(request, fetcher = fetch) {
     return respond({ status: "METHOD_NOT_ALLOWED" }, 405, request.method);
   }
   if (url.search || url.hash) return respond({ status: "BAD_REQUEST" }, 400, request.method);
+  if (url.pathname === "/v1/research/detached-selftest") {
+    try {
+      return respond(await detachedSelftest(), 200, request.method);
+    } catch {
+      return respond({status:"HOLD_DETACHED_FIXTURE_VERIFICATION",production_authority:false,newRootSigning:"HOLD",paidAssuranceDelivery:"HOLD"},503,request.method);
+    }
+  }
   if (url.pathname === "/v1/health") {
     return respond({
       service: "csoai-independent-evidence-receiver",
