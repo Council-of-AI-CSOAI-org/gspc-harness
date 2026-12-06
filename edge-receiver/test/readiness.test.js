@@ -82,6 +82,33 @@ test("Fresh root and feed do not forge a signature, human, compliance or payment
   assert.equal(r.releases.autonomousHighRiskActions,"HOLD");
   assert.equal(r.releases.independentThirdPartyAcceptance,"NOT_OBSERVED");
 });
+test("Freshness uses the exact elapsed time for root and feed", () => {
+  const data = fixtures();
+  const hour = 3600000;
+  data.root.as_of = new Date(now.getTime() - 72 * hour).toISOString();
+  const latestFeed = new Date(now.getTime() - 21 * 24 * hour).toUTCString();
+  data.feed = `<rss version="2.0"><channel><item><pubDate>${latestFeed}</pubDate></item></channel></rss>`;
+
+  for (const offsetMs of [-1, 0, 1]) {
+    const result = evaluateReadiness(wrapped(data), directProof, new Date(now.getTime() + offsetMs));
+    assert.equal(result.root.ageHours, 72);
+    assert.equal(result.feed.ageDays, 21);
+    assert.equal(result.root.status, offsetMs > 0 ? "HOLD_STALE" : "DATED_WITHIN_LOCAL_FRESHNESS_POLICY_SIGNATURE_UNVERIFIED");
+    assert.equal(result.feed.status, offsetMs > 0 ? "HOLD_STALE" : "DATED_WITHIN_LOCAL_FRESHNESS_POLICY");
+    assert.equal(result.reasons.includes("ROOT_EXCEEDS_EXISTING_72H_POLICY"), offsetMs > 0);
+    assert.equal(result.reasons.includes("FEED_EXCEEDS_EXISTING_21D_POLICY"), offsetMs > 0);
+    assert.equal(result.status, "HOLD_PUBLIC_RELEASE_AND_PAID_ASSURANCE");
+  }
+});
+test("Freshness preserves the one-minute future clock tolerance", () => {
+  const data = fixtures();
+  data.root.as_of = new Date(now.getTime() + 60000).toISOString();
+  const result = evaluateReadiness(wrapped(data), directProof, now);
+  assert.equal(result.root.ageHours, 0);
+  assert.equal(result.root.status, "DATED_WITHIN_LOCAL_FRESHNESS_POLICY_SIGNATURE_UNVERIFIED");
+  data.root.as_of = new Date(now.getTime() + 60001).toISOString();
+  assert.throws(() => evaluateReadiness(wrapped(data), directProof, now), { code: "FUTURE_DATED_SOURCE" });
+});
 test("Publisher's fake verified-human fields cannot grant execution authority",()=>{
   const input=fixtures();
   input.hitl.assessment_scope={operator_identity:"VERIFIED",human_presence:"ESTABLISHED",execution_authority:true};
