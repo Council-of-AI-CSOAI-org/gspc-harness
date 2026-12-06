@@ -43,3 +43,19 @@ The readiness request fetches only fixed public source URLs. It reports separate
 **Consumer integration rule:** Never interpret HTTP 200/green correction signature as global approval. If the JSON status is not an independently authorised release verdict, deny consequential action, paid evidence delivery and new root/capsule publication; read-only monitoring can continue. This staging API itself has *no authority to emit a production release verdict*. Refer to docs/ASSURANCE_ACCEPTANCE_V1_REPORT.md for the research protocol, negative controls and still-open identity/issuer/recipient gates.
 
 Use the page and JSON freely for citizens, researchers, regulators and prospective evidence members. No paid x402 settlement, qualified human review, MEOK intervention or regulatory conformity has occurred merely because the status endpoint returns data.
+
+## EvalHub OCI evidence replay
+
+Run the offline adapter with Node 22 or later. Supply the job ID retained at submission, the later job-status response, and the **unmodified bytes** of the OCI card manifest and card layer saved by digest. The selected job ID comes from the submission record. The manifest digest comes from the status response. Pretty-printing the two OCI objects changes their digests.
+
+```sh
+node edge-receiver/bin/appraise-evalhub.js JOB_ID job-status.json raw-manifest.json raw-card.json
+```
+
+The adapter compares the API manifest digest, card layer size and digest, job association, reported run state, the reported model and benchmark configuration, and all benchmark results including repeated runs. A failed or cancelled benchmark may have only a status row. A completed benchmark still requires its result row. A matching export is `REVIEW_ONLY`. An unavailable or conflicting record is `HOLD` with CLI exit code 2. A completed run remains recorded when export evidence is unavailable. A partial run is explicitly marked `partially_failed`.
+
+The output is an appraisal of locally supplied producer records. Job authority, authenticated source identity, runtime evidence, dataset provenance, benchmark validity, human review and payment require separate evidence. The read-only Worker and its existing release gate are independent of this offline adapter. The adapter reads the card artifact; config, bundle index and benchmark artifact appraisal are outside this entry point.
+
+The receiver tests also replay retained bodies from EvalHub commit
+[`9c1660e`](https://github.com/eval-hub/eval-hub/tree/9c1660e0904d094b9f849fd90c798295cc138ec3)
+with OCI Distribution 3.0.0 and ORAS 1.3.1. The upstream local adapter was exercised for a completed export, a partial run with one failed benchmark, a completed run with no export requested, and a completed run whose card manifest PUT was deliberately refused by a loopback test relay. These are fixture scores from the actual service and registry path. They do not measure model performance.
