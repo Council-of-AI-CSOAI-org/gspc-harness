@@ -22,11 +22,12 @@ function timestamp(s) {
   assert(Number.isFinite(t), "INVALID_SOURCE_DATE");
   return t;
 }
-function age(value, now, unit) {
+function ageMs(value, now) {
   const delta = now - timestamp(value);
   assert(delta >= -60000, "FUTURE_DATED_SOURCE");
-  return Number((Math.max(0,delta)/unit).toFixed(2));
+  return Math.max(0, delta);
 }
+function displayAge(ms, unit) { return Number((ms / unit).toFixed(2)); }
 function checkEntry(source, key, contentType) {
   assert(object(source) && object(source.data) || key === "feed" && typeof source?.data === "string", "MISSING_SOURCE_"+key.toUpperCase());
   assert(source.httpStatus === 200, "UNACCEPTED_SOURCE_HTTP_"+key.toUpperCase());
@@ -74,14 +75,15 @@ export function evaluateReadiness(inputs, corrections, now = new Date()) {
          Array.isArray(regulation.deadlines), "REGULATORY_SOURCE_SCHEMA");
   assert(hitl.schema === "csoai.hitl-companion-state/0.1" &&
          object(hitl.assessment_scope), "HITL_SOURCE_SCHEMA");
-  const rootHours = age(root.as_of, at, HOUR);
+  const rootAgeMs = ageMs(root.as_of, at);
   const feedInfo = feedDates(feed);
   const latestFeed = new Date(feedInfo.max).toISOString();
-  const feedDays = age(latestFeed, at, DAY);
-  const capsulesDays = age(capsule.as_of, at, DAY);
-  const regulationsDays = age(regulation.verified_as_of, at, DAY);
-  const rootFresh = rootHours <= 72; // existing publisher's stated internal policy
-  const feedFresh = feedDays <= 21;   // existing publisher's stated internal policy
+  const feedAgeMs = ageMs(latestFeed, at);
+  const capsuleAgeMs = ageMs(capsule.as_of, at);
+  const regulationAgeMs = ageMs(regulation.verified_as_of, at);
+  // The stated internal policy applies to exact elapsed time, before display rounding.
+  const rootFresh = rootAgeMs <= 72 * HOUR;
+  const feedFresh = feedAgeMs <= 21 * DAY;
   const correctionPinned = corrections.status === "PASS_PINNED_SOURCE_AND_SIGNATURE" &&
                            corrections.ed25519Verified === true &&
                            corrections.issuerPublicKeyPinned === true;
@@ -126,7 +128,7 @@ export function evaluateReadiness(inputs, corrections, now = new Date()) {
       independentThirdPartyAcceptance: "NOT_OBSERVED",
     },
     root: {
-      asOf: root.as_of, ageHours: rootHours, freshnessPolicyHours: 72,
+      asOf: root.as_of, ageHours: displayAge(rootAgeMs, HOUR), freshnessPolicyHours: 72,
       status: rootFresh ? "DATED_WITHIN_LOCAL_FRESHNESS_POLICY_SIGNATURE_UNVERIFIED" : "HOLD_STALE",
       declaredCardCount: root.card_count,
       merkleRoot: root.merkle_root,
@@ -134,12 +136,12 @@ export function evaluateReadiness(inputs, corrections, now = new Date()) {
     },
     feed: {
       latestEntryAt: latestFeed, observedItemsWithDates: feedInfo.count,
-      ageDays: feedDays, freshnessPolicyDays: 21,
+      ageDays: displayAge(feedAgeMs, DAY), freshnessPolicyDays: 21,
       status: feedFresh ? "DATED_WITHIN_LOCAL_FRESHNESS_POLICY" : "HOLD_STALE",
       transport: "PUBLIC_RSS_READ_ONLY",
     },
     capsules: {
-      indexAsOf: capsule.as_of, ageDays: capsulesDays,
+      indexAsOf: capsule.as_of, ageDays: displayAge(capsuleAgeMs, DAY),
       declaredTotal: capsule.n_capsules_total,
       declaredBatchCount: capsule.batches.length,
       capsuleIssuerAndMerkleInclusionIndependentlyVerified: false,
@@ -156,7 +158,7 @@ export function evaluateReadiness(inputs, corrections, now = new Date()) {
     },
     regulation: {
       publisherVerifiedAsOf: regulation.verified_as_of,
-      ageDays: regulationsDays,
+      ageDays: displayAge(regulationAgeMs, DAY),
       declaredDeadlineCount: regulation.deadlines.length,
       applicableJurisdictionsIndependentlyReviewed: false,
       status: "DATED_PUBLISHER_SOURCE_NOT_GLOBAL_COMPLIANCE",
