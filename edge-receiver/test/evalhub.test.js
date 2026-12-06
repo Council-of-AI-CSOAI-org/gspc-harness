@@ -9,22 +9,30 @@ const bytes = value => Buffer.from(JSON.stringify(value));
 const digest = value => "sha256:" + createHash("sha256").update(value).digest("hex");
 const benchmark = { id: "arc_easy", provider_id: "lm_evaluation_harness", metrics: { acc: 0.8 }, status: "completed" };
 const secondRun = { ...benchmark, metrics: { acc: 0.5 } };
+const model = { name: "reported-model", url: "http://localhost:9999" };
+const parameters = [1, 2].map(num_examples => ({
+  id: "arc_easy", provider_id: "lm_evaluation_harness", parameters: { num_examples },
+}));
 
 function fixture({ runState = "completed", cardState = runState, cardJobId = jobId,
                    manifestJobId = jobId, jobIdReturned = jobId, cardResults = [benchmark, secondRun],
-                   exportState = "completed", reportedLayerSize } = {}) {
+                   exportState = "completed", reportedLayerSize,
+                   layerType = "application/vnd.eval-hub.evaluation-card.v1+json",
+                   cardModel = model, cardBenchmarks = parameters } = {}) {
   const cardBytes = bytes({
     metadata: { evaluation_job_id: cardJobId },
+    context: { model: cardModel, benchmarks: cardBenchmarks },
     results: { status: { state: cardState }, benchmarks: cardResults },
   });
   const manifestBytes = bytes({
     schemaVersion: 2,
     mediaType: "application/vnd.oci.image.manifest.v1+json",
-    layers: [{ digest: digest(cardBytes), size: reportedLayerSize ?? cardBytes.length }],
+    layers: [{ mediaType: layerType, digest: digest(cardBytes), size: reportedLayerSize ?? cardBytes.length }],
     annotations: { evaluation_job_id: manifestJobId },
   });
   const jobBytes = bytes({
     resource: { id: jobIdReturned },
+    model, benchmarks: parameters,
     status: { state: runState, benchmarks: [benchmark, secondRun].map((entry, benchmark_index) => ({
       id: entry.id, provider_id: entry.provider_id, benchmark_index, status: entry.status,
     })) },
@@ -64,6 +72,9 @@ const negative = [
   ["completed job manifest unavailable", { ...fixture(), manifestBytes: undefined }, "ARTIFACT_UNAVAILABLE"],
   ["manifest names another job", fixture({ manifestJobId: "other-job" }), "WRONG_JOB"],
   ["card names another job despite valid digests", fixture({ cardJobId: "other-job" }), "WRONG_JOB"],
+  ["layer media type wrong", fixture({ layerType: "application/json" }), "INVALID_RECORD"],
+  ["card names a different reported model", fixture({ cardModel: { ...model, name: "different" } }), "CONTEXT_MISMATCH"],
+  ["card changes benchmark parameters", fixture({ cardBenchmarks: [...parameters].reverse() }), "CONTEXT_MISMATCH"],
   ["layer byte count wrong", fixture({ reportedLayerSize: 1 }), "INTEGRITY_MISMATCH"],
   ["card repeats one result and omits another", fixture({ cardResults: [benchmark, benchmark] }), "RESULT_MISMATCH"],
   ["card reports another benchmark state", fixture({ cardResults: [benchmark, { ...secondRun, status: "failed" }] }), "RESULT_MISMATCH"],

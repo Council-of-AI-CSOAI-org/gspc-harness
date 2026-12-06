@@ -2,6 +2,7 @@ import { isDeepStrictEqual } from "node:util";
 import { shaHex } from "./verify.js";
 
 const OCI_IMAGE_MANIFEST = "application/vnd.oci.image.manifest.v1+json";
+const OCI_EVALUATION_CARD = "application/vnd.eval-hub.evaluation-card.v1+json";
 const SHA256 = /^sha256:[a-f0-9]{64}$/;
 const MAX_BYTES = 4 * 1024 * 1024;
 
@@ -15,6 +16,7 @@ const notes = {
   EXPORT_NOT_CONFIRMED: "The job record does not confirm that the evaluation card was exported.",
   ARTIFACT_UNAVAILABLE: "The job reports an export, but the manifest or card bytes are unavailable.",
   INTEGRITY_MISMATCH: "The retained bytes differ from a recorded digest or size.",
+  CONTEXT_MISMATCH: "The card reports a different model or benchmark configuration.",
   RESULT_MISMATCH: "The card reports a different evaluation state or benchmark results.",
   INVALID_RECORD: "The supplied record is malformed or outside the supported OCI card format.",
 };
@@ -36,25 +38,36 @@ async function digest(bytes) {
 
 function matchBenchmarks(job, statuses, card) {
   if (!Array.isArray(job) || !Array.isArray(statuses) || !Array.isArray(card) ||
-      job.length === 0 || job.length !== card.length || job.length !== statuses.length) {
+      statuses.length === 0 || statuses.length !== card.length || job.length > statuses.length) {
     return false;
   }
-  // Compare a multiset, without collapsing repeated runs of one benchmark.
-  const byIndex = new Map(statuses.map(entry => [entry.benchmark_index, entry]));
-  if (byIndex.size !== job.length) return false;
+  const results = new Map(job.map(entry => [entry.benchmark_index, entry]));
+  const statusIndices = new Set(statuses.map(entry => entry.benchmark_index));
+  if (results.size !== job.length || statusIndices.size !== statuses.length) return false;
+
+  // Compare a multiset, including aborted benchmarks whose card row carries only status.
   const remaining = card.map(item => projectBenchmark(item, item.status));
-  for (const entry of job) {
-    const status = byIndex.get(entry.benchmark_index);
-    if (!Number.isSafeInteger(entry.benchmark_index) || !status || status.id !== entry.id || status.provider_id !== entry.provider_id) {
-      return false;
-    }
-    byIndex.delete(entry.benchmark_index);
-    const projected = projectBenchmark(entry, status.status);
-    const index = remaining.findIndex(item => isDeepStrictEqual(item, projected));
-    if (index < 0) return false;
-    remaining.splice(index, 1);
+  for (const status of statuses) {
+    const index = status.benchmark_index;
+    if (!Number.isSafeInteger(index) || index < 0) return false;
+    const entry = results.get(index);
+    if (!entry && !["failed", "cancelled"].includes(status.status)) return false;
+    if (entry && (entry.id !== status.id || entry.provider_id !== status.provider_id)) return false;
+    results.delete(index);
+
+    const projected = projectBenchmark(entry ?? status, status.status);
+    const match = remaining.findIndex(item => isDeepStrictEqual(item, projected));
+    if (match < 0) return false;
+    remaining.splice(match, 1);
   }
-  return true;
+  return results.size === 0;
+}
+
+function matchContext(job, card) {
+  return typeof job.model?.name === "string" && job.model.name.length > 0 &&
+    Array.isArray(job.benchmarks) && job.benchmarks.length > 0 &&
+    isDeepStrictEqual(job.model, card.context?.model) &&
+    isDeepStrictEqual(job.benchmarks, card.context?.benchmarks);
 }
 
 function projectBenchmark(item, status) {
@@ -113,7 +126,8 @@ export async function appraiseEvalHubExport({ expectedJobId, jobBytes, manifestB
     const layer = manifest.layers?.[0];
     if (manifest.schemaVersion !== 2 || manifest.mediaType !== OCI_IMAGE_MANIFEST ||
         !Array.isArray(manifest.layers) || manifest.layers.length !== 1 ||
-        !Number.isSafeInteger(layer?.size) || layer.size < 1 || !SHA256.test(layer.digest)) {
+        layer?.mediaType !== OCI_EVALUATION_CARD ||
+        !Number.isSafeInteger(layer.size) || layer.size < 1 || !SHA256.test(layer.digest)) {
       return outcome("INVALID_RECORD");
     }
     if (!(cardBytes instanceof Uint8Array) || cardBytes.length > MAX_BYTES) return outcome("INVALID_RECORD");
@@ -122,6 +136,7 @@ export async function appraiseEvalHubExport({ expectedJobId, jobBytes, manifestB
 
     const card = readObject(cardBytes);
     if (card.metadata?.evaluation_job_id !== expectedJobId) return outcome("WRONG_JOB");
+    if (!matchContext(job, card)) return outcome("CONTEXT_MISMATCH");
     if (card.results?.status?.state !== reportedRunState ||
         !matchBenchmarks(job.results?.benchmarks, job.status?.benchmarks, card.results?.benchmarks)) {
       return outcome("RESULT_MISMATCH");

@@ -52,7 +52,7 @@ Run the offline adapter with Node 22 or later. Supply the job ID retained at sub
 node edge-receiver/bin/appraise-evalhub.js JOB_ID job-status.json raw-manifest.json raw-card.json
 ```
 
-The adapter compares the API manifest digest, card layer size and digest, job association, reported run state and all observed benchmark result tuples including repeated runs. A matching export is `REVIEW_ONLY`. An unavailable or conflicting record is `HOLD` with CLI exit code 2. A completed run remains recorded when export evidence is unavailable. A partial run is explicitly marked `partially_failed`.
+The adapter compares the API manifest digest, card layer size and digest, job association, reported run state, the reported model and benchmark configuration, and all benchmark results including repeated runs. A failed or cancelled benchmark may have only a status row. A completed benchmark still requires its result row. A matching export is `REVIEW_ONLY`. An unavailable or conflicting record is `HOLD` with CLI exit code 2. A completed run remains recorded when export evidence is unavailable. A partial run is explicitly marked `partially_failed`.
 
 The output is an appraisal of locally supplied producer records. Job authority, authenticated source identity, runtime evidence, dataset provenance, benchmark validity, human review and payment require separate evidence. The read-only Worker and its existing release gate are independent of this offline adapter. The adapter reads the card artifact; config, bundle index and benchmark artifact appraisal are outside this entry point.
 

@@ -26,3 +26,30 @@ for (const [name, expectedJobId, runState, exportState, evidenceState] of cases)
     assert.equal(observed.disposition, evidenceState === "MATCHED_EXPORT" ? "REVIEW_ONLY" : "HOLD");
   });
 }
+
+
+// The pinned card builder emits status rows even if a failed benchmark has no result row.
+test("preserves a partial card with a status-only failed benchmark", async () => {
+  const name = "partially-failed";
+  const read = file => readFile(new URL("fixtures/evalhub/" + name + "/" + file, import.meta.url));
+  const job = JSON.parse(await read("job-status.raw.json"));
+  const failedIndex = job.status.benchmarks.find(entry => entry.status === "failed").benchmark_index;
+  job.results.benchmarks = job.results.benchmarks.filter(entry => entry.benchmark_index !== failedIndex);
+  const input = {
+    expectedJobId: job.resource.id,
+    jobBytes: Buffer.from(JSON.stringify(job)),
+    manifestBytes: await read("child-0-manifest.raw.json"),
+    cardBytes: await read("card-layer.raw.json"),
+  };
+  const observed = await appraiseEvalHubExport(input);
+  assert.equal(observed.reportedRunState, "partially_failed");
+  assert.equal(observed.evidenceState, "MATCHED_EXPORT");
+  assert.equal(observed.disposition, "REVIEW_ONLY");
+
+  job.results.benchmarks = [];
+  const missingCompleted = await appraiseEvalHubExport({
+    ...input, jobBytes: Buffer.from(JSON.stringify(job)),
+  });
+  assert.equal(missingCompleted.evidenceState, "RESULT_MISMATCH");
+  assert.equal(missingCompleted.disposition, "HOLD");
+});
